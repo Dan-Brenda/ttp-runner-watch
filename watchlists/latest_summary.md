@@ -1,7 +1,7 @@
-**Premarket check, Mon Nov 23, 05:30 AM PT** (list from the last night run)
-- SMX $2.700 close, PM +22.2%, PM high +33.0%, PM $2703k, 5 spike days
-- XCH $2.775 close, PM +19.0%, PM high +19.5%, PM $1k, 6 spike days
-- PMAX $0.560 close, PM +10.7%, PM high +14.9%, PM $6k, 5 spike days
+**Premarket check, Mon Nov 23, 06:50 AM PT** (list from the last night run)
+- XCH $2.775 close, PM +31.7%, PM high +44.1%, PM $29k, 6 spike days
+- FTFT $3.150 close, PM +12.1%, PM high +12.2%, PM $6k, 7 spike days
+- SMX $2.700 close, PM -12.2%, PM high +51.5%, PM $16489k, 5 spike days
 
 Data delayed 15 min. Regular open 6:30 AM PT.
 
