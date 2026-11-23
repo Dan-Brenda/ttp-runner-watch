@@ -1,0 +1,90 @@
+name: Runner Watchlist
+
+# Runs in GitHub's cloud; your PC can be off. Times are Pacific (PT).
+# GitHub cron is UTC, so each run is listed twice (standard time and daylight time);
+# the "Decide mode" step skips the one that lands at the wrong Pacific hour.
+on:
+  schedule:
+    - cron: '22 21 * * 1-5'   # night list 1:22 PM PST
+    - cron: '22 20 * * 1-5'   # night list 1:22 PM PDT
+    - cron: '22 9 * * 1-5'    # premarket 1:22 AM PST
+    - cron: '22 8 * * 1-5'    # premarket 1:22 AM PDT
+    - cron: '7 12 * * 1-5'    # premarket 4:07 AM PST
+    - cron: '7 11 * * 1-5'    # premarket 4:07 AM PDT
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'night or morning'
+        required: true
+        default: night
+        type: choice
+        options: [night, morning]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: runner-watch
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NOTIFY_USER: Dan-Brenda          # GitHub username to @mention so you get a push notification
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide mode (Pacific time)
+        id: mode
+        run: |
+          H=$(TZ=America/Los_Angeles date +%-H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"
+          elif [ "$H" = "13" ]; then M=night
+          elif [ "$H" = "1" ] || [ "$H" = "4" ]; then M=morning
+          else M=skip; fi
+          echo "Pacific hour $H -> $M"
+          echo "mode=$M" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.mode != 'skip'
+        with:
+          python-version: '3.12'
+
+      - name: Run scanner
+        if: steps.mode.outputs.mode != 'skip'
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+        run: |
+          if [ "${{ steps.mode.outputs.mode }}" = "night" ]; then python runner_watch.py; else python runner_watch.py --morning; fi
+
+      - name: Save lists to the repo (keeps 30 days)
+        if: steps.mode.outputs.mode != 'skip'
+        run: |
+          python - <<'PY'
+          import os, datetime as dt
+          cut = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+          for f in os.listdir('watchlists'):
+              if f[:10] < cut and f[:2] == '20':
+                  os.remove(os.path.join('watchlists', f))
+          PY
+          git config user.name "runner-watch-bot"
+          git config user.email "runner-watch-bot@users.noreply.github.com"
+          git add -A watchlists
+          git diff --cached --quiet || git commit -m "Runner watchlist $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT') (${{ steps.mode.outputs.mode }})"
+          git push
+
+      - name: Post summary to the "Runner Watchlist" issue
+        if: steps.mode.outputs.mode != 'skip'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh issue list --state open --search "Runner Watchlist in:title" --json number --jq '.[0].number')
+          if [ -z "$N" ]; then
+            N=$(gh issue create --title "Runner Watchlist" --body "Each scan posts its summary here as a comment." | grep -o '[0-9]*$')
+          fi
+          { echo "@${NOTIFY_USER}"; echo; cat watchlists/latest_summary.md; echo; echo "Full list: watchlists/ folder in this repo (CSV + TradingView import file)."; } > body.md
+          gh issue comment "$N" --body-file body.md
