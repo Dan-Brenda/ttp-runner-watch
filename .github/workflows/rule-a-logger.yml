@@ -1,0 +1,111 @@
+name: Rule A Signal Log
+
+# Runs in GitHub's cloud; your PC can be off. Times are Pacific (PT).
+# GitHub cron is UTC, so each run is listed twice (standard time and daylight time); the
+# "Decide mode" step skips the one at the wrong Pacific hour, and the script itself does nothing
+# if that date was already done, so a late or doubled run never logs or posts twice.
+# Market holidays and half days are skipped by the script using Alpaca's market calendar
+# (e.g. Thanksgiving Thu Nov 26: no runs; Fri Nov 27 half day: morning cover runs, no Rule A that evening).
+on:
+  schedule:
+    - cron: '25 1 * * 2-6'    # evening 5:25 PM PST (Mon-Fri PT = Tue-Sat UTC)
+    - cron: '25 0 * * 2-6'    # evening 5:25 PM PDT
+    - cron: '25 15 * * 1-5'   # morning 7:25 AM PST
+    - cron: '25 14 * * 1-5'   # morning 7:25 AM PDT
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'evening, morning or weekly'
+        required: true
+        default: evening
+        type: choice
+        options: [evening, morning, weekly]
+      date:
+        description: 'YYYY-MM-DD (blank = today PT)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: rule-a-logger
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NOTIFY_USER: Dan-Brenda          # GitHub username to @mention (push notification)
+      ISSUE: 1                         # issue the summaries are posted to
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide mode (Pacific time)
+        id: mode
+        run: |
+          H=$(TZ=America/Los_Angeles date +%-H)
+          DOW=$(TZ=America/Los_Angeles date +%u)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"
+          elif [ "$H" -ge 17 ] && [ "$H" -le 21 ]; then M=evening
+          elif [ "$H" -ge 7 ] && [ "$H" -le 11 ]; then M=morning
+          else M=skip; fi
+          W=no
+          if [ "$M" = "morning" ] && [ "$DOW" = "5" ]; then W=yes; fi
+          echo "Pacific hour $H, weekday $DOW -> $M (weekly stats: $W)"
+          echo "mode=$M" >> "$GITHUB_OUTPUT"
+          echo "weekly=$W" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.mode != 'skip'
+        with:
+          python-version: '3.12'
+
+      - name: Run Rule A logger
+        id: run
+        if: steps.mode.outputs.mode != 'skip'
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+        run: |
+          D="${{ inputs.date }}"
+          python rule_a_logger.py ${{ steps.mode.outputs.mode }} ${D:+--date $D}
+          { echo "@${NOTIFY_USER}"; echo; cat rule_a_summary.md; echo; echo "Log: signals.csv in this repo."; } > body_main.md
+
+      - name: Weekly live stats (Fridays after the morning run)
+        id: weekly
+        if: steps.mode.outputs.weekly == 'yes'
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+        run: |
+          python rule_a_logger.py weekly
+          { echo "@${NOTIFY_USER}"; echo; cat rule_a_summary.md; } > body_weekly.md
+
+      - name: Save the log to the repo (before posting, so a failed push never double-posts)
+        if: steps.mode.outputs.mode != 'skip'
+        run: |
+          git config user.name "rule-a-logger-bot"
+          git config user.email "rule-a-logger-bot@users.noreply.github.com"
+          git add signals.csv rule_a_state.json rule_a_sizing.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Rule A log $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT') (${{ steps.mode.outputs.mode }})"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0   # the runner-watch workflow also pushes to this repo
+            sleep 5
+          done
+          exit 1
+
+      - name: Post summary to the issue
+        if: steps.mode.outputs.mode != 'skip' && steps.run.outputs.post == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue comment "$ISSUE" --body-file body_main.md
+
+      - name: Post weekly stats to the issue
+        if: steps.mode.outputs.weekly == 'yes' && steps.weekly.outputs.post == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue comment "$ISSUE" --body-file body_weekly.md

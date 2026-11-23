@@ -13,3 +13,19 @@ Free Alpaca market data (15-minute delay). All times Pacific (PT).
 
 Secrets needed (Settings > Secrets and variables > Actions): `ALPACA_KEY`, `ALPACA_SECRET`.
 This is a where-to-look list, not a buy signal.
+
+## Rule A signal log (second workflow: `rule-a-logger.yml`, script `rule_a_logger.py`)
+Same rules as the corrected backtest (official 1:00 PM PT close, N=15 min, still +10%, $250k after-hours
+$ volume not counting the 1:00 PM auction candle, $0.50-$20, first signal of the evening only, no trade
+if a split takes effect next morning; short at the candle close, 25% stop, cover 7:00 AM PT).
+- Weekdays ~5:25 PM PT: logs every Rule A signal of the evening to `signals.csv` (status `open`), plus every
+  first fade candle that did not qualify (status `no trade`, with the reason).
+- Weekdays ~7:25 AM PT: fills in each open signal's result (`stopped` / `covered`), exit price and R after
+  1% slippage per side (`pnl_usd` also subtracts $1.50).
+- Fridays after the morning run: live stats vs the backtest (+0.33R per trade expected); warns after 20+
+  trades if live results trail by more than 0.5R per trade.
+- Summaries are posted to issue #1 with an @mention. Holidays and half days are skipped (Alpaca calendar).
+- Share size uses `rule_a_sizing.json` (same formula as the TradingView/thinkorswim TTP sizing inputs).
+  Update `max_loss_room_left` and the other values from your TTP dashboard when they change.
+- By hand: Actions tab > Rule A Signal Log > Run workflow (mode evening/morning/weekly, optional date).
+  Locally: `python rule_a_logger.py evening --date 2026-11-20`.

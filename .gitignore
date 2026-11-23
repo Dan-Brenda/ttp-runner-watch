@@ -2,3 +2,6 @@ alpaca_keys.txt
 config.ini
 body.md
 __pycache__/
+body_main.md
+body_weekly.md
+rule_a_summary.md

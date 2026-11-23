@@ -1,0 +1,10 @@
+{
+ "account_size": 5000,
+ "normal_risk_pct": 0.8,
+ "daily_pause_pct": 2.0,
+ "loss_so_far_today": 0,
+ "max_loss_room_left": 874.61,
+ "ext_hours_buying_power": 5000,
+ "max_trades_per_evening": 1,
+ "worst_gap_multiple": 2.5
+}
