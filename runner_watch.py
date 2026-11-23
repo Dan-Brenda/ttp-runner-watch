@@ -2,7 +2,7 @@
 
 Backtest 2016-2026 (5.4M stock-days): a +50% next-day move happens on 0.14% of small-cap days.
 Stocks under $5 that already had 2+ "spike days" (high 30%+ over the prior close) in the last
-60 days are 9x more likely; add today's volume 2x+ normal and it's ~34x (about 1 in 21).
+60 days are 9x more likely; add today's volume 2x+ normal with $1M+ traded and it's ~37x (about 1 in 20).
 This is a WHERE-TO-LOOK list, not a buy list: buying it blindly overnight lost money.
 Use it to focus on the names for Rule A (after hours) and the morning premarket check.
 
