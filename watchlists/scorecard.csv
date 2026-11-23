@@ -1,0 +1,145 @@
+list_date,next_date,symbol,tier,spike_days_60,rel_vol,price,next_open_pct,next_high_pct,next_close_pct,ran_50,tags
+2026-11-20,2026-11-23,MEDS,HOT,6,48.1,1.34,38.8,46.3,23.9,0,"HOT (volume), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,SEGG,HOT,2,11.4,0.7983,-0.8,17.8,7.9,0,"HOT (volume), down 80%+ from 1y high"
+2026-11-20,2026-11-23,LVWR,HOT,3,10.7,0.99,-1.0,16.2,-1.0,0,"HOT (volume), down 80%+ from 1y high"
+2026-11-20,2026-11-23,GOVX,HOT,2,9.8,1.81,-12.2,-3.3,-5.0,0,"HOT (volume), down 80%+ from 1y high"
+2026-11-20,2026-11-23,RAYA,HOT,2,8.9,0.6762,-14.2,-11.3,-11.3,0,"HOT (volume), down 80%+ from 1y high"
+2026-11-20,2026-11-23,MGN,HOT,6,6.0,3.825,3.3,9.3,4.8,0,"HOT (volume), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,ELOG,HOT,7,3.4,1.83,8.7,16.4,8.2,0,"HOT (volume), serial runner"
+2026-11-20,2026-11-23,SPWR,MOVER,2,2.0,2.59,0.4,30.3,11.2,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,SKYA,MOVER,2,1.7,2.18,5.0,8.5,-22.9,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,NUAI,MOVER,2,1.6,3.78,13.2,22.9,14.8,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,HUTG,MOVER,2,1.4,2.49,41.8,49.8,24.1,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,MSTX,MOVER,2,1.4,4.12,33.1,33.5,16.3,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,CRWG,MOVER,2,1.3,2.87,58.2,63.1,44.3,1,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,BGIN,MOVER,4,1.2,4.81,-6.7,17.0,10.6,0,"MOVER (10%+ today), serial runner"
+2026-11-20,2026-11-23,CYPH,MOVER,2,1.1,1.41,22.0,23.4,14.2,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,HOST,MOVER,2,1.1,1.53,4.6,19.6,11.8,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,LONA,MOVER,2,1.1,2.02,-2.0,6.8,-10.4,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,MRKR,MOVER,2,1.0,1.09,-0.9,-0.9,-7.3,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,QSI,MOVER,2,1.0,0.909,10.0,12.2,1.8,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,USDE,MOVER,5,1.0,3.51,23.1,25.1,16.1,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,GLND,MOVER,3,0.9,1.65,2.4,7.0,-6.1,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,QTEX,MOVER,2,0.9,1,9.0,9.5,-6.3,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,BIAF,MOVER,8,0.8,1.65,1.2,11.2,-8.5,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,ICCM,MOVER,2,0.8,0.8006,2.5,14.1,8.0,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,GNLN,MOVER,3,0.7,0.513,-2.5,-2.5,-10.0,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,SDEV,MOVER,8,0.7,0.5,14.7,24.5,10.9,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,HTCO,MOVER,2,0.6,1.13,0.9,8.0,0.0,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,INHD,MOVER,2,0.6,2.2,-10.0,-4.1,-12.7,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,BUUU,MOVER,3,0.4,3.29,0.9,47.1,34.0,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,GMM,MOVER,4,0.4,1.39,1.8,12.2,4.3,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,SVRE,MOVER,4,0.4,0.98,2.0,8.2,-6.1,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,CRMT,MOVER,4,0.3,0.7258,2.0,11.7,-2.8,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,LGHL,MOVER,4,0.3,0.71,-5.9,-1.4,-8.1,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,NCPL,MOVER,21,0.3,2.74,8.8,8.8,-11.3,0,"MOVER (10%+ today), serial runner"
+2026-11-20,2026-11-23,RZAI,MOVER,4,0.3,1.68,7.7,48.8,18.5,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,VEEA,MOVER,7,0.3,4.11,1.9,12.3,12.2,0,"MOVER (10%+ today), serial runner"
+2026-11-20,2026-11-23,AMOD,MOVER,6,0.2,0.6426,7.0,16.7,12.1,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,ANPA,MOVER,2,0.2,1.13,-7.1,8.0,4.4,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,BYAH,MOVER,3,0.2,0.8501,-6.7,17.6,5.9,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,RETO,MOVER,8,0.2,4.03,5.5,18.7,9.4,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,CNSY,MOVER,3,0.1,0.6301,0.5,22.2,14.3,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,HIHO,MOVER,2,0.1,1.43,9.1,9.1,4.2,0,MOVER (10%+ today)
+2026-11-20,2026-11-23,PAVS,MOVER,2,0.1,2.35,3.4,5.5,-0.4,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,PASW,MOVER,4,0.1,1.13,-11.5,-2.7,-7.5,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,POAS,MOVER,4,0.1,2.44,-13.5,-7.0,-12.7,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,RUBI,MOVER,3,0.1,0.61,4.1,6.6,2.5,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,SAIQ,MOVER,5,0.1,2.4,8.7,16.3,12.5,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,TDIC,MOVER,3,0.1,1.32,2.3,5.3,-1.5,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,TWG,MOVER,2,0.1,1.78,2.2,9.3,1.7,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,YMT,MOVER,5,0.1,1.22,5.7,7.8,4.9,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,CLRO,MOVER,6,0.0,4.34,12.9,15.2,1.8,0,"MOVER (10%+ today), serial runner"
+2026-11-20,2026-11-23,DKI,MOVER,2,0.0,0.9003,10.0,10.0,1.7,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,ELPW,MOVER,3,0.0,0.7559,-12.3,-3.0,-7.2,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,NUWE,MOVER,2,0.0,3.41,-4.4,1.8,-4.4,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,NWGL,MOVER,6,0.0,1.87,-2.1,9.1,4.8,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,RAIN,MOVER,4,0.0,0.7241,-0.6,3.6,-16.5,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,RCT,MOVER,4,0.0,1.49,12.8,25.5,11.4,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,VCIG,MOVER,3,0.0,2.66,-1.3,17.7,10.9,0,"MOVER (10%+ today), down 80%+ from 1y high"
+2026-11-20,2026-11-23,XLAB,MOVER,7,0.0,1.33,18.8,34.6,9.0,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,YMAT,MOVER,9,0.0,0.8001,5.7,28.7,14.3,0,"MOVER (10%+ today), down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,IPDN,WATCH,5,1.4,0.633,2.7,30.1,9.1,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,GRML,WATCH,4,1.2,2.99,4.0,11.4,8.4,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,VAI,WATCH,3,1.2,2.49,2.8,8.4,-4.8,0,
+2026-11-20,2026-11-23,GPRO,WATCH,4,1.1,0.508,8.3,10.2,-5.8,0,serial runner
+2026-11-20,2026-11-23,INDP,WATCH,3,1.1,2.82,5.7,9.2,0.4,0,
+2026-11-20,2026-11-23,MPU,WATCH,3,1.1,4.5,2.4,8.0,6.4,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,OKLL,WATCH,2,1.1,2.27,22.9,27.8,9.3,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,STAK,WATCH,6,1.1,1.9,6.8,24.2,21.1,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,NAUT,WATCH,3,0.9,2.12,7.1,9.9,4.2,0,
+2026-11-20,2026-11-23,ABLV,WATCH,3,0.8,2.16,0.0,26.9,25.0,0,
+2026-11-20,2026-11-23,BIRD,WATCH,3,0.8,1.065,6.1,10.8,5.2,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,AIFA,WATCH,2,0.7,2.78,11.5,23.7,17.6,0,
+2026-11-20,2026-11-23,MOBX,WATCH,3,0.7,1.71,10.5,12.3,-1.8,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,MNTK,WATCH,2,0.6,1.14,4.4,7.0,5.3,0,
+2026-11-20,2026-11-23,OPHI,WATCH,2,0.6,3.13,9.9,11.8,3.2,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,PDSB,WATCH,8,0.6,0.7774,-2.2,0.3,-25.4,0,serial runner
+2026-11-20,2026-11-23,RYDE,WATCH,2,0.6,1.07,-4.7,1.9,-14.0,0,
+2026-11-20,2026-11-23,TNON,WATCH,3,0.6,0.8972,10.3,20.4,14.8,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,TROO,WATCH,2,0.6,1.53,1.3,15.7,15.4,0,
+2026-11-20,2026-11-23,GTBP,WATCH,2,0.5,2.96,0.7,9.8,3.0,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,MRLN,WATCH,2,0.5,0.8,9.5,11.2,2.5,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,OLOX,WATCH,6,0.5,0.55,-1.9,2.6,-8.2,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,SKYQ,WATCH,2,0.5,0.64,2.8,16.0,10.7,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,BRAI,WATCH,4,0.4,1.48,19.9,71.6,25.0,1,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,JYD,WATCH,3,0.4,1.05,2.9,28.6,28.6,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,SCNI,WATCH,2,0.4,1.58,-0.6,2.5,-1.9,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,TLSA,WATCH,2,0.4,0.6206,-0.1,11.2,7.6,0,
+2026-11-20,2026-11-23,XTND,WATCH,3,0.4,1.65,7.9,9.1,-9.7,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,DAIC,WATCH,3,0.3,0.614,4.1,11.5,1.0,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,INO,WATCH,2,0.3,1.76,5.1,13.4,2.8,0,
+2026-11-20,2026-11-23,TCRT,WATCH,5,0.3,1.66,-5.4,3.6,0.6,0,serial runner
+2026-11-20,2026-11-23,ADVB,WATCH,2,0.2,1.65,-0.3,50.7,6.7,1,down 80%+ from 1y high
+2026-11-20,2026-11-23,BBCI,WATCH,2,0.2,1.15,8.7,30.4,9.6,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,HUBC,WATCH,5,0.2,1.06,7.5,7.5,-2.8,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,IPW,WATCH,3,0.2,1.16,-0.9,3.4,-0.9,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,MNDR,WATCH,3,0.2,0.9485,2.3,8.6,7.5,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,NTCL,WATCH,2,0.2,1.73,0.0,5.8,0.3,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,PSIG,WATCH,2,0.2,3.76,0.1,2.5,1.1,0,
+2026-11-20,2026-11-23,SNT,WATCH,2,0.2,1.72,8.1,19.2,6.4,0,
+2026-11-20,2026-11-23,SXTC,WATCH,4,0.2,2.645,3.9,4.7,2.5,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,UFG,WATCH,3,0.2,2.1,-0.5,5.7,-6.3,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,YHC,WATCH,2,0.2,1.59,1.3,10.7,1.3,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,AIXI,WATCH,7,0.1,1.61,4.3,9.3,3.7,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,AXNX,WATCH,4,0.1,0.8301,0.2,8.4,0.7,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,BRFH,WATCH,4,0.1,0.7117,4.3,9.9,2.1,0,serial runner
+2026-11-20,2026-11-23,BTOC,WATCH,3,0.1,1.79,-8.4,-2.8,-11.2,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,CRMN,WATCH,2,0.1,0.847,-2.0,-0.7,-3.3,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,CRE,WATCH,2,0.1,2.3,0.0,3.8,-2.2,0,
+2026-11-20,2026-11-23,FFTT,WATCH,5,0.1,2.77,1.4,1.4,1.1,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,GP,WATCH,5,0.1,2.81,-1.6,6.8,-13.5,0,serial runner
+2026-11-20,2026-11-23,HCAI,WATCH,4,0.1,2.34,-5.1,15.4,15.4,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,HCTI,WATCH,3,0.1,2.875,12.0,12.0,-0.2,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,JLHL,WATCH,2,0.1,4.325,1.7,6.9,4.5,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,MKDW,WATCH,5,0.1,1.35,3.0,4.4,-7.4,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,NCI,WATCH,2,0.1,4.02,-3.7,4.5,-3.2,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,ONCO,WATCH,7,0.1,2.89,2.4,16.6,6.6,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,PFAI,WATCH,2,0.1,2.37,0.0,1.5,-3.0,0,
+2026-11-20,2026-11-23,PSNYW,WATCH,3,0.1,2.7899,-0.7,2.9,-0.4,0,
+2026-11-20,2026-11-23,SLND,WATCH,2,0.1,0.8112,0.5,0.5,-9.4,0,
+2026-11-20,2026-11-23,SLSN,WATCH,2,0.1,1.41,3.5,19.9,9.2,0,
+2026-11-20,2026-11-23,SMX,WATCH,5,0.1,2.7,-10.0,-9.8,-23.3,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,STKH,WATCH,2,0.1,1.57,0.0,2.4,-0.6,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,TGL,WATCH,4,0.1,3.88,-1.0,-1.0,-18.9,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,WFF,WATCH,8,0.1,1.07,0.0,0.0,-2.8,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,XCH,WATCH,6,0.1,2.775,26.5,53.5,47.7,1,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,AIMD,WATCH,2,0.0,1.18,-0.8,2.8,-7.6,0,
+2026-11-20,2026-11-23,BKYI,WATCH,4,0.0,2,2.5,4.5,2.0,0,serial runner
+2026-11-20,2026-11-23,CHOW,WATCH,4,0.0,3.36,0.0,3.6,-0.6,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,EHGO,WATCH,2,0.0,1.3,1.5,5.3,-6.9,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,FCUV,WATCH,3,0.0,3.94,1.0,2.1,-13.7,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,FLYE,WATCH,7,0.0,1.57,2.5,6.7,0.0,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,FRGT,WATCH,10,0.0,0.5801,0.0,8.6,-8.4,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,FTFT,WATCH,7,0.0,3.15,2.5,17.0,9.5,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,IPST,WATCH,2,0.0,1.465,-2.4,5.8,3.1,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,NOMA,WATCH,2,0.0,1.2,-3.3,25.0,13.3,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,OFAL,WATCH,5,0.0,2.12,0.5,5.7,1.4,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,PMAX,WATCH,5,0.0,0.5602,7.4,14.9,12.4,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,POM,WATCH,4,0.0,1.695,-5.6,5.0,0.3,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,SGRX,WATCH,7,0.0,2.18,0.9,7.8,4.6,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,TNMG,WATCH,3,0.0,2.12,1.9,9.9,4.7,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,VSA,WATCH,2,0.0,1.64,-5.8,0.6,-0.6,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,WCT,WATCH,2,0.0,2.4,2.5,16.3,-7.9,0,down 80%+ from 1y high
+2026-11-20,2026-11-23,WORX,WATCH,5,0.0,1.09,6.9,9.2,5.5,0,"down 80%+ from 1y high, serial runner"
+2026-11-20,2026-11-23,XHLD,WATCH,3,0.0,0.6402,-0.8,8.6,-1.5,0,down 80%+ from 1y high
