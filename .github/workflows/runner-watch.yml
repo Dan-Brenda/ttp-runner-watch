@@ -1,16 +1,10 @@
 name: Runner Watchlist
 
 # Runs in GitHub's cloud; your PC can be off. Times are Pacific (PT).
-# GitHub cron is UTC, so each run is listed twice (standard time and daylight time);
-# the "Decide mode" step skips the one that lands at the wrong Pacific hour.
+# Timing: Claude scheduled tasks start each run on time by updating triggers/runner-watch.txt
+# (weekdays 1:22 AM and 4:07 AM PT premarket, 1:22 PM PT night list). GitHub's own cron was
+# removed because it did not fire reliably for this new repo. Manual runs: Actions > Run workflow.
 on:
-  schedule:
-    - cron: '22 21 * * 1-5'   # night list 1:22 PM PST
-    - cron: '22 20 * * 1-5'   # night list 1:22 PM PDT
-    - cron: '22 9 * * 1-5'    # premarket 1:22 AM PST
-    - cron: '22 8 * * 1-5'    # premarket 1:22 AM PDT
-    - cron: '7 12 * * 1-5'    # premarket 4:07 AM PST
-    - cron: '7 11 * * 1-5'    # premarket 4:07 AM PDT
   push:                       # Claude's scheduled tasks start runs on time by updating this file
     branches: [main]
     paths: ['triggers/runner-watch.txt']
@@ -80,8 +74,13 @@ jobs:
           git config user.name "runner-watch-bot"
           git config user.email "runner-watch-bot@users.noreply.github.com"
           git add -A watchlists
-          git diff --cached --quiet || git commit -m "Runner watchlist $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT') (${{ steps.mode.outputs.mode }})"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Runner watchlist $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT') (${{ steps.mode.outputs.mode }})"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0   # other workflows and Claude's journal also push here
+            sleep 5
+          done
+          exit 1
 
       - name: Post summary to the "Runner Watchlist" issue
         if: steps.mode.outputs.mode != 'skip'

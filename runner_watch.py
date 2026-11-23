@@ -101,6 +101,52 @@ def iso(t):
     return t.strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
+SCORECARD = None  # set in night(): one-line summary of how the previous night list did
+
+
+def score_previous(daily, today):
+    """Score the most recent earlier night list against today's daily bars and append to scorecard.csv."""
+    global SCORECARD
+    if not os.path.isdir(OUT):
+        return
+    prev = sorted(f for f in os.listdir(OUT) if f.endswith('_night.csv') and f[:10] < today)
+    if not prev:
+        return
+    rows = list(csv.DictReader(open(os.path.join(OUT, prev[-1]))))
+    sc_path = os.path.join(OUT, 'scorecard.csv')
+    done = set()
+    if os.path.exists(sc_path):
+        done = {(r['list_date'], r['symbol']) for r in csv.DictReader(open(sc_path))}
+    out = []
+    for r in rows:
+        b = daily.get(r['symbol'])
+        if not b or b[-1]['t'][:10] != today or (r['date'], r['symbol']) in done:
+            continue
+        ref = float(r['price'])
+        hi = b[-1]['h'] / ref - 1; cl = b[-1]['c'] / ref - 1; op = b[-1]['o'] / ref - 1
+        tier = 'HOT' if 'HOT' in r['tags'] else ('MOVER' if 'MOVER' in r['tags'] else 'WATCH')
+        out.append(dict(list_date=r['date'], next_date=today, symbol=r['symbol'], tier=tier,
+                        spike_days_60=r['spike_days_60'], rel_vol=r['rel_vol'], price=r['price'],
+                        next_open_pct=round(op * 100, 1), next_high_pct=round(hi * 100, 1),
+                        next_close_pct=round(cl * 100, 1), ran_50=int(hi >= 0.5), tags=r['tags']))
+    if not out:
+        return
+    new = not os.path.exists(sc_path)
+    with open(sc_path, 'a', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=list(out[0])); new and w.writeheader(); w.writerows(out)
+    allr = list(csv.DictReader(open(sc_path)))
+    def rate(rs):
+        return f"{sum(int(x['ran_50']) for x in rs)}/{len(rs)}" if rs else '0/0'
+    parts = []
+    for t in ('HOT', 'MOVER', 'WATCH'):
+        y = [x for x in out if x['tier'] == t]; c = [x for x in allr if x['tier'] == t]
+        parts.append(f"{t} {rate(y)} (all-time {rate(c)})")
+    best = sorted(out, key=lambda x: -x['next_high_pct'])[:3]
+    SCORECARD = (f"Scorecard for the {out[0]['list_date']} list (ran +50% at some point today): " + ', '.join(parts) +
+                 '. Biggest: ' + ', '.join(f"{x['symbol']} high {x['next_high_pct']:+.0f}% / close {x['next_close_pct']:+.0f}%" for x in best) +
+                 '. Backtest expects about 1 in 21 HOT and 1 in 30 MOVER.')
+
+
 def night():
     info = universe()
     syms = sorted(info)
@@ -116,6 +162,10 @@ def night():
     if last != dt.datetime.now(ET).date().isoformat():
         msg = f'No market session today (latest data {last}). No new list; mornings keep using the last one.'
         print(msg); summary(msg); return
+    try:
+        score_previous(daily, last)
+    except Exception as e:
+        print('scorecard skipped:', e)
     rows = []
     for s, b in daily.items():
         if len(b) < 30:
@@ -205,6 +255,8 @@ def summarize(rows, mode):
     if mode == 'night':
         n_hot = sum(1 for r in rows if 'HOT' in r['tags']); n_mov = sum(1 for r in rows if 'MOVER' in r['tags'])
         L.append(f'**Night list, {now}**: {len(rows)} names, {n_hot} HOT, {n_mov} MOVER (data {rows[0]["date"]})')
+        if SCORECARD:
+            L.append('\n' + SCORECARD)
         ah = [r for r in rows if 'AH SPIKE' in r['tags']]
         if ah:
             L.append('\n**After-hours spikes (check Rule A):**')
