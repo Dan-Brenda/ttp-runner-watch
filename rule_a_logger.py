@@ -12,8 +12,9 @@ Same rules as the corrected backtest (research/strategies/rule_a.py, N=15 min, S
   trade     = short at the candle close, stop 25% above, cover at the open of the first bar at/after
               7:00 AM PT next trading day (stop fills at the stop, or the bar's open if it gapped)
   R         = after 1% slippage per side (backtest: +0.33R per trade incl. $1.50 commission at $40)
-  phase     = 'live' from Mon 2026-11-23 (the forward test); earlier signals are 'pre-log' and are
-              never counted in the Friday stats or the 30-signal forward test
+  phase     = 'live' from Mon 2026-11-23 (the forward test); earlier signals are 'pre-log'; early-close
+              days (1:00 PM ET close, window 10:00-10:15 AM PT) are 'watch-only'. Only 'live' is ever
+              counted in the Friday stats or the 30-signal forward test
 
 Usage (all times PT; free Alpaca data is delayed 15 min):
   python rule_a_logger.py evening [--date YYYY-MM-DD]   after 5:16 PM PT: log that evening's signals
@@ -119,7 +120,9 @@ def calendar(d0, d1):
         d = dt.date.fromisoformat(r['date'])
         o = dt.datetime.combine(d, dt.time.fromisoformat(r['open']), ET)
         c = dt.datetime.combine(d, dt.time.fromisoformat(r['close']), ET)
-        _cal[d] = dict(open=o, close=c, post=dt.datetime.combine(d, dt.time(20, 0), ET), half=c.time() != dt.time(16, 0))
+        sc = str(r.get('session_close') or '2000').replace(':', '').zfill(4)        # after-hours end, ET
+        post = dt.datetime.combine(d, dt.time(int(sc[:2]), int(sc[2:])), ET)
+        _cal[d] = dict(open=o, close=c, post=post, half=c.time() != dt.time(16, 0))
     return _cal
 
 
@@ -208,13 +211,17 @@ def sizing(P):
     return risk, shares
 
 
-def phase(d):
-    """'pre-log' = logged after the fact before the forward test started; not counted in the stats."""
+def phase(d, early=False):
+    """'live' counts in the forward test. 'pre-log' = logged after the fact before the forward test
+    started; 'watch-only' = early-close day (1:00 PM ET close). Neither is ever counted."""
+    if early:
+        return 'watch-only'
     return 'live' if d >= FORWARD_START else 'pre-log'
 
 
 def tag(r):
-    return ' (pre-log, not counted)' if r.get('phase') == 'pre-log' else ''
+    return {'pre-log': ' (pre-log, not counted)',
+            'watch-only': ' (watch-only: early close, not counted)'}.get(r.get('phase'), '')
 
 
 def pt(t):
@@ -251,11 +258,9 @@ def evening(d, P, force=False):
     ses = session(d)
     if not ses:
         return write_summary(P, f'No market session on {d}: no Rule A.', post=False)
-    if ses['half']:
-        st['evening_done'].append(str(d)); save_state(P, st)
-        return write_summary(P, f'{d} is a half day (close {ses["close"].astimezone(PT):%I:%M %p} PT): no Rule A.', post=False)
+    early = ses['half']   # early close: same rules from the 1:00 PM ET close, logged as watch-only
     if dt.datetime.now(UTC) < ses['post'] + dt.timedelta(minutes=16):
-        sys.exit('After-hours data for this date is not complete yet (run after 5:16 PM PT).')
+        sys.exit(f"After-hours data for {d} is not complete yet (run after {(ses['post'] + dt.timedelta(minutes=16)).astimezone(PT):%I:%M %p} PT).")
     syms = universe()
     print(f'{d}: {len(syms)} stocks; daily bars...', flush=True)
     day0 = dt.datetime.combine(d, dt.time(0), ET)
@@ -287,7 +292,7 @@ def evening(d, P, force=False):
             x['why'].append('size 0 at current sizing')
         status = 'no trade' if x['why'] else 'open'
         taken += status == 'open'
-        new.append(dict(signal_date=str(d), phase=phase(d), symbol=x['symbol'], status=status, reason='; '.join(x['why']),
+        new.append(dict(signal_date=str(d), phase=phase(d, early), symbol=x['symbol'], status=status, reason='; '.join(x['why']),
                         entry_time_pt=pt(x['t']), entry=round(x['entry'], 4),
                         stop=round(x['entry'] * (1 + STOP), 4) if status == 'open' else '',
                         shares=sh if status == 'open' else '', risk_usd=round(risk, 2) if status == 'open' else '',
@@ -297,6 +302,10 @@ def evening(d, P, force=False):
     save_rows(P, rows + new)
     st['evening_done'] = sorted(set(st['evening_done']) | {str(d)}); save_state(P, st)
     L = [f'**Rule A evening {d}** ({len(keep)} after-hours spikers checked, data delayed 15 min)']
+    if early:
+        L.append(f"_Early close today ({c_t.astimezone(PT):%I:%M %p} PT): Rule A window "
+                 f"{c_t.astimezone(PT):%I:%M}-{(c_t + dt.timedelta(minutes=MAX_MIN)).astimezone(PT):%I:%M %p} PT, "
+                 f"signals are WATCH-ONLY and never count toward the forward test._")
     t = [r for r in new if r['status'] == 'open']
     if t:
         for r in t:

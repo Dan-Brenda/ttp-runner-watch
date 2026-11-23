@@ -25,8 +25,12 @@ if a split takes effect next morning; short at the candle close, 25% stop, cover
 - Fridays after the morning run: live stats vs the backtest (+0.33R per trade expected); warns after 20+
   trades if live results trail by more than 0.5R per trade.
 - `phase` column: signals from Mon 2026-11-23 on are `live` (the forward test, 30 signals); the Nov 16-20
-  backfill (FGL, FCHL, MACI) is `pre-log` and is never counted in the Friday stats or the forward test.
-- Summaries are posted to issue #1 with an @mention. Holidays and half days are skipped (Alpaca calendar).
+  backfill (FGL, FCHL, MACI) is `pre-log` and early-close days are `watch-only`; neither is ever counted
+  in the Friday stats or the forward test.
+- Summaries are posted to issue #1 with an @mention. Holidays are skipped (Alpaca calendar).
+- Early-close days (1:00 PM ET close, e.g. Nov 27 and Dec 24, 2026): same rules from the 1:00 PM ET close
+  (window 10:00-10:15 AM PT, cover 7:00 AM PT next trading day), logged as `watch-only` and never counted.
+  Backtest 2016-2025: no qualifying signal on any of the 21 early-close days (wider 30/60-min windows lost).
 - Share size uses `rule_a_sizing.json` (same formula as the TradingView/thinkorswim TTP sizing inputs).
   Update `max_loss_room_left` and the other values from your TTP dashboard when they change.
 - By hand: Actions tab > Rule A Signal Log > Run workflow (mode evening/morning/weekly, optional date).

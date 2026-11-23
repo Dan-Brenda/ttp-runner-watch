@@ -4,8 +4,9 @@ name: Rule A Signal Log
 # GitHub cron is UTC, so each run is listed twice (standard time and daylight time); the
 # "Decide mode" step skips the one at the wrong Pacific hour, and the script itself does nothing
 # if that date was already done, so a late or doubled run never logs or posts twice.
-# Market holidays and half days are skipped by the script using Alpaca's market calendar
-# (e.g. Thanksgiving Thu Nov 26: no runs; Fri Nov 27 half day: morning cover runs, no Rule A that evening).
+# Market holidays are skipped by the script using Alpaca's market calendar (e.g. Thanksgiving Thu Nov 26).
+# Early-close days (1:00 PM ET close, e.g. Fri Nov 27 and Thu Dec 24): Rule A runs from the 1:00 PM ET
+# close (window 10:00-10:15 AM PT, after-hours ends 2:00 PM PT); signals are logged as 'watch-only'.
 on:
   schedule:
     - cron: '25 1 * * 2-6'    # evening 5:25 PM PST (Mon-Fri PT = Tue-Sat UTC)
