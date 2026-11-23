@@ -21,7 +21,9 @@ OUT = os.path.join(HERE, 'watchlists')
 
 # ---- filters (from the precursor backtest; change only after re-testing) ----
 MIN_PX, MAX_PX = 0.50, 5.00
-MIN_AVG_DVOL = 200_000          # 20-day average $ volume
+MIN_AVG_DVOL = 1_000_000        # 20-day average $ volume (raised from $200k on 2026-11-23: drop dead names)
+MIN_TODAY_DVOL = 1_000_000      # HOT / MOVER need $1M+ traded today (backtest: HOT keeps 95% of runners)
+MIN_PM_DVOL = 100_000           # premarket movers need $100k+ traded premarket to count
 SPIKE = 0.30                    # a "spike day": high >= 30% above prior close
 MIN_SPIKES = 2                  # spike days in the prior 60 sessions
 HOT_RV = 2.0                    # today's volume vs 20-day average
@@ -187,8 +189,10 @@ def night():
         rv = v[-1] / avg_v
         big20 = max(r for r in rng[-21:-1] if r is not None)
         off_hi = px / max(h[-250:]) - 1
-        hot = rv >= HOT_RV                      # ~34x normal odds of a +50% next day
-        mover = abs(today) >= HOT_MOVE          # ~25x
+        today_dv = c[-1] * v[-1]
+        real = today_dv >= MIN_TODAY_DVOL
+        hot = rv >= HOT_RV and real             # ~37x normal odds of a +50% next day (1 in 20)
+        mover = abs(today) >= HOT_MOVE and real  # ~22x (1 in 33)
         tags = []
         if hot: tags.append('HOT (volume)')
         elif mover: tags.append('MOVER (10%+ today)')
@@ -198,7 +202,7 @@ def night():
         a = info.get(s, {})
         rows.append(dict(symbol=s, date=b[-1]['t'][:10], price=round(px, 4), today_pct=round(today * 100, 1),
                          rel_vol=round(rv, 1), spike_days_60=spikes, biggest_spike_20d_pct=round(big20 * 100),
-                         off_1y_high_pct=round(off_hi * 100), avg_dvol_k=round(avg_dv / 1000),
+                         off_1y_high_pct=round(off_hi * 100), avg_dvol_k=round(avg_dv / 1000), today_dvol_k=round(today_dv / 1000),
                          shortable='yes' if a.get('shortable') else 'no', easy_to_borrow='yes' if a.get('easy_to_borrow') else 'no',
                          ah_pct='', tags=', '.join(tags), hot=hot, tier=0 if hot else (1 if mover else 2)))
     # after-hours move for the list (16:00-20:00 ET today)
@@ -240,7 +244,11 @@ def morning():
                 r['pm_dvol_k'] = round(sum(x['c'] * x['v'] for x in b) / 1000)
             else:
                 r['pm_pct'] = r['pm_high_pct'] = r['pm_dvol_k'] = ''
-    rows.sort(key=lambda r: -(r['pm_pct'] if r.get('pm_pct') != '' else -999))
+    # real movers first (enough premarket $ volume), each group sorted by premarket $ volume
+    def key(r):
+        dv = float(r['pm_dvol_k']) if r.get('pm_dvol_k') not in ('', None) else -1
+        return (0 if dv * 1000 >= MIN_PM_DVOL else 1, -dv)
+    rows.sort(key=key)
     save(rows, 'morning')
 
 
@@ -263,19 +271,25 @@ def summarize(rows, mode):
             L += [f"- {r['symbol']} ${float(r['price']):.3f}, today {float(r['today_pct']):+.1f}%, AH {float(r['ah_pct']):+.1f}%, rel vol {float(r['rel_vol']):.1f}x, {r['spike_days_60']} spike days" for r in ah]
         hot = [r for r in rows if 'HOT' in r['tags']][:10]
         if hot:
-            L.append('\n**HOT (volume 2x+, ~34x odds of a +50% day):**')
+            L.append('\n**HOT (volume 2x+ and $1M+ today, ~37x odds of a +50% day):**')
             L += [f"- {r['symbol']} ${float(r['price']):.3f}, today {float(r['today_pct']):+.1f}%, rel vol {float(r['rel_vol']):.1f}x, {r['spike_days_60']} spike days" + (f", AH {float(r['ah_pct']):+.1f}%" if r['ah_pct'] not in ('', None) else '') + (f" ({r['tags'].replace('HOT (volume), ', '')})" if ', ' in r['tags'] else '') for r in hot]
         d2 = [r['symbol'] for r in rows if 'DAY-2' in r['tags']]
         if d2:
             L.append('\nDay-2 runners: ' + ', '.join(d2))
     else:
-        movers = [r for r in rows if r.get('pm_pct') not in ('', None) and (float(r['pm_pct']) >= 10 or float(r['pm_high_pct']) >= 20)]
+        movers = [r for r in rows if r.get('pm_pct') not in ('', None) and float(r['pm_dvol_k']) * 1000 >= MIN_PM_DVOL
+                  and (float(r['pm_pct']) >= 10 or float(r['pm_high_pct']) >= 20)]
+        thin = [r for r in rows if r.get('pm_pct') not in ('', None) and float(r['pm_dvol_k']) * 1000 < MIN_PM_DVOL
+                and (float(r['pm_pct']) >= 10 or float(r['pm_high_pct']) >= 20)]
         L.append(f'**Premarket check, {now}** (list from the last night run)')
         if movers:
             L += [f"- {r['symbol']} ${float(r['price']):.3f} close, PM {float(r['pm_pct']):+.1f}%, PM high {float(r['pm_high_pct']):+.1f}%, PM ${r['pm_dvol_k']}k, {r['spike_days_60']} spike days" for r in movers[:15]]
         else:
             top = [r for r in rows if r.get('pm_pct') not in ('', None)][:3]
-            L.append('No big premarket movers on the list yet.' + (' Top: ' + ', '.join(f"{r['symbol']} {float(r['pm_pct']):+.1f}%" for r in top) if top else ''))
+            L.append('No premarket movers with real volume ($100k+) on the list yet.')
+        if thin:
+            L.append('Moving on thin volume (ignore unless volume picks up): ' +
+                     ', '.join(f"{r['symbol']} {float(r['pm_pct']):+.0f}% on ${r['pm_dvol_k']}k" for r in thin[:6]))
         L.append('\nData delayed 15 min. Regular open 6:30 AM PT.')
     L.append('\n_Where to look, not a buy signal. Rule A rules and earnings check still apply._')
     summary('\n'.join(L))
