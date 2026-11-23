@@ -26,7 +26,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-11-19,pre-log,YFOR,no trade,"late (20 min after the close); faded too far (+2.6%, need +10%)",2026-11-19 13:20,1.1597,,,,1.13,2.6,2484355,20,,,,
 2026-11-19,pre-log,MYSZ,no trade,"late (67 min after the close); faded too far (+2.8%, need +10%)",2026-11-19 14:07,0.73,,,,0.71,2.8,743538,67,,,,
 2026-11-19,pre-log,RAYA,no trade,"late (103 min after the close); faded too far (+7.6%, need +10%)",2026-11-19 14:43,0.5281,,,,0.491,7.6,1063187,103,,,,
-2026-11-20,pre-log,MACI,open,,2026-11-20 13:13,16.01,20.0125,9,40.0,13.3,20.4,2049215,13,,,,
+2026-11-20,pre-log,MACI,covered,"ticker changed: SPAC merger closed Nov 20, MACI became EVRL on Nov 23; exit = EVRL 7:00 AM PT open (filled by hand)",2026-11-20 13:13,16.01,20.0125,9,40.0,13.3,20.4,2049215,13,2026-11-23 07:00,8.08,1.94,67.7
 2026-11-20,pre-log,WETO,no trade,price under $0.50,2026-11-20 13:15,0.2682,,,,0.1584,69.3,664143,15,,,,
 2026-11-20,pre-log,GMEX,no trade,late (18 min after the close); AH $ volume $247k < $250k; price under $0.50,2026-11-20 13:18,0.2125,,,,0.192,10.7,247169,18,,,,
 2026-11-20,pre-log,GOVX,no trade,late (43 min after the close),2026-11-20 13:43,2.31,,,,1.81,27.6,4948693,43,,,,

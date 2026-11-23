@@ -12,3 +12,6 @@ Run problems:
 Live forward-test stats: 0 of 30 live signals (forward test starts with tonight's 2026-11-23 signals). Sample too small to judge.
 Pre-log reference (not counted): FGL +1.56R, FCHL +3.72R covered; MACI open.
 Plan reminder: realistic +0.10 to +0.20R per trade (backtest +0.33R). After 30 live signals: mean below 0 = stop; 0 to +0.1R = stay at $20 risk; above +0.1R = confirmed.
+
+## 2026-11-23 7:50 AM PT MACI resolved (by hand)
+MACI stopped trading after Friday because its SPAC merger closed on Nov 20; the shares became EVRL on Monday Nov 23. EVRL opened the 7:00 AM PT minute at 8.08 (high since the switch 12.11, well under the 20.01 stop). Treating EVRL's 7:00 AM PT open as the cover: +1.94R (+$67.70 at $40 risk). Pre-log, not counted. Lesson: a SPAC whose merger closes that day changes ticker overnight; the evening check now looks for this. Logger fixes: data requests stay outside the free plan's last 15 minutes (the 7:25 AM run had failed with HTTP 403), overdue open signals are retried each morning, and a signal with no trades after the cover time is flagged for a manual check.

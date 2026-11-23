@@ -80,6 +80,8 @@ def get(url):
 
 
 def bars(symbols, timeframe, start, end, batch):
+    # the free plan refuses SIP data from the last 15 minutes (HTTP 403), so never ask for it
+    end = min(end, dt.datetime.now(UTC) - dt.timedelta(minutes=16))
     out = {}
     for i in range(0, len(symbols), batch):
         tok = None
@@ -342,8 +344,12 @@ def morning(d, P, force=False):
         if r['status'] != 'open':
             continue
         sd = dt.date.fromisoformat(r['signal_date'])
-        if next_trading_day(sd) != d:
+        if next_trading_day(sd) > d:      # not due yet; earlier due dates are retried (catch-up)
             continue
+        if next_trading_day(sd) != d:
+            exit_t = dt.datetime.combine(next_trading_day(sd), EXIT_PT, PT)
+        else:
+            exit_t = dt.datetime.combine(d, EXIT_PT, PT)
         entry_t = dt.datetime.fromisoformat(r['entry_time_pt']).replace(tzinfo=PT)
         b = sorted(bars([r['symbol']], '1Min', entry_t + dt.timedelta(minutes=1), exit_t + dt.timedelta(minutes=15), 1)
                    .get(r['symbol'], []), key=lambda x: x['t'])
@@ -355,7 +361,12 @@ def morning(d, P, force=False):
             if x['h'] >= stop:
                 out = ('stopped', x['t'], max(stop, x['o'])); break
         if out is None:
-            L.append(f"- {r['symbol']}: no bar at/after 7:00 AM PT yet (halted?). Still open."); continue
+            last = b[-1]['t'].astimezone(PT).strftime('%a %b %d %I:%M %p') if b else 'none'
+            if 'halt or ticker change' not in (r.get('reason') or ''):
+                r['reason'] = (r.get('reason') or '') + ('; ' if r.get('reason') else '') + \
+                    f'no trades after {last} PT: check for a halt or ticker change'
+            L.append(f"- {r['symbol']}: no trades at or after 7:00 AM PT (last trade {last} PT). Possible halt or "
+                     f"ticker change; still open, needs a manual check."); continue
         R = result(e, out[2])
         r.update(status=out[0], exit_time_pt=pt(out[1]), exit=round(out[2], 4), R=round(R, 3),
                  pnl_usd=round(int(r['shares'] or 0) * (e * (1 - SLIP) - out[2] * (1 + SLIP)) - COMMISSION, 2))
