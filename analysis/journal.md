@@ -15,3 +15,26 @@ Plan reminder: realistic +0.10 to +0.20R per trade (backtest +0.33R). After 30 l
 
 ## 2026-11-23 7:50 AM PT MACI resolved (by hand)
 MACI stopped trading after Friday because its SPAC merger closed on Nov 20; the shares became EVRL on Monday Nov 23. EVRL opened the 7:00 AM PT minute at 8.08 (high since the switch 12.11, well under the 20.01 stop). Treating EVRL's 7:00 AM PT open as the cover: +1.94R (+$67.70 at $40 risk). Pre-log, not counted. Lesson: a SPAC whose merger closes that day changes ticker overnight; the evening check now looks for this. Logger fixes: data requests stay outside the free plan's last 15 minutes (the 7:25 AM run had failed with HTTP 403), overdue open signals are retried each morning, and a signal with no trades after the cover time is flagged for a manual check.
+
+## 2026-11-23 1:22 PM PT night list
+Run: triggered 1:23 PM PT, bot commit 1:25 PM PT. 94 names, 7 HOT, 13 MOVER (data 2026-11-23). AH figures were taken about 25 minutes into after-hours, so they are early.
+
+Scorecard (Fri 2026-11-20 list, scored on today's session, ran +50% at some point):
+- HOT 0/7 (all-time 0/7). MOVER 1/53 (all-time 1/53, CRWG). WATCH 3/84 (all-time 3/84: BRAI, ADVB, XCH).
+- Backtest expects about 1 in 21 HOT and 1 in 30 MOVER. Only 7 scored HOT names so far; far below 50, so the sample is too small to judge.
+- Closest HOT miss: MEDS opened +38.8%, high +46.3%, closed +23.9%. Three of the four hits came from the WATCH tier.
+
+HOT names:
+- WETO $0.54: +240% today, rel vol 60.2x, $159.6M traded vs $2.8M average, 6 spike days, AH -4.2%. Only DAY-2 RUNNER tonight. Shows -100% from 1y high (rounded; likely reverse-split history). New to the list tonight.
+- MEDS $1.66: second straight night as HOT (+84.1% Fri, +23.9% today), rel vol 9.0x, 7 spike days, $99.0M traded, AH -6.0%.
+- SMX $2.07: HOT on volume while down 23.3% today, rel vol 2.6x, 5 spike days, AH flat.
+- BRAI $1.85: Friday WATCH name that hit +71.6% today and closed +25.0%; now HOT, rel vol 2.1x, 4 spike days. AH -9.7%, the weakest AH move among the HOT names.
+- MSS $1.20: +9.1%, rel vol 2.1x, biggest 20-day spike +151%, AH +4.2% (only HOT name up meaningfully AH). New tonight.
+- PSIG $3.80: +1.1%, rel vol 2.1x, the only HOT name not down 80%+ from its 1y high (-68%).
+- SPWR $2.88: +11.2%, rel vol 2.0x, today's dollar volume $1.12M, barely over the $1M floor.
+
+AH SPIKE (check Rule A): none tagged tonight. For reference, the Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified.
+
+Repeats and day-2: 87 of 94 names were also on the 2026-11-22 night list (Fri data); only one previous night file exists. New tonight: WETO, MSS, PARA, SRTM, AUUD, CYAB, SMTK. Fri MOVER CRWG (high +63.1%, close +44.3%) is a MOVER again with $127.7M traded. Fri HOT names LVWR, SEGG and RAYA dropped to lower tiers. DAY-2 RUNNER: WETO only.
+
+Other facts: only 3 of 94 names show easy-to-borrow at Alpaca (CYPH, MNTK, NAUT); the rest show not shortable there, so TTP locate availability is the deciding check for any short idea.
