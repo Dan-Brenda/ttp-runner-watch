@@ -11,6 +11,9 @@ on:
     - cron: '22 8 * * 1-5'    # premarket 1:22 AM PDT
     - cron: '7 12 * * 1-5'    # premarket 4:07 AM PST
     - cron: '7 11 * * 1-5'    # premarket 4:07 AM PDT
+  push:                       # Claude's scheduled tasks start runs on time by updating this file
+    branches: [main]
+    paths: ['triggers/runner-watch.txt']
   workflow_dispatch:
     inputs:
       mode:
@@ -42,6 +45,9 @@ jobs:
         run: |
           H=$(TZ=America/Los_Angeles date +%-H)
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            M=$(head -n1 triggers/runner-watch.txt | awk '{print $1}')
+            case "$M" in night|morning) ;; *) M=skip ;; esac
           elif [ "$H" = "13" ]; then M=night
           elif [ "$H" = "1" ] || [ "$H" = "4" ]; then M=morning
           else M=skip; fi

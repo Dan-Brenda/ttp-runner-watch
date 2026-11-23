@@ -13,6 +13,9 @@ on:
     - cron: '25 0 * * 2-6'    # evening 5:25 PM PDT
     - cron: '25 15 * * 1-5'   # morning 7:25 AM PST
     - cron: '25 14 * * 1-5'   # morning 7:25 AM PDT
+  push:                       # Claude's scheduled tasks start runs on time by updating this file
+    branches: [main]
+    paths: ['triggers/rule-a-logger.txt']
   workflow_dispatch:
     inputs:
       mode:
@@ -50,6 +53,9 @@ jobs:
           H=$(TZ=America/Los_Angeles date +%-H)
           DOW=$(TZ=America/Los_Angeles date +%u)
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            M=$(head -n1 triggers/rule-a-logger.txt | awk '{print $1}')
+            case "$M" in evening|morning|weekly) ;; *) M=skip ;; esac
           elif [ "$H" -ge 17 ] && [ "$H" -le 21 ]; then M=evening
           elif [ "$H" -ge 7 ] && [ "$H" -le 11 ]; then M=morning
           else M=skip; fi
