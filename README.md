@@ -24,6 +24,8 @@ if a split takes effect next morning; short at the candle close, 25% stop, cover
   1% slippage per side (`pnl_usd` also subtracts $1.50).
 - Fridays after the morning run: live stats vs the backtest (+0.33R per trade expected); warns after 20+
   trades if live results trail by more than 0.5R per trade.
+- `phase` column: signals from Mon 2026-11-23 on are `live` (the forward test, 30 signals); the Nov 16-20
+  backfill (FGL, FCHL, MACI) is `pre-log` and is never counted in the Friday stats or the forward test.
 - Summaries are posted to issue #1 with an @mention. Holidays and half days are skipped (Alpaca calendar).
 - Share size uses `rule_a_sizing.json` (same formula as the TradingView/thinkorswim TTP sizing inputs).
   Update `max_loss_room_left` and the other values from your TTP dashboard when they change.

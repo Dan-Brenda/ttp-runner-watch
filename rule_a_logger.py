@@ -12,6 +12,8 @@ Same rules as the corrected backtest (research/strategies/rule_a.py, N=15 min, S
   trade     = short at the candle close, stop 25% above, cover at the open of the first bar at/after
               7:00 AM PT next trading day (stop fills at the stop, or the bar's open if it gapped)
   R         = after 1% slippage per side (backtest: +0.33R per trade incl. $1.50 commission at $40)
+  phase     = 'live' from Mon 2026-11-23 (the forward test); earlier signals are 'pre-log' and are
+              never counted in the Friday stats or the 30-signal forward test
 
 Usage (all times PT; free Alpaca data is delayed 15 min):
   python rule_a_logger.py evening [--date YYYY-MM-DD]   after 5:16 PM PT: log that evening's signals
@@ -32,8 +34,9 @@ MIN_DVOL, MIN_PX, MAX_PX, STOP = 250_000, 0.50, 20.0, 0.25
 EXIT_PT = dt.time(7, 0)
 SLIP, COMMISSION = 0.01, 1.50
 BACKTEST_R, WARN_GAP, WARN_MIN_TRADES = 0.33, 0.5, 20
+FORWARD_START, FORWARD_TARGET = dt.date(2026, 11, 23), 30   # forward test: only signals from this date count
 
-FIELDS = ['signal_date', 'symbol', 'status', 'reason', 'entry_time_pt', 'entry', 'stop', 'shares', 'risk_usd',
+FIELDS = ['signal_date', 'phase', 'symbol', 'status', 'reason', 'entry_time_pt', 'entry', 'stop', 'shares', 'risk_usd',
           'close_1pm', 'pct_above_close', 'ah_dollar_vol', 'minutes_after_close',
           'exit_time_pt', 'exit', 'R', 'pnl_usd']
 DEFAULT_SIZING = {   # same formula as the TradingView / thinkorswim TTP sizing inputs
@@ -205,6 +208,15 @@ def sizing(P):
     return risk, shares
 
 
+def phase(d):
+    """'pre-log' = logged after the fact before the forward test started; not counted in the stats."""
+    return 'live' if d >= FORWARD_START else 'pre-log'
+
+
+def tag(r):
+    return ' (pre-log, not counted)' if r.get('phase') == 'pre-log' else ''
+
+
 def pt(t):
     return t.astimezone(PT).strftime('%Y-%m-%d %H:%M')
 
@@ -275,7 +287,7 @@ def evening(d, P, force=False):
             x['why'].append('size 0 at current sizing')
         status = 'no trade' if x['why'] else 'open'
         taken += status == 'open'
-        new.append(dict(signal_date=str(d), symbol=x['symbol'], status=status, reason='; '.join(x['why']),
+        new.append(dict(signal_date=str(d), phase=phase(d), symbol=x['symbol'], status=status, reason='; '.join(x['why']),
                         entry_time_pt=pt(x['t']), entry=round(x['entry'], 4),
                         stop=round(x['entry'] * (1 + STOP), 4) if status == 'open' else '',
                         shares=sh if status == 'open' else '', risk_usd=round(risk, 2) if status == 'open' else '',
@@ -288,7 +300,7 @@ def evening(d, P, force=False):
     t = [r for r in new if r['status'] == 'open']
     if t:
         for r in t:
-            L.append(f"- SIGNAL **{r['symbol']}**: short {r['shares']} sh @ {r['entry']} at {r['entry_time_pt'][11:]} PT, "
+            L.append(f"- SIGNAL **{r['symbol']}**{tag(r)}: short {r['shares']} sh @ {r['entry']} at {r['entry_time_pt'][11:]} PT, "
                      f"stop {r['stop']}, risk ${r['risk_usd']}, cover 7:00 AM PT {nd} "
                      f"(close {r['close_1pm']}, +{r['pct_above_close']}%, AH ${int(r['ah_dollar_vol']) // 1000}k)")
     else:
@@ -339,7 +351,7 @@ def morning(d, P, force=False):
         r.update(status=out[0], exit_time_pt=pt(out[1]), exit=round(out[2], 4), R=round(R, 3),
                  pnl_usd=round(int(r['shares'] or 0) * (e * (1 - SLIP) - out[2] * (1 + SLIP)) - COMMISSION, 2))
         done += 1
-        L.append(f"- **{r['symbol']}** {out[0]} at {r['exit_time_pt'][11:]} PT @ {r['exit']}: **{R:+.2f}R** "
+        L.append(f"- **{r['symbol']}**{tag(r)} {out[0]} at {r['exit_time_pt'][11:]} PT @ {r['exit']}: **{R:+.2f}R** "
                  f"(${r['pnl_usd']}, short {r['shares']} @ {e}, after 1% slippage per side)")
     if done == 0 and len(L) == 1:
         L.append('- No open Rule A signals to close this morning.')
@@ -354,16 +366,19 @@ def weekly(d, P, force=False):
     if str(d) in st.get('weekly_done', []) and not force:
         print(f'Weekly stats for {d} already posted.'); return write_summary(P, '', post=False)
     st['weekly_done'] = sorted(set(st.get('weekly_done', [])) | {str(d)}); save_state(P, st)
-    rows = [r for r in load_rows(P) if r['status'] in ('stopped', 'covered')]
-    n_open = sum(1 for r in load_rows(P) if r['status'] == 'open')
+    live = [r for r in load_rows(P) if r.get('phase', 'live') == 'live' and r['signal_date'] >= str(FORWARD_START)]
+    rows = [r for r in live if r['status'] in ('stopped', 'covered')]
+    n_open = sum(1 for r in live if r['status'] == 'open')
     if not rows:
-        return write_summary(P, f'**Rule A live stats**: no closed trades yet ({n_open} open).')
+        return write_summary(P, f'**Rule A forward test** (signals from {FORWARD_START}): no closed trades yet '
+                                f'({n_open} open, 0/{FORWARD_TARGET}).')
     R = [float(r['R']) for r in rows]
     net = [float(r['R']) - COMMISSION / float(r['risk_usd'] or 40) for r in rows]
     n, mean = len(R), sum(net) / len(net)
     worst = min(rows, key=lambda r: float(r['R']))
-    L = [f'**Rule A live stats** (since {rows[0]["signal_date"]})',
-         f'- Trades: {n} closed, {n_open} open. Win rate {sum(1 for x in R if x > 0) / n:.0%}.',
+    L = [f'**Rule A forward test** (signals from {FORWARD_START}; pre-log signals not counted)',
+         f'- Trades: {n} closed, {n_open} open ({n}/{FORWARD_TARGET} of the forward test). '
+         f'Win rate {sum(1 for x in R if x > 0) / n:.0%}.',
          f'- Mean R: {sum(R) / n:+.2f} after 1% slippage per side; {mean:+.2f} after $1.50 commission too '
          f'(backtest: {BACKTEST_R:+.2f}R per trade on the same basis).',
          f"- Worst trade: {worst['symbol']} {worst['signal_date']} {float(worst['R']):+.2f}R. "
