@@ -16,7 +16,7 @@ ATM_FORMS = '424B5,424B3,424B2'
 
 
 def user_agent():
-    ua = os.environ.get('SEC_USER_AGENT', '').strip()
+    ua = os.environ.get('SEC_USER_AGENT', '').replace('\ufeff', '').strip()
     if ua:
         return ua
     for p in (os.path.join(HERE, '..', 'Keys', 'sec_user_agent.txt'), os.path.join(HERE, '..', '..', 'Keys', 'sec_user_agent.txt'),
