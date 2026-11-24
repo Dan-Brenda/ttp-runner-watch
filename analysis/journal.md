@@ -74,3 +74,29 @@ HOT tier summary: WETO and BRAI up on real volume; MSS up on thin volume; MEDS d
 Fades from premarket high: LGHL is the clear one (high +153% vs +102% now, about 20% off the high within the first minutes). Others are 4 to 7% off their highs so far. Too early to call any fade; the 4:00 AM PT check, if run, will show whether the LGHL spike held.
 
 Borrow: none of the four real movers is shortable or easy-to-borrow at Alpaca; TTP locate availability decides any short idea. Earnings and corporate-action checks (reverse split, offering) still apply before any trade.
+
+## 2026-11-24 4:10 AM PT premarket
+Run: triggered 4:10 AM PT, bot commit 4:10 AM PT. Data is delayed 15 minutes, so this covers premarket through about 3:55 AM PT. List checked: 2026-11-23_1325_night.csv (94 names). 81 names had premarket prints (65 at 1:23 AM); 15 have $100k+ premarket $ volume, 9 have $500k+.
+
+Real movers ($500k+ premarket $ volume, up or with a high of +15% or more):
+- LGHL: PM +52.3%, PM high +153.0% (set before 1:23 AM, not exceeded since), PM $16.02M. Watch tier last night (no HOT/MOVER tag), 4 spike days, serial runner, not a DAY-2 RUNNER. Now about $0.99 vs a $1.65 high from a $0.652 close, about 40% below the premarket high (was about 20% below at 1:23 AM). Volume grew from $2.28M to $16.0M while price faded. Largest premarket $ volume on the list by a wide margin.
+- WETO: PM +9.5%, PM high +24.6% (unchanged since 1:23 AM), PM $3.25M. HOT and the only DAY-2 RUNNER (+240% yesterday, 6 spike days). About 12% below the premarket high (6% at 1:23 AM). Fading slowly.
+- MSS: PM +18.3%, PM high +30.0% (new high since 1:23 AM, was +24.2%), PM $2.22M. HOT, 2 spike days, not DAY-2. New real mover: volume went from a thin $95k to $2.2M. About 9% below the new high.
+- SAIQ: PM +3.9%, PM high +23.9% (new high since 1:23 AM, was +18.5%), PM $1.09M. Watch tier, serial runner, 5 spike days. Pushed to a new high, then gave it back: about 16% below the high and down from +14.1% at 1:23 AM.
+- BRAI: PM +3.1%, PM high +16.2% (unchanged), PM $1.70M. HOT, 4 spike days. Faded from +11.9% at 1:23 AM; about 11% below the high.
+- MEDS: PM +1.8%, PM high +5.4%, PM $1.07M. HOT, 7 spike days. Turned from -4.8% at 1:23 AM to slightly green; no real move yet.
+- SMX: PM 0.0%, PM high +15.5% (new since 1:23 AM, was +4.3%), PM $781k. HOT, 5 spike days. Full round trip of a new spike: back to the close, about 13% below the high.
+
+Down premarket with real volume: MSTX -5.8% on $3.21M and CRWG -8.7% on $1.89M (both MOVER last night), giving back part of yesterday's moves. GMM -6.9% on $228k.
+
+Thin (under $100k): RZAI +10.1% (high +13.6%) on $22k, watch tier.
+
+What changed since 1:23 AM PT:
+- New real mover: MSS (thin to $2.2M, new high).
+- New spikes that already faded: SAIQ (new high +23.9%, now +3.9%) and SMX (new high +15.5%, now flat).
+- Faded without a new high: LGHL (+102% to +52%), WETO (+16.7% to +9.5%), BRAI (+11.9% to +3.1%).
+- Kept running: none at the latest print. MSS made a new high but is now 9% off it.
+
+Fade pattern: every name that spiked premarket is now 9% to 40% below its premarket high. No name is printing at or near its high. This matches the common pattern for these stocks of spikes fading.
+
+Borrow: none of these movers is shortable or easy-to-borrow at Alpaca; TTP locate availability decides any short idea. Earnings and corporate-action checks (reverse split, offering) still apply before any trade.
