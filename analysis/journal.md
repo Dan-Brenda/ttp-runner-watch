@@ -38,3 +38,20 @@ AH SPIKE (check Rule A): none tagged tonight. For reference, the Rule A entry wi
 Repeats and day-2: 87 of 94 names were also on the 2026-11-22 night list (Fri data); only one previous night file exists. New tonight: WETO, MSS, PARA, SRTM, AUUD, CYAB, SMTK. Fri MOVER CRWG (high +63.1%, close +44.3%) is a MOVER again with $127.7M traded. Fri HOT names LVWR, SEGG and RAYA dropped to lower tiers. DAY-2 RUNNER: WETO only.
 
 Other facts: only 3 of 94 names show easy-to-borrow at Alpaca (CYPH, MNTK, NAUT); the rest show not shortable there, so TTP locate availability is the deciding check for any short idea.
+
+## 2026-11-23 5:25 PM PT Rule A evening log
+Run: triggered 5:26 PM PT, bot commit 5:26 PM PT. First live evening of the forward test.
+
+Signal: none. No Rule A signal tonight, so no entry, stop, size or 7:00 AM PT cover. The earnings / SPAC merger / ticker change / reverse split / halt check was not needed.
+
+No-trade candidates: 9 (all phase "live", none counted as signals).
+- Late (first 20%-below-high candle after 1:15 PM PT): 7 of 9 (ZNB, APUS, ZBAO, ALTG, FNGR, FFR, SURG).
+- Price under $0.50: 4 (ZNB, ZBAO, FNGR, SURG; all also late).
+- Faded too far (under +10% above the 1:00 PM PT close): 3 (PAAI -3.4%, AHMA +3.0%, ALTG +1.5%).
+- All 9 cleared the $250k after-hours dollar volume floor.
+
+Near misses (failed one filter by a small margin):
+- APUS: failed only the time filter. Entry candle 1:20 PM PT, 5 minutes past the 1:15 PM PT cutoff; $1.78, +18.7% above the close, $803k AH dollar volume.
+- Not near: AHMA and PAAI failed only the fade filter but by 7 and 13 points. FFR failed only the time filter but at 3:47 PM PT (167 min late).
+
+Live signal count: 0 of 30.
