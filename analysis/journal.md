@@ -100,3 +100,14 @@ What changed since 1:23 AM PT:
 Fade pattern: every name that spiked premarket is now 9% to 40% below its premarket high. No name is printing at or near its high. This matches the common pattern for these stocks of spikes fading.
 
 Borrow: none of these movers is shortable or easy-to-borrow at Alpaca; TTP locate availability decides any short idea. Earnings and corporate-action checks (reverse split, offering) still apply before any trade.
+
+## 2026-11-24 7:25 AM PT Rule A morning results
+Run: triggered 7:25 AM PT, bot commit 7:26 AM PT. The bot only updated rule_a_state.json (2026-11-24 added to morning_done); signals.csv did not change.
+
+Results filled in this morning: none. No live Rule A trades were open. All 8 live signals from Mon Nov 23 evening were "no trade" (faded too far, late, or price under $0.50).
+
+Shadow (watch only, not counted): APUS (Nov 23, entry 1.7801 at 1:20 PM PT, stop 2.2251, 89 sh) is still "open". Its 7:00 AM PT exit was not filled because the run started too early: morning() accepts runs from 7:17 AM PT, but close_row() waits until 7:31 AM PT (exit + 15 min window + 16 min data delay), so it returned "not due" and the date was still marked done. The catch-up logic should fill it on the Wed Nov 25 morning run. The same gap would delay a live trade's fill by one day (the 7:00 AM exit price itself would still be correct). Fix to consider: move the morning trigger and cron to 7:35 AM PT or later, or align the two time checks.
+
+Live-only running stats: 0 of 30 forward-test trades so far (no live trades taken yet; live phase started Nov 23). Win rate, mean R, worst trade and total R: n/a. Sample is far too small to judge; nothing alarming. Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean R below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed.
+
+For reference only (not counted): pre-log trades Nov 16 to 20 were 3 covered, 0 stopped (FGL +1.56R, FCHL +3.72R, MACI +1.94R by hand), $273.50 at $40 risk.
