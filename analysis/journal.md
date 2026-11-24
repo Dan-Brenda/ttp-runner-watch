@@ -55,3 +55,22 @@ Near misses (failed one filter by a small margin):
 - Not near: AHMA and PAAI failed only the fade filter but by 7 and 13 points. FFR failed only the time filter but at 3:47 PM PT (167 min late).
 
 Live signal count: 0 of 30.
+
+## 2026-11-24 1:23 AM PT premarket
+Run: triggered 1:23 AM PT, bot commit about 1:24 AM PT. Data is delayed 15 minutes, so this covers only about the first 9 minutes of premarket (4:00 AM ET start). First morning check today; no earlier run to compare. List checked: 2026-11-23_1325_night.csv (94 names). 71 names had premarket prints.
+
+Real movers ($100k+ premarket $ volume, up 10%+ or high +20%+):
+- LGHL: PM +102.4%, PM high +153.0%, PM $2.28M. Watch tier last night (no HOT/MOVER tag; -8.1% yesterday on 0.1x rel vol, AH -3.4%), 4 spike days, serial runner, down 80%+ from 1y high. Not a DAY-2 RUNNER. Already about 20% below its premarket high ($1.65 high vs about $1.32 now, from a $0.652 close). Biggest premarket $ volume on the list by far, and it came from the lowest tier.
+- WETO: PM +16.7%, PM high +24.6%, PM $1.37M. HOT and the only DAY-2 RUNNER last night (+240% yesterday, rel vol 60x, $159.6M traded). About 6% below its premarket high.
+- BRAI: PM +11.9%, PM high +16.2%, PM $828k. HOT last night (+25.0% close after a +71.6% intraday high; AH -9.7%). 4 spike days. About 4% below its premarket high; it has recovered the AH drop.
+- SAIQ: PM +14.1%, PM high +18.5%, PM $291k. Watch tier (serial runner, 5 spike days, +12.5% yesterday on 0.2x rel vol). About 4% below its premarket high. Volume between thin and meaningful.
+
+Thin (under $100k, unreliable): MSS +15.0% (high +24.2%) on $95k, HOT last night and the only HOT name up AH (+4.2%); right at the threshold. VCIG +14.6% on $2k, FCUV +10.2% on $1k, RAIN +10.9% on under $1k.
+
+Down premarket with real volume: MSTX -8.1% on $748k (MOVER), CRWG -7.0% on $495k (MOVER; Fri MOVER that ran +63% intraday Mon), MEDS -4.8% on $232k (HOT two nights running), GMM -5.5% on $106k. These are giving back part of yesterday's moves.
+
+HOT tier summary: WETO and BRAI up on real volume; MSS up on thin volume; MEDS down; SMX +3.9% on $51k; PSIG +0.3% on $8k; SPWR no prints.
+
+Fades from premarket high: LGHL is the clear one (high +153% vs +102% now, about 20% off the high within the first minutes). Others are 4 to 7% off their highs so far. Too early to call any fade; the 4:00 AM PT check, if run, will show whether the LGHL spike held.
+
+Borrow: none of the four real movers is shortable or easy-to-borrow at Alpaca; TTP locate availability decides any short idea. Earnings and corporate-action checks (reverse split, offering) still apply before any trade.
