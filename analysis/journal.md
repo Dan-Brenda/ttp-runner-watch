@@ -111,3 +111,40 @@ Shadow (watch only, not counted): APUS (Nov 23, entry 1.7801 at 1:20 PM PT, stop
 Live-only running stats: 0 of 30 forward-test trades so far (no live trades taken yet; live phase started Nov 23). Win rate, mean R, worst trade and total R: n/a. Sample is far too small to judge; nothing alarming. Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean R below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed.
 
 For reference only (not counted): pre-log trades Nov 16 to 20 were 3 covered, 0 stopped (FGL +1.56R, FCHL +3.72R, MACI +1.94R by hand), $273.50 at $40 risk.
+
+## 2026-11-24 1:22 PM PT night list
+Run: triggered 1:23 PM PT, bot commit 1:24 PM PT. List: 2026-11-24_1324_night.csv, 104 names (7 HOT, 23 MOVER, 74 WATCH), data 2026-11-24. Previous lists compared: 2026-11-23_1325_night.csv (Mon data, 94 names) and 2026-11-22_1611_night.csv (Fri Nov 20 data, 145 names).
+
+Scorecard, Nov 23 list scored on Nov 24 (ran +50% at some point): HOT 0/7, MOVER 0/13, WATCH 2/74. All-time: HOT 0/14, MOVER 1/66 (about 1 in 66), WATCH 5/158. Backtest expects about 1 in 21 HOT and 1 in 30 MOVER. Only 14 HOT names scored so far (two lists), well under 50, so the sample is still too small to judge the tiers.
+- Both of today's +50% runners came from the WATCH tier, with rel vol 0.4x and 0.1x the night before: LVWR high +113% / close +91%, LGHL high +67% / close +42%. SVRE (WATCH) high +46% / close +23% just missed.
+- Nov 23 HOT names: best high was MSS +22.5% and MEDS +20.5%, both closed red (-8.3%, -10.8%). WETO high +14.2%, close +13.3%. BRAI, SMX, PSIG did nothing.
+- Nov 23 MOVER names: STAK high +27.8%, close +24.3% was the only real follow-through. Most others closed -5% to -23% (CRWG -23.2%, GP -20.6%, MSTX -16.1%).
+
+HOT names tonight:
+- FGL $0.630, +43.1% today, rel vol 69.5x (by far the highest), $64.0M traded vs $1.6M average, 6 spike days, down about 100% from 1y high, AH +3.7%. New to the list; not on the Nov 20 or Nov 23 lists. Under the $1 mark. (FGL was also one of the Nov 16 to 20 pre-log Rule A shorts.)
+- LGHL $0.924, +41.7%, rel vol 12.5x, $25.1M, 4 spike days, AH +4.7% (second-highest AH move on the list). Nov 23 +50% runner (WATCH tier then). Premarket it hit +153% and faded about 40% from that high by 4 AM, yet still closed +41.7%. On all three lists (MOVER Nov 20, WATCH Nov 23, HOT now).
+- LVWR $1.870, +90.8%, rel vol 5.7x, $66.3M (largest $ volume on the list), 4 spike days, AH -3.2% (giving back a little). Nov 23 +50% runner. Was HOT on Nov 20 (+51.6% that day), WATCH Nov 23, HOT now. Distance from 1y high shrank from 80%+ to 64% after the double.
+- MGN $4.130, +3.0%, rel vol 6.9x, $10.1M, 6 spike days, down 97% from 1y high, AH flat. Heavy volume with almost no price move. HOT on Nov 20 too (rel vol 6.0x then), absent Nov 23.
+- IVVD $0.536, +10.4%, rel vol 2.4x, 2 spike days, down 82%, AH -1.9%. New.
+- PSIG $3.810, +0.3%, rel vol 2.4x, 2 spike days, AH +0.3%. HOT for the second night; did nothing today (high +4.2%). Flat price on high volume both days.
+- FFR $0.515, -0.9%, rel vol 2.0x, 5 spike days, down 84%, AH +1.1%. New; just above the $0.50 floor.
+Four of seven HOT names (FGL, LGHL, IVVD, FFR) trade under $1, and FFR and IVVD are close to the $0.50 price floor Rule A uses.
+
+AH SPIKE tags: none tonight. The largest after-hours moves at 1:24 PM PT were RBNE +9.7% (MOVER, +18.1% today, thin: $3.8M vs $7.9M average), LGHL +4.7% and PDSB +3.9%. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether any name qualified.
+
+DAY-2 RUNNER tags: none tonight.
+
+Repeats:
+- 86 of 104 names were also on the Nov 23 list; 81 were on all three lists (the WATCH tier is mostly the same serial-runner pool night to night).
+- HOT or MOVER tonight and on both earlier lists: LGHL, LVWR, PSIG, MEDS, MSTX, CRWG, BUUU, STAK, NCPL, BRAI, PDSB, GMM, SVRE, OKLL.
+- MOVER all three nights: MSTX, CRWG, BUUU, NCPL (all red today: -16.1%, -23.2%, -10.2%, -10.7%).
+- MEDS: HOT Nov 20 and Nov 23, MOVER tonight at -10.8% (8 spike days).
+- STAK: price stepped up each list, $1.90, $2.30, $2.86 (+24.3% today), MOVER tonight, AH -3.5%.
+- New to HOT/MOVER tonight (not on the Nov 23 list): FGL, MGN, IVVD, FFR, NBIL, CRVO, NBIG, RBNE, SMCX, DWTX, IREG, RGTX, SMCL, PAAI.
+
+Other notes:
+- Leveraged single-stock ETF-style tickers (MSTX, CRWG, SMCX, SMCL, NBIL, NBIG, OKLL, RGTX) make up 8 of the 23 MOVERs, all down 10% to 25% today. They move with their underlying rather than on their own news.
+- Borrow: no name on tonight's list is shortable or easy-to-borrow at Alpaca; TTP locate availability decides any short idea.
+- AH % is blank for 7 WATCH names (AUUD, CHOW, FRGT, IPST, RAIN, SGRX, TNMG): no after-hours prints yet.
+
+Where to look, not a buy signal. Rule A rules and earnings check still apply.
