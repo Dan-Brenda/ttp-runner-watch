@@ -33,6 +33,17 @@ if a split takes effect next morning; short at the candle close, 25% stop, cover
 - `shadow` phase: the looser variant (candle by 1:30 PM PT, still +5% above the close, other filters the
   same). When its first signal of the evening is not the live trade, it is logged and its result tracked,
   but it is never traded or counted. The Friday stats show shadow results on their own line.
+- `atm_in_place` column (yes / no / unknown): an at-the-market offering supplement in the last year plus a shelf on
+  file, from SEC EDGAR, using only filings accepted before the entry candle (`sec_tools.py`). Watch only: Prompt 9
+  found Rule A did ~0.16R worse on these, on too few trades to make it a rule. The Friday stats split results by it.
+- Sympathy fade paper log (`sympathy.py`, `sympathy.csv`), watch only, never traded or counted: when a top-100 company
+  reports earnings between 1:00 and 2:29 PM PT, same-industry peers (SIC code; hand-written groups logged separately)
+  that moved 3%+ by the 2:30 PM PT bar with no news of their own are faded at that bar, stop the same distance again,
+  cover 7:00 AM PT (Fridays 4:59 PM PT), at most 3 an evening. Paper size `sympathy_paper_risk` ($300) in
+  `rule_a_sizing.json`; `fits_5pct` shows whether TTP's 5%-of-prior-minute cap allows it. Backtest +0.38R (73 trades
+  2024-26). The evening run logs it, the morning run closes it, the Friday stats summarize it.
+- SEC checks need the `SEC_USER_AGENT` secret (EDGAR's required contact string, same as Keys\sec_user_agent.txt).
+  Without it they are skipped and marked unknown. `sec_map.json` caches ticker -> SEC company ID and industry code.
 - Summaries are posted to issue #1 with an @mention. Holidays are skipped (Alpaca calendar).
 - Early-close days (1:00 PM ET close, e.g. Nov 27 and Dec 24, 2026): same rules from the 1:00 PM ET close
   (window 10:00-10:15 AM PT), logged as `watch-only` and never counted. On a Friday (Nov 27) they cover by

@@ -40,7 +40,7 @@ concurrency:
 jobs:
   log:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       NOTIFY_USER: Dan-Brenda          # GitHub username to @mention (push notification)
       ISSUE: 1                         # issue the summaries are posted to
@@ -76,6 +76,7 @@ jobs:
         env:
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}   # SEC EDGAR contact (ATM flag, sympathy log); optional
         run: |
           D="${{ inputs.date }}"
           python rule_a_logger.py ${{ steps.mode.outputs.mode }} ${D:+--date $D}
@@ -87,6 +88,7 @@ jobs:
         env:
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}   # SEC EDGAR contact (ATM flag, sympathy log); optional
         run: |
           python rule_a_logger.py weekly
           { echo "@${NOTIFY_USER}"; echo; cat rule_a_summary.md; } > body_weekly.md
@@ -96,7 +98,7 @@ jobs:
         run: |
           git config user.name "rule-a-logger-bot"
           git config user.email "rule-a-logger-bot@users.noreply.github.com"
-          git add signals.csv rule_a_state.json rule_a_sizing.json 2>/dev/null || true
+          git add signals.csv rule_a_state.json rule_a_sizing.json sympathy.csv sec_map.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Rule A log $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT') (${{ steps.mode.outputs.mode }})"
           for i in 1 2 3; do

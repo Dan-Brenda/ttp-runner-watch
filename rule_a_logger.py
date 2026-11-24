@@ -18,6 +18,10 @@ Same rules as the corrected backtest (research/strategies/rule_a.py, N=15 min, S
   shadow    = the looser variant (candle by 1:30 PM PT, still +5% above the close, other filters the same).
               When its first signal of the evening is not the live trade, it is logged as phase 'shadow' and
               its result tracked, but it is never traded or counted. Not used on early-close days
+  atm flag  = 'atm_in_place' (yes/no/unknown) on every signal: an ATM prospectus supplement in the last year plus a
+              shelf, from SEC EDGAR, using only filings accepted before the entry candle. Watch only: Prompt 9 found
+              Rule A did ~0.16R worse on these, on too few trades to make it a rule (needs the SEC_USER_AGENT secret)
+  sympathy  = the evening and morning runs also keep the sympathy-fade paper log (sympathy.py, sympathy.csv)
   weekends  = TTP day accounts cannot hold over a weekend: when a weekend falls before the next trading
               day (normally Friday signals), the trade covers at the last 1-min bar before after-hours
               ends that same evening (4:59 PM PT; 1:59 PM PT on early-close days) instead of 7:00 AM PT.
@@ -33,6 +37,8 @@ Plain Python 3.9+, no installs.
 """
 import argparse, csv, datetime as dt, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sec_tools, sympathy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PT, ET, UTC = ZoneInfo('America/Los_Angeles'), ZoneInfo('America/New_York'), dt.timezone.utc
@@ -47,11 +53,11 @@ FORWARD_START, FORWARD_TARGET = dt.date(2026, 11, 23), 30   # forward test: only
 
 FIELDS = ['signal_date', 'phase', 'symbol', 'status', 'reason', 'entry_time_pt', 'entry', 'stop', 'shares', 'risk_usd',
           'close_1pm', 'pct_above_close', 'ah_dollar_vol', 'minutes_after_close',
-          'exit_time_pt', 'exit', 'R', 'pnl_usd']
+          'exit_time_pt', 'exit', 'R', 'pnl_usd', 'atm_in_place']
 DEFAULT_SIZING = {   # same formula as the TradingView / thinkorswim TTP sizing inputs
     'account_size': 5000, 'normal_risk_pct': 0.8, 'daily_pause_pct': 2.0, 'loss_so_far_today': 0,
     'max_loss_room_left': 874.61, 'ext_hours_buying_power': 5000, 'max_trades_per_evening': 1,
-    'worst_gap_multiple': 2.5}
+    'worst_gap_multiple': 2.5, 'sympathy_paper_risk': 300}
 
 
 # ----------------------------------------------------------------------------- Alpaca
@@ -204,6 +210,10 @@ def write_summary(P, text, post=True):
     if gh:
         open(gh, 'a').write(f'post={"true" if post else "false"}\n')
     print(text)
+
+
+def load_sizing(P):
+    return {**DEFAULT_SIZING, **(json.load(open(P['sizing'])) if os.path.exists(P['sizing']) else {})}
 
 
 def sizing(P):
@@ -372,6 +382,11 @@ def evening(d, P, force=False):
             x, shadow = loose[0]
             shadow.update(phase='shadow', status='open', stop=round(x['entry'] * (1 + STOP), 4),
                           shares=shares(x['entry']), risk_usd=round(risk, 2))
+    for r in new:
+        if r['status'] == 'open':
+            r['atm_in_place'], note = sec_tools.atm_in_place(
+                r['symbol'], dt.datetime.fromisoformat(r['entry_time_pt']).replace(tzinfo=PT))
+            r['atm_note'] = note
     exit_t, same_evening = exit_plan(d)
     closed = [close_row(r) for r in new if r['status'] == 'open'] if same_evening else []
     save_rows(P, rows + new)
@@ -388,13 +403,15 @@ def evening(d, P, force=False):
         for r in t:
             L.append(f"- SIGNAL **{r['symbol']}**{tag(r)}: short {r['shares']} sh @ {r['entry']} at {r['entry_time_pt'][11:]} PT, "
                      f"stop {r['stop']}, risk ${r['risk_usd']}, {cover} "
-                     f"(close {r['close_1pm']}, +{r['pct_above_close']}%, AH ${int(r['ah_dollar_vol']) // 1000}k)")
+                     f"(close {r['close_1pm']}, +{r['pct_above_close']}%, AH ${int(r['ah_dollar_vol']) // 1000}k). "
+                     f"ATM in place: {r.get('atm_in_place') or 'unknown'}"
+                     f"{' (watch: Prompt 9 found these ~0.16R worse; not a rule)' if r.get('atm_in_place') == 'yes' else ''}")
     else:
         L.append('- No Rule A trade this evening.')
     if shadow:
         L.append(f"- SHADOW {shadow['symbol']} (watch only, looser 1:30 PM PT / +5% rule; failed live rule: {shadow['reason']}): "
                  f"would short {shadow['shares']} sh @ {shadow['entry']} at {shadow['entry_time_pt'][11:]} PT, "
-                 f"stop {shadow['stop']}, {cover}. Not traded, not counted.")
+                 f"stop {shadow['stop']}, {cover}. ATM in place: {shadow.get('atm_in_place') or 'unknown'}. Not traded, not counted.")
     if closed:
         L.append('\nClosed this evening:')
         L += [c for c in closed if c]
@@ -402,6 +419,10 @@ def evening(d, P, force=False):
     if nt:
         L.append('\nFirst fade candles that did not qualify:')
         L += [f"- {r['symbol']} {r['entry_time_pt'][11:]} PT @ {r['entry']}: {r['reason']}" for r in nt[:15]]
+    try:
+        L += sympathy.evening(d, sys.modules[__name__], P, float(load_sizing(P).get('sympathy_paper_risk', 300)))
+    except Exception as e:
+        L.append(f'\n- Sympathy fade (paper): run failed ({str(e)[:120]}).')
     write_summary(P, '\n'.join(L))
 
 
@@ -436,8 +457,13 @@ def morning(d, P, force=False):
     if done == 0 and len(L) == 1:
         L.append('- No open Rule A signals to close this morning.')
     save_rows(P, rows)
+    try:
+        sl = sympathy.morning(d, sys.modules[__name__], P)
+    except Exception as e:
+        sl = [f'\n- Sympathy fade (paper): close-out failed ({str(e)[:120]}).']
+    L += sl
     st['morning_done'] = sorted(set(st['morning_done']) | {str(d)}); save_state(P, st)
-    write_summary(P, '\n'.join(L), post=done > 0 or len(L) > 2)
+    write_summary(P, '\n'.join(L), post=done > 0 or len(L) > 2 or bool(sl))
 
 
 # ----------------------------------------------------------------------------- weekly
@@ -450,6 +476,17 @@ def weekly(d, P, force=False):
     rows = [r for r in live if r['status'] in ('stopped', 'covered')]
     n_open = sum(1 for r in live if r['status'] == 'open')
     sh = [r for r in load_rows(P) if r.get('phase') == 'shadow' and r['status'] in ('stopped', 'covered')]
+    extra = []
+    closed_all = [r for r in load_rows(P) if r.get('phase') in ('live', 'shadow') and r['status'] in ('stopped', 'covered')]
+    for flag in ('yes', 'no'):
+        x = [float(r['R']) for r in closed_all if r.get('atm_in_place') == flag]
+        if x:
+            extra.append(f'ATM {flag}: {len(x)} trades, mean {sum(x) / len(x):+.2f}R')
+    atm_line = ('- Rule A by ATM flag (live + shadow, watch only): ' + '; '.join(extra) + '.') if extra else ''
+    try:
+        sym_line = sympathy.weekly(P)
+    except Exception as e:
+        sym_line = f'- Sympathy fade (paper): stats failed ({str(e)[:80]}).'
     sh_line = ''
     if sh:
         sr = [float(r['R']) for r in sh]
@@ -457,7 +494,8 @@ def weekly(d, P, force=False):
                    f'win rate {sum(1 for x in sr if x > 0) / len(sr):.0%}. Not counted.')
     if not rows:
         return write_summary(P, f'**Rule A forward test** (signals from {FORWARD_START}): no closed trades yet '
-                                f'({n_open} open, 0/{FORWARD_TARGET}).' + ('\n' + sh_line if sh_line else ''))
+                                f'({n_open} open, 0/{FORWARD_TARGET}).' +
+                             ''.join('\n' + x for x in (sh_line, atm_line, sym_line) if x))
     R = [float(r['R']) for r in rows]
     net = [float(r['R']) - COMMISSION / float(r['risk_usd'] or 40) for r in rows]
     n, mean = len(R), sum(net) / len(net)
@@ -474,8 +512,7 @@ def weekly(d, P, force=False):
                  'Check fills, shortability and whether the rules are being followed before trading more.')
     elif n < WARN_MIN_TRADES:
         L.append(f'- Too few trades to judge yet ({n} of {WARN_MIN_TRADES}).')
-    if sh_line:
-        L.append(sh_line)
+    L += [x for x in (sh_line, atm_line, sym_line) if x]
     write_summary(P, '\n'.join(L))
 
 
