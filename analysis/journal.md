@@ -57,7 +57,7 @@ Near misses (failed one filter by a small margin):
 Live signal count: 0 of 30.
 
 ## 2026-11-24 1:23 AM PT premarket
-Run: triggered 1:23 AM PT, bot commit about 1:24 AM PT. Data is delayed 15 minutes, so this covers only about the first 9 minutes of premarket (4:00 AM ET start). First morning check today; no earlier run to compare. List checked: 2026-11-23_1325_night.csv (94 names). 71 names had premarket prints.
+Run: triggered 1:23 AM PT, bot commit about 1:24 AM PT. Data is delayed 15 minutes, so this covers only about the first 9 minutes of premarket (4:00 AM ET start). First morning check today; no earlier run to compare. List checked: 2026-11-23_1325_night.csv (94 names). 65 names had premarket prints.
 
 Real movers ($100k+ premarket $ volume, up 10%+ or high +20%+):
 - LGHL: PM +102.4%, PM high +153.0%, PM $2.28M. Watch tier last night (no HOT/MOVER tag; -8.1% yesterday on 0.1x rel vol, AH -3.4%), 4 spike days, serial runner, down 80%+ from 1y high. Not a DAY-2 RUNNER. Already about 20% below its premarket high ($1.65 high vs about $1.32 now, from a $0.652 close). Biggest premarket $ volume on the list by far, and it came from the lowest tier.
