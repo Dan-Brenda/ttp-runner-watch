@@ -27,9 +27,16 @@ if a split takes effect next morning; short at the candle close, 25% stop, cover
 - `phase` column: signals from Mon 2026-11-23 on are `live` (the forward test, 30 signals); the Nov 16-20
   backfill (FGL, FCHL, MACI) is `pre-log` and early-close days are `watch-only`; neither is ever counted
   in the Friday stats or the forward test.
+- Weekends: TTP day accounts cannot hold over a weekend, so Friday signals (or any signal with a weekend
+  before the next trading day) cover at the last minute bar before after-hours ends, 4:59 PM PT (1:59 PM PT
+  on early-close days). The evening run closes these out right away.
+- `shadow` phase: the looser variant (candle by 1:30 PM PT, still +5% above the close, other filters the
+  same). When its first signal of the evening is not the live trade, it is logged and its result tracked,
+  but it is never traded or counted. The Friday stats show shadow results on their own line.
 - Summaries are posted to issue #1 with an @mention. Holidays are skipped (Alpaca calendar).
 - Early-close days (1:00 PM ET close, e.g. Nov 27 and Dec 24, 2026): same rules from the 1:00 PM ET close
-  (window 10:00-10:15 AM PT, cover 7:00 AM PT next trading day), logged as `watch-only` and never counted.
+  (window 10:00-10:15 AM PT), logged as `watch-only` and never counted. On a Friday (Nov 27) they cover by
+  2:00 PM PT that day; otherwise 7:00 AM PT next trading day.
   Backtest 2016-2025: no qualifying signal on any of the 21 early-close days (wider 30/60-min windows lost).
 - Share size uses `rule_a_sizing.json` (same formula as the TradingView/thinkorswim TTP sizing inputs).
   Update `max_loss_room_left` and the other values from your TTP dashboard when they change.

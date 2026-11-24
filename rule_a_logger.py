@@ -15,6 +15,13 @@ Same rules as the corrected backtest (research/strategies/rule_a.py, N=15 min, S
   phase     = 'live' from Mon 2026-11-23 (the forward test); earlier signals are 'pre-log'; early-close
               days (1:00 PM ET close, window 10:00-10:15 AM PT) are 'watch-only'. Only 'live' is ever
               counted in the Friday stats or the 30-signal forward test
+  shadow    = the looser variant (candle by 1:30 PM PT, still +5% above the close, other filters the same).
+              When its first signal of the evening is not the live trade, it is logged as phase 'shadow' and
+              its result tracked, but it is never traded or counted. Not used on early-close days
+  weekends  = TTP day accounts cannot hold over a weekend: when a weekend falls before the next trading
+              day (normally Friday signals), the trade covers at the last 1-min bar before after-hours
+              ends that same evening (4:59 PM PT; 1:59 PM PT on early-close days) instead of 7:00 AM PT.
+              The evening run closes these out right away
 
 Usage (all times PT; free Alpaca data is delayed 15 min):
   python rule_a_logger.py evening [--date YYYY-MM-DD]   after 5:16 PM PT: log that evening's signals
@@ -31,6 +38,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PT, ET, UTC = ZoneInfo('America/Los_Angeles'), ZoneInfo('America/New_York'), dt.timezone.utc
 
 SPIKE, FADE, STILL_UP, MAX_MIN = 0.20, 0.20, 0.10, 15
+SHADOW_MAX_MIN, SHADOW_STILL_UP = 30, 0.05      # looser variant tracked as 'shadow' (watch only)
 MIN_DVOL, MIN_PX, MAX_PX, STOP = 250_000, 0.50, 20.0, 0.25
 EXIT_PT = dt.time(7, 0)
 SLIP, COMMISSION = 0.01, 1.50
@@ -215,7 +223,7 @@ def sizing(P):
 
 def phase(d, early=False):
     """'live' counts in the forward test. 'pre-log' = logged after the fact before the forward test
-    started; 'watch-only' = early-close day (1:00 PM ET close). Neither is ever counted."""
+    started; 'watch-only' = early-close day (1:00 PM ET close); 'shadow' = looser variant. None is ever counted."""
     if early:
         return 'watch-only'
     return 'live' if d >= FORWARD_START else 'pre-log'
@@ -223,11 +231,61 @@ def phase(d, early=False):
 
 def tag(r):
     return {'pre-log': ' (pre-log, not counted)',
-            'watch-only': ' (watch-only: early close, not counted)'}.get(r.get('phase'), '')
+            'watch-only': ' (watch-only: early close, not counted)',
+            'shadow': ' (SHADOW: looser 1:30 PM PT / +5% rule, watch only, not traded or counted)'}.get(r.get('phase'), '')
 
 
 def pt(t):
     return t.astimezone(PT).strftime('%Y-%m-%d %H:%M')
+
+
+def weekend_before_next(sd):
+    """True when a Saturday falls between signal day sd and the next trading day (TTP: no weekend holds)."""
+    nd = next_trading_day(sd)
+    return any((sd + dt.timedelta(days=k)).weekday() == 5 for k in range(1, (nd - sd).days))
+
+
+def exit_plan(sd):
+    """(exit time, same_evening). Normally 7:00 AM PT next trading day; before a weekend, the last
+    1-min bar before after-hours ends on the signal day."""
+    if weekend_before_next(sd):
+        return session(sd)['post'] - dt.timedelta(minutes=1), True
+    return dt.datetime.combine(next_trading_day(sd), EXIT_PT, PT), False
+
+
+def close_row(r):
+    """Fill in the result of an open row if its exit time has passed. Returns a summary line, or None if
+    not due yet. Leaves the row open (with a note) when there are no trades to cover at."""
+    sd = dt.date.fromisoformat(r['signal_date'])
+    exit_t, same_evening = exit_plan(sd)
+    end = session(sd)['post'] if same_evening else exit_t + dt.timedelta(minutes=15)
+    if dt.datetime.now(UTC) < end + dt.timedelta(minutes=16):
+        return None
+    entry_t = dt.datetime.fromisoformat(r['entry_time_pt']).replace(tzinfo=PT)
+    b = sorted(bars([r['symbol']], '1Min', entry_t + dt.timedelta(minutes=1), end - dt.timedelta(seconds=1), 1)
+               .get(r['symbol'], []), key=lambda x: x['t'])
+    e, stop = float(r['entry']), float(r['stop'])
+    out = None
+    for x in b:
+        if x['t'] >= exit_t:
+            out = ('covered', x['t'], x['o']); break
+        if x['h'] >= stop:
+            out = ('stopped', x['t'], max(stop, x['o'])); break
+    if out is None and same_evening and b:            # no bar in the last minute: cover at the last trade
+        out = ('covered', b[-1]['t'], b[-1]['c'])
+    if out is None:
+        last = b[-1]['t'].astimezone(PT).strftime('%a %b %d %I:%M %p') if b else 'none'
+        if 'halt or ticker change' not in (r.get('reason') or ''):
+            r['reason'] = (r.get('reason') or '') + ('; ' if r.get('reason') else '') + \
+                f'no trades after {last} PT: check for a halt or ticker change'
+        return (f"- {r['symbol']}{tag(r)}: no trades at or after the {exit_t.astimezone(PT):%I:%M %p} PT exit "
+                f"(last trade {last} PT). Possible halt or ticker change; still open, needs a manual check.")
+    R = result(e, out[2])
+    r.update(status=out[0], exit_time_pt=pt(out[1]), exit=round(out[2], 4), R=round(R, 3),
+             pnl_usd=round(int(r['shares'] or 0) * (e * (1 - SLIP) - out[2] * (1 + SLIP)) - COMMISSION, 2))
+    how = ' (same-evening cover: no weekend holds)' if same_evening else ''
+    return (f"- **{r['symbol']}**{tag(r)} {out[0]}{how} at {r['exit_time_pt'][11:]} PT @ {r['exit']}: **{R:+.2f}R** "
+            f"(${r['pnl_usd']}, short {r['shares']} @ {e}, after 1% slippage per side)")
 
 
 # ----------------------------------------------------------------------------- evening
@@ -249,7 +307,10 @@ def detect(sym, ah, close_px, close_t):
             if dvol < MIN_DVOL: why.append(f'AH $ volume ${dvol / 1000:.0f}k < $250k')
             if b['c'] < MIN_PX: why.append('price under $0.50')
             if close_px >= MAX_PX: why.append('close $20 or more')
-            return dict(symbol=sym, t=b['t'], entry=b['c'], close=close_px, dvol=dvol, minutes=minutes, why=why)
+            loose = (minutes <= SHADOW_MAX_MIN and b['c'] >= close_px * (1 + SHADOW_STILL_UP) and dvol >= MIN_DVOL
+                     and b['c'] >= MIN_PX and close_px < MAX_PX)
+            return dict(symbol=sym, t=b['t'], entry=b['c'], close=close_px, dvol=dvol, minutes=minutes, why=why,
+                        loose=loose)
     return None
 
 
@@ -279,7 +340,8 @@ def evening(d, P, force=False):
     found = [x for x in (detect(s, sorted(minute.get(s, []), key=lambda b: b['t']), close[s], c_t) for s in keep) if x]
     nd = next_trading_day(d)
     valid = sorted([x for x in found if not x['why']], key=lambda x: (x['t'], x['symbol']))
-    split_syms = splits_on([x['symbol'] for x in valid], nd) if valid else set()
+    check = sorted({x['symbol'] for x in found if not x['why'] or x['loose']})
+    split_syms = splits_on(check, nd) if check else set()
     risk, shares = sizing(P)
     taken = 0
     rows = [r for r in load_rows(P) if not (force and r['signal_date'] == str(d))]
@@ -301,21 +363,41 @@ def evening(d, P, force=False):
                         close_1pm=round(x['close'], 4), pct_above_close=round((x['entry'] / x['close'] - 1) * 100, 1),
                         ah_dollar_vol=round(x['dvol']), minutes_after_close=round(x['minutes']),
                         exit_time_pt='', exit='', R='', pnl_usd=''))
+    # shadow: the looser variant's first signal of the evening, if it is not the live trade
+    shadow = None
+    if not early:
+        loose = [(x, r) for x, r in zip(sorted(found, key=lambda x: (x['t'], x['symbol'])), new)
+                 if x['loose'] and x['symbol'] not in split_syms]
+        if loose and loose[0][1]['status'] == 'no trade' and shares(loose[0][0]['entry']) >= 1:
+            x, shadow = loose[0]
+            shadow.update(phase='shadow', status='open', stop=round(x['entry'] * (1 + STOP), 4),
+                          shares=shares(x['entry']), risk_usd=round(risk, 2))
+    exit_t, same_evening = exit_plan(d)
+    closed = [close_row(r) for r in new if r['status'] == 'open'] if same_evening else []
     save_rows(P, rows + new)
     st['evening_done'] = sorted(set(st['evening_done']) | {str(d)}); save_state(P, st)
+    cover = (f"cover by {(exit_t + dt.timedelta(minutes=1)).astimezone(PT):%I:%M %p}".replace(' 0', ' ') + ' PT today (no weekend holds)'
+             if same_evening else f'cover 7:00 AM PT {nd}')
     L = [f'**Rule A evening {d}** ({len(keep)} after-hours spikers checked, data delayed 15 min)']
     if early:
         L.append(f"_Early close today ({c_t.astimezone(PT):%I:%M %p} PT): Rule A window "
                  f"{c_t.astimezone(PT):%I:%M}-{(c_t + dt.timedelta(minutes=MAX_MIN)).astimezone(PT):%I:%M %p} PT, "
                  f"signals are WATCH-ONLY and never count toward the forward test._")
-    t = [r for r in new if r['status'] == 'open']
+    t = [r for r in new if r['shares'] != '' and r['phase'] != 'shadow']
     if t:
         for r in t:
             L.append(f"- SIGNAL **{r['symbol']}**{tag(r)}: short {r['shares']} sh @ {r['entry']} at {r['entry_time_pt'][11:]} PT, "
-                     f"stop {r['stop']}, risk ${r['risk_usd']}, cover 7:00 AM PT {nd} "
+                     f"stop {r['stop']}, risk ${r['risk_usd']}, {cover} "
                      f"(close {r['close_1pm']}, +{r['pct_above_close']}%, AH ${int(r['ah_dollar_vol']) // 1000}k)")
     else:
         L.append('- No Rule A trade this evening.')
+    if shadow:
+        L.append(f"- SHADOW {shadow['symbol']} (watch only, looser 1:30 PM PT / +5% rule; failed live rule: {shadow['reason']}): "
+                 f"would short {shadow['shares']} sh @ {shadow['entry']} at {shadow['entry_time_pt'][11:]} PT, "
+                 f"stop {shadow['stop']}, {cover}. Not traded, not counted.")
+    if closed:
+        L.append('\nClosed this evening:')
+        L += [c for c in closed if c]
     nt = [r for r in new if r['status'] == 'no trade']
     if nt:
         L.append('\nFirst fade candles that did not qualify:')
@@ -344,35 +426,13 @@ def morning(d, P, force=False):
         if r['status'] != 'open':
             continue
         sd = dt.date.fromisoformat(r['signal_date'])
-        if next_trading_day(sd) > d:      # not due yet; earlier due dates are retried (catch-up)
+        if exit_plan(sd)[0].astimezone(PT).date() > d:   # not due yet; earlier due dates are retried (catch-up)
             continue
-        if next_trading_day(sd) != d:
-            exit_t = dt.datetime.combine(next_trading_day(sd), EXIT_PT, PT)
-        else:
-            exit_t = dt.datetime.combine(d, EXIT_PT, PT)
-        entry_t = dt.datetime.fromisoformat(r['entry_time_pt']).replace(tzinfo=PT)
-        b = sorted(bars([r['symbol']], '1Min', entry_t + dt.timedelta(minutes=1), exit_t + dt.timedelta(minutes=15), 1)
-                   .get(r['symbol'], []), key=lambda x: x['t'])
-        e, stop = float(r['entry']), float(r['stop'])
-        out = None
-        for x in b:
-            if x['t'] >= exit_t:
-                out = ('covered', x['t'], x['o']); break
-            if x['h'] >= stop:
-                out = ('stopped', x['t'], max(stop, x['o'])); break
-        if out is None:
-            last = b[-1]['t'].astimezone(PT).strftime('%a %b %d %I:%M %p') if b else 'none'
-            if 'halt or ticker change' not in (r.get('reason') or ''):
-                r['reason'] = (r.get('reason') or '') + ('; ' if r.get('reason') else '') + \
-                    f'no trades after {last} PT: check for a halt or ticker change'
-            L.append(f"- {r['symbol']}: no trades at or after 7:00 AM PT (last trade {last} PT). Possible halt or "
-                     f"ticker change; still open, needs a manual check."); continue
-        R = result(e, out[2])
-        r.update(status=out[0], exit_time_pt=pt(out[1]), exit=round(out[2], 4), R=round(R, 3),
-                 pnl_usd=round(int(r['shares'] or 0) * (e * (1 - SLIP) - out[2] * (1 + SLIP)) - COMMISSION, 2))
-        done += 1
-        L.append(f"- **{r['symbol']}**{tag(r)} {out[0]} at {r['exit_time_pt'][11:]} PT @ {r['exit']}: **{R:+.2f}R** "
-                 f"(${r['pnl_usd']}, short {r['shares']} @ {e}, after 1% slippage per side)")
+        line = close_row(r)
+        if line is None:
+            continue
+        done += r['status'] != 'open'
+        L.append(line)
     if done == 0 and len(L) == 1:
         L.append('- No open Rule A signals to close this morning.')
     save_rows(P, rows)
@@ -389,9 +449,15 @@ def weekly(d, P, force=False):
     live = [r for r in load_rows(P) if r.get('phase', 'live') == 'live' and r['signal_date'] >= str(FORWARD_START)]
     rows = [r for r in live if r['status'] in ('stopped', 'covered')]
     n_open = sum(1 for r in live if r['status'] == 'open')
+    sh = [r for r in load_rows(P) if r.get('phase') == 'shadow' and r['status'] in ('stopped', 'covered')]
+    sh_line = ''
+    if sh:
+        sr = [float(r['R']) for r in sh]
+        sh_line = (f'- Shadow (looser 1:30 PM PT / +5% rule, watch only): {len(sr)} closed, mean {sum(sr) / len(sr):+.2f}R, '
+                   f'win rate {sum(1 for x in sr if x > 0) / len(sr):.0%}. Not counted.')
     if not rows:
         return write_summary(P, f'**Rule A forward test** (signals from {FORWARD_START}): no closed trades yet '
-                                f'({n_open} open, 0/{FORWARD_TARGET}).')
+                                f'({n_open} open, 0/{FORWARD_TARGET}).' + ('\n' + sh_line if sh_line else ''))
     R = [float(r['R']) for r in rows]
     net = [float(r['R']) - COMMISSION / float(r['risk_usd'] or 40) for r in rows]
     n, mean = len(R), sum(net) / len(net)
@@ -408,6 +474,8 @@ def weekly(d, P, force=False):
                  'Check fills, shortability and whether the rules are being followed before trading more.')
     elif n < WARN_MIN_TRADES:
         L.append(f'- Too few trades to judge yet ({n} of {WARN_MIN_TRADES}).')
+    if sh_line:
+        L.append(sh_line)
     write_summary(P, '\n'.join(L))
 
 
