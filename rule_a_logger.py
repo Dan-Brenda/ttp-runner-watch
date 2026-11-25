@@ -269,7 +269,7 @@ def close_row(r):
     sd = dt.date.fromisoformat(r['signal_date'])
     exit_t, same_evening = exit_plan(sd)
     end = session(sd)['post'] if same_evening else exit_t + dt.timedelta(minutes=15)
-    if dt.datetime.now(UTC) < end + dt.timedelta(minutes=16):
+    if dt.datetime.now(UTC) < (end if same_evening else exit_t + dt.timedelta(minutes=1)) + dt.timedelta(minutes=16):
         return None
     entry_t = dt.datetime.fromisoformat(r['entry_time_pt']).replace(tzinfo=PT)
     b = sorted(bars([r['symbol']], '1Min', entry_t + dt.timedelta(minutes=1), end - dt.timedelta(seconds=1), 1)
