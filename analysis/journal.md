@@ -211,3 +211,18 @@ Still no premarket prints on any HOT name from last night: FGL (+43.1%, rel vol 
 Calendar: today (Wed Nov 25) is a full session. Thu Nov 26 US markets closed (Thanksgiving); Fri Nov 27 early close at 10:00 AM PT.
 
 Where to look, not a buy signal.
+
+## 2026-11-25 7:25 AM PT Rule A morning results
+
+Run: triggered 7:26 AM PT; GitHub Actions run 16 finished at 7:26 AM PT and posted its summary to issue #1. It again did NOT save to the repo (no rule-a-logger-bot commit; signals.csv and rule_a_state.json unchanged, 2026-11-25 missing from morning_done). Same cause as the Nov 24 evening run: sympathy.csv still does not exist, so the workflow's single `git add ... || true` stages nothing. The workflow fix proposed on Nov 24 has not been applied.
+
+Results (from the run log, not yet in signals.csv):
+- Live trades to close: none. No live Rule A trade was open.
+- Shadow (watch only, not counted): APUS (Nov 23, short 89 @ 1.7801, stop 2.2251) stopped at 15:46 PT @ 2.2251: -1.10R, -$44.67 at $40 risk (about -$22 at $20), after 1% slippage per side.
+- Shadow SRTM (Nov 24, short 283 @ 0.5645, stop 0.7056, cover 7:00 AM PT today) was never saved to signals.csv, so this run could not fill it. Its result is unknown until the evening rows are re-logged.
+
+Live-only running stats: 0 of 30 forward-test trades (8 live rows on Nov 23, all "no trade"; Nov 24 rows unsaved). Win rate, mean R, worst trade, total R: n/a. Sample is far too small to judge; no live stop-outs, nothing alarming in trading terms. Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean R below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed.
+
+Shadow record so far (watch only): 1 closed, 1 stopped (APUS -1.10R).
+
+To watch: until the save step is fixed, every logger run (evening and morning) posts to issue #1 but loses its rows and state, so live signals tonight would not be tracked for the Friday cover. Thu Nov 26 is Thanksgiving (market closed); Fri Nov 27 is an early close, so Friday evening signals are watch-only.
