@@ -226,3 +226,39 @@ Live-only running stats: 0 of 30 forward-test trades (8 live rows on Nov 23, all
 Shadow record so far (watch only): 1 closed, 1 stopped (APUS -1.10R).
 
 To watch: until the save step is fixed, every logger run (evening and morning) posts to issue #1 but loses its rows and state, so live signals tonight would not be tracked for the Friday cover. Thu Nov 26 is Thanksgiving (market closed); Fri Nov 27 is an early close, so Friday evening signals are watch-only.
+
+## 2026-11-25 1:22 PM PT night list
+
+Run: triggered 1:23 PM PT; runner-watch-bot committed the list at 1:25 PM PT (about 2.5 minutes). File: watchlists/2026-11-25_1325_night.csv.
+
+Counts: 102 names; 8 HOT, 12 MOVER, 82 WATCH.
+
+Scorecard (Nov 24 night list, scored on today's session, +50% intraday high counts as a hit):
+- HOT 0/6 today; all-time 0/20 (backtest about 1 in 21, so about 1 expected so far).
+- MOVER 1/23 today (STAK, high +131%, closed -4%); all-time 2/89 (backtest about 1 in 30, about 3 expected).
+- WATCH 2/74 today (FCUV high +90%, close +53%; DKI high +50%, close +41%); all-time 7/232 (3.0%).
+- Only 20 scored HOT names, so the sample is still far too small to say whether the tier beats or lags the backtest. Today's two biggest movers came from the lower tiers.
+- Yesterday's HOT names were quiet: FGL (rel vol 69.5x) high +11%, LVWR high +24%, MGN +5%, IVVD +11%, PSIG +4%, FFR +5%.
+
+HOT names tonight:
+- APUS $2.76, +19.5%, rel vol 11.8x, 6 spike days in 60, $46.7M traded, down 95% from 1y high, AH -3.1%. New to the night list. Same ticker as the Nov 23 shadow Rule A short that stopped out yesterday at -1.10R.
+- RAYA $0.655, +54.2%, rel vol 10.6x, 3 spike days, $63.0M traded, down 99% from 1y high, AH -2.6%. Was WATCH on Nov 23; on the Nov 20 HOT list it went -11% next day.
+- NXAT $0.645, +52.1%, rel vol 6.3x, 3 spike days, biggest 20d spike +267%, $75.7M traded (largest on the list), AH +10.1%. The only HOT name extending after hours. New to the list.
+- DKI $1.28, +40.9%, rel vol 5.7x, $24.2M traded, AH -6.2%. Was WATCH the last two nights; today it was one of the scorecard hits (high +50%). This is its second big day in a row, though the scanner did not tag it DAY-2 RUNNER.
+- MGN $4.29, +3.9%, rel vol 5.4x, 6 spike days, AH flat. Third time on a HOT list (Nov 20, Nov 24, tonight); next-day highs so far +9% and +5%. Volume without price.
+- RUBI $0.536, -14.8%, rel vol 3.2x, only $1.6M traded. HOT on volume while falling.
+- IONL $3.55, +10.2%, rel vol 2.2x, AH flat.
+- MSTX $4.26, +6.0%, rel vol 2.1x, $74.3M traded, AH flat. On all three recent night lists (MOVER, MOVER, now HOT); next-day highs +33% (Nov 23) and +8% (today).
+- All HOT names are 94% to 100% off their 1-year highs. Alpaca flags every HOT name as not shortable (only NAUT on the whole MOVER/HOT set shows shortable); TTP locates may differ.
+
+AH SPIKE (check Rule A): POM $1.61, today -2.4%, AH +24.7%, rel vol 0.2x, $0.9M traded today, 4 spike days, biggest 20d spike +112%, flagged not shortable/not ETB by Alpaca. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether POM (or anything else) qualified.
+
+Repeats and DAY-2:
+- 78 of 102 names were on both of the previous two night lists; 95 were on Nov 24's list. The list is mostly the same pool of beaten-down serial runners.
+- Repeats on HOT/MOVER tonight: DKI, RUBI, MSTX (HOT); SVRE, MEDS, SLSN, JLHL, NAUT, BRAI, NCPL, XLAB, WETO (MOVER). SVRE ran +30% today (high +41%) after being a MOVER last night. MEDS, BRAI and WETO have now been HOT then MOVER on consecutive nights.
+- No DAY-2 RUNNER tags. Of today's three hits, DKI is back (HOT), STAK is on as WATCH (-4.2%), FCUV is not on tonight's list.
+- MOVER tier oddities: CODX -33% and RBNE -28.6% made the MOVER tier on downside moves; SLSN +32.9% sits only 3% off its 1y high (unusual for this list); JLHL is up 13.3% after hours.
+
+Calendar: Thu Nov 26 US markets closed (Thanksgiving). Tonight's list is scored on Fri Nov 27, an early close at 10:00 AM PT, so expect thin volume.
+
+Where to look, not a buy signal.
