@@ -187,3 +187,27 @@ Last night's HOT names with no premarket prints yet: FGL (+43.1%, rel vol 69.5),
 Calendar: today (Wed Nov 25) is a full session. Thu Nov 26 US markets closed (Thanksgiving); Fri Nov 27 early close at 10:00 AM PT. Any hold past today's close runs into the holiday and a half day.
 
 Where to look, not a buy signal.
+
+## 2026-11-25 4:09 AM PT premarket
+
+Run: triggered 4:09 AM PT; runner-watch-bot committed the morning list (2026-11-25_0409_morning.csv) within about 20 seconds. Checked against last night's list (2026-11-24_1324_night.csv, 104 names). Data delayed 15 minutes, so this reflects premarket up to about 6:54 AM ET.
+
+Movers:
+- No meaningful premarket movers. Only 3 of 104 names had any premarket prints, and none reached $100k in premarket $ volume.
+- YMAT: PM -2.6%, PM high -0.9%, PM $ volume $4k (thin). Night tier: watch; 9 spike days in 60, biggest 20d spike +49%, down 93% from 1y high, serial runner.
+- VSA: PM -3.1%, PM high -3.1%, PM $ volume $2k (thin). Night tier: watch; 2 spike days in 60, biggest 20d spike +53%, down 98% from 1y high.
+- YMT: PM -1.7%, PM high -1.7%, PM $ volume under $1k (thin). Night tier: watch; 5 spike days in 60, biggest 20d spike +456%, down 100% from 1y high, serial runner.
+- No DAY-2 RUNNER tags on last night's list.
+
+Changes since the 1:23 AM PT check:
+- New names with prints: VSA and YMT (both small and red).
+- YMAT slipped from -0.9% to -2.6%; its PM high is still -0.9%, so it has drifted lower all premarket with no green print.
+- No name kept running; none is green premarket.
+
+Fades: nothing has spiked, so there is nothing to fade from. All three printing names sit at or below their premarket high and below yesterday's close.
+
+Still no premarket prints on any HOT name from last night: FGL (+43.1%, rel vol 69.5), LGHL (+41.7%), LVWR (+90.8%), MGN, IVVD, PSIG, FFR. The MOVER tier is also silent. The lack of prints on names that traded $10M to $66M yesterday suggests the delayed feed is covering little premarket activity rather than proving these names are untouched; worth confirming on a chart before the open.
+
+Calendar: today (Wed Nov 25) is a full session. Thu Nov 26 US markets closed (Thanksgiving); Fri Nov 27 early close at 10:00 AM PT.
+
+Where to look, not a buy signal.
