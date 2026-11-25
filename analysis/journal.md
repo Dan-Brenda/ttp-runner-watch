@@ -171,3 +171,19 @@ No-trade candidates (6 first fade candles):
 - Most common reason: late (5 of 6), then price under $0.50 (2). Near misses: none by a small margin; FCHL was 1 min late but priced at $0.012.
 
 Live signal count toward 30: 0 (8 live no-trade rows Nov 23; tonight's 6 not yet saved).
+
+## 2026-11-25 1:23 AM PT premarket
+
+Run: triggered 1:23 AM PT; runner-watch-bot committed the morning list (2026-11-25_0123_morning.csv) within about 20 seconds. First morning check today; checked against last night's list (2026-11-24_1324_night.csv, 104 names). Data delayed 15 minutes, so this reflects roughly the first 8 minutes of premarket (4:00 AM ET open).
+
+Movers:
+- No meaningful premarket movers. Only 1 of 104 names had any premarket prints.
+- YMAT: PM -0.9%, PM high -0.9%, PM $ volume $2k (thin, unreliable). Night tier: watch (no HOT or MOVER tag); 9 spike days in 60, biggest 20d spike +49%, down 93% from 1y high, serial runner.
+- No DAY-2 RUNNER tags on last night's list.
+- No fades to report; no name has a premarket high above its current level.
+
+Last night's HOT names with no premarket prints yet: FGL (+43.1%, rel vol 69.5), LGHL (+41.7%), LVWR (+90.8%), MGN, IVVD, PSIG, FFR. These are the ones to recheck on a later morning run.
+
+Calendar: today (Wed Nov 25) is a full session. Thu Nov 26 US markets closed (Thanksgiving); Fri Nov 27 early close at 10:00 AM PT. Any hold past today's close runs into the holiday and a half day.
+
+Where to look, not a buy signal.
