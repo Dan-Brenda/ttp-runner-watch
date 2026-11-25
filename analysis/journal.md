@@ -148,3 +148,26 @@ Other notes:
 - AH % is blank for 7 WATCH names (AUUD, CHOW, FRGT, IPST, RAIN, SGRX, TNMG): no after-hours prints yet.
 
 Where to look, not a buy signal. Rule A rules and earnings check still apply.
+
+## 2026-11-24 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT; GitHub Actions run 13 finished at 5:26 PM PT and posted its summary to issue #1. It did NOT save to the repo: signals.csv and rule_a_state.json are unchanged and 2026-11-24 is missing from evening_done.
+- Cause: the workflow's save step runs `git add signals.csv rule_a_state.json rule_a_sizing.json sympathy.csv sec_map.json 2>/dev/null || true`. sympathy.csv does not exist yet (the sympathy log is skipped without the SEC_USER_AGENT secret), and one missing pathspec makes git add stage nothing; `|| true` hides the error. Introduced in ccea5d2 (Nov 24 12:33 PT). The 7:25 AM PT morning run on Nov 25 will hit the same problem.
+- Proposed fix (not pushed; this run was not permitted to change the workflow): stage each file only if it exists, e.g. `for f in signals.csv rule_a_state.json rule_a_sizing.json sympathy.csv sec_map.json; do if [ -e "$f" ]; then git add "$f"; fi; done`. Then rerun the evening with workflow_dispatch (mode evening, date 2026-11-24) so tonight's rows reach signals.csv.
+- Not re-triggered: a second run would hit the same bug and post a duplicate comment.
+
+Results (from the run log; 8 after-hours spikers checked, data delayed 15 min):
+- No Rule A signal tonight. No live trade; nothing to cover at 7:00 AM PT Nov 25.
+- Shadow (watch only, looser 1:30 PM PT / +5% rule): SRTM, 283 sh short @ 0.5645 at 13:27 PT, stop 0.7056, cover 7:00 AM PT 2026-11-25. Failed the live rule on time only (27 min after the close vs 15 max). ATM in place: unknown (no SEC user agent).
+  - SRTM (Stratum Holdings) check: 1-for-9 reverse split already took effect Nov 23, so none pending before the cover. Nov 24 news: collaboration with Ocean Power Technologies on offshore renewable-powered AI data centers (likely the spike catalyst). No earnings, merger close, ticker change or halt found before 7:00 AM PT Nov 25.
+
+No-trade candidates (6 first fade candles):
+- CRMT 13:11 PT @ 0.3756: price under $0.50 (only failure; 25% below the floor, not a near miss)
+- FCHL 13:16 PT @ 0.012: late (16 min); price under $0.50
+- LHSW 14:38 PT @ 1.65: late (98 min); AH $ volume $110k < $250k
+- GDRX 15:22 PT @ 3.10: late (142 min); faded too far (+3.3%, need +10%)
+- SVRE 15:38 PT @ 1.55: late (158 min)
+- DKI 16:04 PT @ 1.11: late (184 min)
+- Most common reason: late (5 of 6), then price under $0.50 (2). Near misses: none by a small margin; FCHL was 1 min late but priced at $0.012.
+
+Live signal count toward 30: 0 (8 live no-trade rows Nov 23; tonight's 6 not yet saved).
