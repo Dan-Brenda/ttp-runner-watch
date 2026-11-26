@@ -31,6 +31,7 @@ jobs:
     timeout-minutes: 20
     env:
       NOTIFY_USER: Dan-Brenda          # GitHub username to @mention so you get a push notification
+      POST_TO_ISSUE: "false"           # "true" = post each summary to the issue (GitHub emails/pushes); "false" = log quietly
     steps:
       - uses: actions/checkout@v4
 
@@ -83,7 +84,7 @@ jobs:
           exit 1
 
       - name: Post summary to the "Runner Watchlist" issue
-        if: steps.mode.outputs.mode != 'skip'
+        if: env.POST_TO_ISSUE == 'true' && steps.mode.outputs.mode != 'skip'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

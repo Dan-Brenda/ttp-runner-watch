@@ -44,6 +44,7 @@ jobs:
     env:
       NOTIFY_USER: Dan-Brenda          # GitHub username to @mention (push notification)
       ISSUE: 1                         # issue the summaries are posted to
+      POST_TO_ISSUE: "false"           # "true" = post each summary to the issue (GitHub emails/pushes); "false" = log quietly
     steps:
       - uses: actions/checkout@v4
 
@@ -110,13 +111,13 @@ jobs:
           exit 1
 
       - name: Post summary to the issue
-        if: steps.mode.outputs.mode != 'skip' && steps.run.outputs.post == 'true'
+        if: env.POST_TO_ISSUE == 'true' && steps.mode.outputs.mode != 'skip' && steps.run.outputs.post == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue comment "$ISSUE" --body-file body_main.md
 
       - name: Post weekly stats to the issue
-        if: steps.mode.outputs.weekly == 'yes' && steps.weekly.outputs.post == 'true'
+        if: env.POST_TO_ISSUE == 'true' && steps.mode.outputs.weekly == 'yes' && steps.weekly.outputs.post == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue comment "$ISSUE" --body-file body_weekly.md
