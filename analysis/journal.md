@@ -262,3 +262,27 @@ Repeats and DAY-2:
 Calendar: Thu Nov 26 US markets closed (Thanksgiving). Tonight's list is scored on Fri Nov 27, an early close at 10:00 AM PT, so expect thin volume.
 
 Where to look, not a buy signal.
+
+## 2026-11-25 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT; rule-a-logger-bot committed at 5:26 PM PT (8a64a5c). Saved correctly this time: 8 rows added to signals.csv and 2026-11-25 added to evening_done.
+
+Results (8 after-hours spikers with a first 20%-below-high candle):
+- No Rule A signal tonight. No live trade; nothing to cover.
+- No shadow signal either (looser 1:30 PM PT / +5% rule): the only candle by 1:30 PM PT (JDZG) failed on fade, volume and price.
+- Earnings / merger / ticker change / split / halt check: not needed, no signal.
+- Calendar: Thu Nov 26 US markets closed (Thanksgiving). Fri Nov 27 early close at 10:00 AM PT, so Friday evening is watch-only and any signal there would need a weekend hold, which TTP day accounts cannot do.
+
+No-trade candidates:
+- JDZG 13:05 PT @ 0.07: faded too far (-35.8% vs close, need +10%); AH $ volume $249k < $250k; price under $0.50
+- TGHL 13:37 PT @ 0.2352: late (37 min); faded too far (+8.9%); price under $0.50
+- PMAX 13:41 PT @ 0.5599: late (41 min); faded too far (-4.7%)
+- LOOP 13:44 PT @ 0.2313: late (44 min); price under $0.50
+- FTHM 13:47 PT @ 0.0946: late (47 min); price under $0.50
+- FMFC 14:05 PT @ 1.37: late (65 min); faded too far (+9.2%)
+- DOGZ 15:48 PT @ 0.3289: late (168 min); price under $0.50
+- NXAT 16:26 PT @ 0.76: late (206 min), only failure but by a wide margin
+- Most common reasons: late (7 of 8), price under $0.50 (5), faded too far (4).
+- Near misses: none that failed only one filter by a small margin. JDZG missed the $250k volume floor by about $1k but also failed price and fade badly; FMFC was 0.8 points short of +10% but 50 min past the 1:15 PM PT cutoff.
+
+Live signal count toward 30: 0 (22 live no-trade rows across Nov 23-25; no qualifying live signal yet).
