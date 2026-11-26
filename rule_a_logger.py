@@ -22,6 +22,7 @@ Same rules as the corrected backtest (research/strategies/rule_a.py, N=15 min, S
               shelf, from SEC EDGAR, using only filings accepted before the entry candle. Watch only: Prompt 9 found
               Rule A did ~0.16R worse on these, on too few trades to make it a rule (needs the SEC_USER_AGENT secret)
   sympathy  = the evening and morning runs also keep the sympathy-fade paper log (sympathy.py, sympathy.csv)
+  late surge= and the late-surge fade shadow log (late_surge.py, late_surge.csv), Prompt 11 Part D's frozen rule
   weekends  = TTP day accounts cannot hold over a weekend: when a weekend falls before the next trading
               day (normally Friday signals), the trade covers at the last 1-min bar before after-hours
               ends that same evening (4:59 PM PT; 1:59 PM PT on early-close days) instead of 7:00 AM PT.
@@ -38,7 +39,8 @@ Plain Python 3.9+, no installs.
 import argparse, csv, datetime as dt, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import sec_tools, sympathy
+import sec_tools, sympathy, late_surge
+_EVENING = None
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PT, ET, UTC = ZoneInfo('America/Los_Angeles'), ZoneInfo('America/New_York'), dt.timezone.utc
@@ -242,7 +244,8 @@ def phase(d, early=False):
 def tag(r):
     return {'pre-log': ' (pre-log, not counted)',
             'watch-only': ' (watch-only: early close, not counted)',
-            'shadow': ' (SHADOW: looser 1:30 PM PT / +5% rule, watch only, not traded or counted)'}.get(r.get('phase'), '')
+            'shadow': ' (SHADOW: looser 1:30 PM PT / +5% rule, watch only, not traded or counted)',
+            'late-surge': ' (late-surge shadow, watch only, not traded or counted)'}.get(r.get('phase'), '')
 
 
 def pt(t):
@@ -343,6 +346,8 @@ def evening(d, P, force=False):
     c_t = ses['close']
     print(f'  {len(cands)} under $20; after-hours hourly bars...', flush=True)
     hourly = bars(cands, '1Hour', c_t, c_t + dt.timedelta(hours=2) - dt.timedelta(seconds=1), 200)
+    global _EVENING
+    _EVENING = dict(close=close, hourly=hourly, c_t=c_t, ses=ses, early=early)
     keep = sorted(s for s, b in hourly.items()
                   if max(x['h'] for x in b) >= 1.19 * close[s] and sum(x['v'] * (x.get('vw') or x['c']) for x in b) >= 200_000)
     print(f'  {len(keep)} spiked; minute bars...', flush=True)
@@ -423,6 +428,10 @@ def evening(d, P, force=False):
         L += sympathy.evening(d, sys.modules[__name__], P, float(load_sizing(P).get('sympathy_paper_risk', 300)))
     except Exception as e:
         L.append(f'\n- Sympathy fade (paper): run failed ({str(e)[:120]}).')
+    try:
+        L += late_surge.evening(d, sys.modules[__name__], P)
+    except Exception as e:
+        L.append(f'\n- Late-surge shadow: run failed ({str(e)[:120]}).')
     write_summary(P, '\n'.join(L))
 
 
@@ -461,6 +470,10 @@ def morning(d, P, force=False):
         sl = sympathy.morning(d, sys.modules[__name__], P)
     except Exception as e:
         sl = [f'\n- Sympathy fade (paper): close-out failed ({str(e)[:120]}).']
+    try:
+        sl += late_surge.morning(d, sys.modules[__name__], P)
+    except Exception as e:
+        sl += [f'\n- Late-surge shadow: close-out failed ({str(e)[:120]}).']
     L += sl
     st['morning_done'] = sorted(set(st['morning_done']) | {str(d)}); save_state(P, st)
     write_summary(P, '\n'.join(L), post=done > 0 or len(L) > 2 or bool(sl))
@@ -484,9 +497,9 @@ def weekly(d, P, force=False):
             extra.append(f'ATM {flag}: {len(x)} trades, mean {sum(x) / len(x):+.2f}R')
     atm_line = ('- Rule A by ATM flag (live + shadow, watch only): ' + '; '.join(extra) + '.') if extra else ''
     try:
-        sym_line = sympathy.weekly(P)
+        sym_line = sympathy.weekly(P) + '\n' + late_surge.weekly(P)
     except Exception as e:
-        sym_line = f'- Sympathy fade (paper): stats failed ({str(e)[:80]}).'
+        sym_line = f'- Sympathy / late-surge stats failed ({str(e)[:80]}).'
     sh_line = ''
     if sh:
         sr = [float(r['R']) for r in sh]

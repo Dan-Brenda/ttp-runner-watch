@@ -42,6 +42,11 @@ if a split takes effect next morning; short at the candle close, 25% stop, cover
   cover 7:00 AM PT (Fridays 4:59 PM PT), at most 3 an evening. Paper size `sympathy_paper_risk` ($300) in
   `rule_a_sizing.json`; `fits_5pct` shows whether TTP's 5%-of-prior-minute cap allows it. Backtest +0.38R (73 trades
   2024-26). The evening run logs it, the morning run closes it, the Friday stats summarize it.
+- Late-surge fade shadow log (`late_surge.py`, `late_surge.csv`), watch only, never traded or counted: Prompt 11
+  Part D's frozen rule (official close 15%+ above the 12:30 PM PT price, after-hours push 10%+ over the close, first
+  1-min close 20%+ below the high since 12:30 PM PT, by 1:30 PM PT, still 10%+ above the 12:30 price, $250k+ AH $,
+  $0.50-$20, not a Rule A signal; 25% stop; cover 7:00 AM PT or 4:59 PM PT before a weekend). Backtest +0.37R
+  (65 trades 2024-26), review confirmed with caveats. 30 signals decide; fill in `shortable_at_ttp` by hand.
 - SEC checks need the `SEC_USER_AGENT` secret (EDGAR's required contact string, same as Keys\sec_user_agent.txt).
   Without it they are skipped and marked unknown. `sec_map.json` caches ticker -> SEC company ID and industry code.
 - Summaries are posted to issue #1 with an @mention. Holidays are skipped (Alpaca calendar).

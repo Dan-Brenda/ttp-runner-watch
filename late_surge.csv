@@ -1,0 +1,2 @@
+signal_date,phase,symbol,status,reason,p1230,close_1pm,surge_pct,comb_high,entry_time_pt,entry,pct_above_1230,ah_dollar_vol,stop,price_1min_later,shares,shortable_at_ttp,ttp_fill,exit_time_pt,exit,R,pnl_usd
+2026-11-25,late-surge,JDZG,no trade,less than 10% above the 12:30 price; AH $ volume $249k < $250k; under $0.50,0.09,0.109,21.1,0.1444,2026-11-25 13:05,0.07,-22.2,248639,,0.0807,,,,,,,
