@@ -303,3 +303,24 @@ Wednesday's HOT names with no premarket prints yet: APUS (+19.5%, rel vol 11.8x)
 Calendar: today (Fri Nov 27) is an early close at 10:00 AM PT, after the Thanksgiving break; expect thin volume all session. The list is two sessions old, so Wednesday's moves have had a full day off to cool. Any hold past today's close runs over the weekend.
 
 Where to look, not a buy signal.
+
+## 2026-11-27 4:09 AM PT premarket
+
+Run: triggered 4:09 AM PT; runner-watch-bot committed the morning list (2026-11-27_0409_morning.csv, c5a081d) about 11 seconds later. Second morning check today, after the 1:22 AM PT check. Checked against the same night list, 2026-11-25_1325_night.csv (102 names, data from Wed Nov 25). Data delayed 15 minutes, so this reflects premarket up to about 3:54 AM PT (6:54 AM ET).
+
+Movers:
+- Still no meaningful premarket movers. The same 2 of 102 names have premarket prints, both far under the $100k thin threshold. Summary file agrees: no movers with $100k+.
+- YMT: PM +7.5%, PM high +7.5% (trading at its high), PM $ volume $7k (thin, unreliable). Night tier: watch (no HOT or MOVER tag); Wed -9.4% at 1.0421, 5 spike days in 60, biggest 20d spike +456%, about 100% off 1y high, serial runner, AH -5.0% Wed.
+- YMAT: PM 0.0%, PM high +5.0%, PM $ volume $3k (thin, unreliable). Night tier: watch; Wed -6.8% at 0.8136, 9 spike days in 60, biggest 20d spike +49%, down 94% from 1y high, serial runner.
+- No DAY-2 RUNNER tags on the Nov 25 night list.
+
+Changes since the 1:22 AM PT check:
+- YMT went from -0.2% to +7.5% and is at its premarket high, but only about $2k of extra volume traded. Not a real move yet.
+- YMAT unchanged: same +5.0% high, same $3k, no new prints since 1:22.
+- No new movers. Wednesday's HOT names (APUS, RAYA, NXAT, DKI, MGN, RUBI, IONL, MSTX), the MOVER names, and the AH spike POM (AH +24.7% Wed) still have no premarket prints at all.
+
+Fades from the premarket high: YMAT is 5 points below its PM high, but on $3k of volume that is noise. YMT has not faded (last = high). No real fades to note.
+
+Read: the post-Thanksgiving premarket on this list is dead so far, consistent with a holiday-shortened session. Wednesday's big HOT movers are not showing any follow-through interest about 3 hours into premarket. Today closes early at 10:00 AM PT and any hold past the close runs over the weekend.
+
+Where to look, not a buy signal.
