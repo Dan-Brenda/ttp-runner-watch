@@ -324,3 +324,23 @@ Fades from the premarket high: YMAT is 5 points below its PM high, but on $3k of
 Read: the post-Thanksgiving premarket on this list is dead so far, consistent with a holiday-shortened session. Wednesday's big HOT movers are not showing any follow-through interest about 3 hours into premarket. Today closes early at 10:00 AM PT and any hold past the close runs over the weekend.
 
 Where to look, not a buy signal.
+
+## 2026-11-27 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT; rule-a-logger-bot committed at 7:25 AM PT (1b43179). Saved correctly: 2026-11-27 added to morning_done and weekly_done. Only rule_a_state.json changed; no rows were filled because nothing was open.
+
+Results filled in this morning:
+- None. The Nov 25 evening log had no Rule A signal and no shadow signal, and Thu Nov 26 was closed (Thanksgiving), so there was nothing to cover at 7:00 AM PT today.
+- Shadow, late-surge, sympathy: nothing to fill. late_surge.csv has one Nov 25 row (JDZG, no trade). sympathy.csv still does not exist.
+
+Earlier shadow result now saved (watch only, not counted): SRTM (Nov 24, short 283 @ 0.5645, stop 0.7056) covered Nov 25 7:00 AM PT @ 0.3337: +1.59R, +$61.27 at $40 risk (about +$30.63 at $20). ATM in place: yes. This row was missing on the Nov 25 morning run; it is in signals.csv now, so the save problem noted on Nov 24 and Nov 25 appears fixed.
+
+Live-only running stats: 0 of 30 forward-test signals. 22 live rows (Nov 23 to Nov 25), all "no trade". Win rate, mean R, worst trade, total R: n/a. Sample is far too small to judge; nothing alarming (no live stop-outs). Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean R below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed.
+
+Week of Nov 23 to Nov 27 (Friday summary):
+- Live: 0 trades. 22 candidates rejected. Reasons (a row can have several): late 18, price under $0.50 11, faded too far 8, AH $ volume under $250k 2.
+- Shadow (looser 1:30 PM PT / +5% rule, not counted): 2 closed. APUS (Nov 23) stopped Nov 23 15:46 PT @ 2.2251, -1.10R, -$44.67 at $40 (about -$22.34 at $20). SRTM (Nov 24) covered +1.59R, +$61.27 at $40. Shadow total +0.49R, mean +0.24R, 1 win of 2. By ATM flag: SRTM (yes) +1.59R; APUS (flag blank).
+- Pre-log (not counted): MACI (Nov 20) covered Nov 23 as EVRL @ 8.08, +1.94R, +$67.70 at $40 (filled by hand). Pre-log record overall 3 of 3 covered (FGL +1.56R, FCHL +3.72R, MACI +1.94R), mean +2.41R; small sample and not part of the forward test.
+- Late-surge (watch only): 1 row this week (JDZG Nov 25), no trade. Sympathy: no file yet.
+- Ops: the Nov 24 evening and Nov 25 morning runs did not save; the Nov 25 evening run and today's run saved correctly.
+- Calendar: today closes early at 10:00 AM PT, so tonight is watch-only (any signal would need a weekend hold). Next live signal chance is Mon Nov 30 after the close.
