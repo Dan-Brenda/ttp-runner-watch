@@ -344,3 +344,31 @@ Week of Nov 23 to Nov 27 (Friday summary):
 - Late-surge (watch only): 1 row this week (JDZG Nov 25), no trade. Sympathy: no file yet.
 - Ops: the Nov 24 evening and Nov 25 morning runs did not save; the Nov 25 evening run and today's run saved correctly.
 - Calendar: today closes early at 10:00 AM PT, so tonight is watch-only (any signal would need a weekend hold). Next live signal chance is Mon Nov 30 after the close.
+
+## 2026-11-27 1:22 PM PT night list
+
+Run: triggered 1:23 PM PT; runner-watch-bot committed the list at 1:24 PM PT (b87ecd6). 106 names: 4 HOT, 15 MOVER, rest WATCH. Today was the post-Thanksgiving half day (close 10:00 AM PT), so "today" volume and rel vol cover a short session and the AH column covers about 3.5 hours after the early close.
+
+Scorecard (Wed Nov 25 list, scored on today's half day; Thu was closed):
+- HOT 1 of 8 ran +50%: NXAT (open +31.8%, high +53.5%, close +33.4%). Near misses: RAYA high +46.2% / close +33.5%. APUS (the top HOT by rel vol, 11.8x) went the other way: high -4.3%, close -15.2%.
+- MOVER 0 of 12. Best: NCPL high +33.7%, XLAB high +41.3% / close +25.5%, WETO high +31.1% / close +29.3%.
+- WATCH 2 of 82, and they were the day's two biggest runners: POM (high +123.6%, close +93.8%; it carried the AH SPIKE tag Wed) and RETO (high +130.4%, close +43.5%, 8 spike days). Both were WATCH because Wed rel vol was only 0.1x to 0.2x.
+- All-time: HOT 1 of 28 (about 1 in 28 vs backtest 1 in 21), MOVER 2 of 101 (about 1 in 50 vs backtest 1 in 30), WATCH 9 of 314 (about 1 in 35). Only 28 HOT names scored, so the sample is still small (under 50); both tiers are running below backtest so far, and WATCH is outscoring MOVER.
+
+HOT names tonight:
+- POM $3.12, +93.8% today, rel vol 78.0x ($155M traded vs $1.1M avg), 4 spike days in 60, 99% off 1y high, AH -7.0%. This is the Wed AH spike that ran today; now tagged HOT. Day-2 behavior is the question for Monday.
+- VESI $0.763, +3.2% today, rel vol 15.4x ($4.6M), 4 spike days, 97% off 1y high, AH +75.4%. Flat regular session, then the spike came after the early close. Under $1.
+- ELOG $2.32, +4.0%, rel vol 6.9x ($10.1M), 8 spike days (most on the HOT list), only 18% off 1y high (the one HOT name not crushed), no AH print.
+- WETO $0.689, +29.3%, rel vol 3.1x ($46M), 5 spike days, biggest 20d spike +390%, 100% off 1y high, AH -4.1%. Third straight night on the list (MOVER Nov 24 and Nov 25, now HOT).
+- All four show shortable "no" / easy-to-borrow "no" in the Alpaca data column.
+
+AH SPIKE: check Rule A:
+- VESI (AH +75.4%). The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether it qualified. Facts that bear on the existing filters: price $0.76 is above the $0.50 floor; the spike came during a half-day AH session with today's close at 10:00 AM PT, and earlier today's journal notes tonight is watch-only because any signal would need a weekend hold.
+- Same tag on Wed's list (POM) was followed by a +124% next-day high, worth keeping in mind when reading the logger's shadow rows.
+
+Repeats:
+- On all three of the last night lists (Nov 24, Nov 25, Nov 27) in a HOT or MOVER tier at least once: WETO (MOVER, MOVER, HOT), BRAI (MOVER all three), XLAB, SLSN, IONL, RGTX, STAK, OKLL, LVWR (HOT Nov 24). 90 of tonight's 106 symbols appeared on both prior lists in some tier, so the list is mostly the same pool of serial low-float names.
+- Moved up from Wed HOT to tonight's MOVER on follow-through: NXAT, RAYA, IONL. APUS dropped from HOT to MOVER on a -15.2% day.
+- DAY-2 RUNNER tags: none tonight.
+
+Where to look, not a buy signal.
