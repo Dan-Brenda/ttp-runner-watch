@@ -286,3 +286,20 @@ No-trade candidates:
 - Near misses: none that failed only one filter by a small margin. JDZG missed the $250k volume floor by about $1k but also failed price and fade badly; FMFC was 0.8 points short of +10% but 50 min past the 1:15 PM PT cutoff.
 
 Live signal count toward 30: 0 (22 live no-trade rows across Nov 23-25; no qualifying live signal yet).
+
+## 2026-11-27 1:22 AM PT premarket
+
+Run: triggered 1:22 AM PT; runner-watch-bot committed the morning list (2026-11-27_0122_morning.csv) within about 20 seconds. First morning check today. Checked against the newest night list, 2026-11-25_1325_night.csv (102 names, data from Wed Nov 25); the Thu Nov 26 night run only cleared latest_summary.md (market closed for Thanksgiving) and wrote no new list. Data delayed 15 minutes, so this reflects roughly the first 7 minutes of premarket (4:00 AM ET open).
+
+Movers:
+- No meaningful premarket movers. Only 2 of 102 names had any premarket prints, both far under the $100k thin threshold.
+- YMT: PM -0.2%, PM high -0.2%, PM $ volume $5k (thin, unreliable). Night tier: watch (no HOT or MOVER tag); Wed -9.4%, 5 spike days in 60, biggest 20d spike +456%, about 100% off 1y high, serial runner, AH -5.0% on Wed.
+- YMAT: PM 0.0%, PM high +5.0%, PM $ volume $3k (thin, unreliable). Night tier: watch; Wed -6.8%, 9 spike days in 60, biggest 20d spike +49%, down 94% from 1y high, serial runner. Same name was the only premarket print on the Nov 25 1:23 AM check.
+- Fades: YMAT is 5 points below its premarket high, but on $3k of volume that is noise, not a real fade.
+- No DAY-2 RUNNER tags on the Nov 25 night list.
+
+Wednesday's HOT names with no premarket prints yet: APUS (+19.5%, rel vol 11.8x), RAYA (+54.2%), NXAT (+52.1%, AH +10.1%), DKI (+40.9%), MGN, RUBI, IONL, MSTX. AH spike POM (AH +24.7% Wed) also has no prints. These are the ones to recheck on a later morning run.
+
+Calendar: today (Fri Nov 27) is an early close at 10:00 AM PT, after the Thanksgiving break; expect thin volume all session. The list is two sessions old, so Wednesday's moves have had a full day off to cool. Any hold past today's close runs over the weekend.
+
+Where to look, not a buy signal.
