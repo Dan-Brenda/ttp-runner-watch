@@ -372,3 +372,34 @@ Repeats:
 - DAY-2 RUNNER tags: none tonight.
 
 Where to look, not a buy signal.
+
+## 2026-11-27 5:25 PM PT Rule A evening log
+
+Run: triggered 5:26 PM PT (263f8b0); rule-a-logger-bot committed at 5:26 PM PT (2d0674a). Saved correctly: 14 rows added to signals.csv and 2026-11-27 added to evening_done.
+
+Results (early-close day: close 10:00 AM PT, Rule A window 10:00 to 10:15 AM PT; all rows are watch-only and never count):
+- No Rule A signal tonight, not even a watch-only one. No live trade; nothing to cover.
+- No shadow rows logged tonight.
+- Earnings / merger / ticker change / split / halt check: not needed, no signal.
+- Calendar: tonight would have needed a weekend hold anyway (cover 4:59 PM PT same evening rule applies before a weekend).
+
+No-trade candidates (14, all watch-only):
+- VNTG 10:13 PT @ 0.4462: faded too far (-2.8%); AH $ volume $146k; price under $0.50
+- ZYN 10:18 PT @ 2.24: late (18 min); faded too far (-7.8%)
+- GDEV 10:21 PT @ 15.00: late (21 min), only failure (+100.0% vs close, AH $ volume $271k)
+- FIEE 10:27 PT @ 3.16: late (27 min); AH $ volume $74k
+- PMVP 10:27 PT @ 1.17: late (27 min); faded too far (+0.9%)
+- KIDZ 10:29 PT @ 1.07: late (29 min); faded too far (+3.9%)
+- HQ 10:31 PT @ 9.5706: late (31 min); faded too far (+2.9%)
+- IMNN 10:34 PT @ 0.4307: late (34 min); faded too far (-0.5%); price under $0.50
+- RYDE 10:37 PT @ 0.4443: late (37 min); price under $0.50
+- GLXG 10:52 PT @ 1.55: late (52 min), only failure
+- TOPP 11:12 PT @ 0.6111: late (72 min), only failure
+- DOGZ 11:15 PT @ 0.3901: late (75 min); price under $0.50
+- VESI 11:48 PT @ 1.13: late (108 min), only failure (the AH SPIKE name from the night list)
+- BGL 11:54 PT @ 0.1231: late (114 min); price under $0.50
+- Most common reasons: late (13 of 14), faded too far (6), price under $0.50 (5), AH $ volume under $250k (2).
+- Near miss: GDEV failed only the time filter, 6 minutes past the cutoff (21 min vs 15), with AH $ volume just over the floor ($271k vs $250k). The +100% vs close at a $15.00 print is unusual and worth a glance at the raw bars before reading anything into it. GLXG, TOPP and VESI also failed only on time, but by 37 to 93 minutes.
+- Late-surge (watch only): no rows today. Sympathy: no file yet.
+
+Live signal count toward 30: 0 (22 live no-trade rows across Nov 23 to Nov 25; tonight is watch-only and not counted). Next live chance: Mon Nov 30 after the 1:00 PM PT close.
