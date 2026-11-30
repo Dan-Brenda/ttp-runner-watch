@@ -403,3 +403,21 @@ No-trade candidates (14, all watch-only):
 - Late-surge (watch only): no rows today. Sympathy: no file yet.
 
 Live signal count toward 30: 0 (22 live no-trade rows across Nov 23 to Nov 25; tonight is watch-only and not counted). Next live chance: Mon Nov 30 after the 1:00 PM PT close.
+
+## 2026-11-30 1:23 AM PT premarket
+
+Run: triggered 1:22 AM PT (3c4258a); runner-watch-bot committed the morning list (2026-11-30_0123_morning.csv, a17986d) within about 20 seconds. First morning check today. Checked against the newest night list, 2026-11-27_1324_night.csv (106 names, data from Fri Nov 27, the early-close session). Data delayed 15 minutes, so this reflects roughly the first 8 minutes of premarket (4:00 AM ET open).
+
+Movers:
+- No meaningful premarket movers. Only 2 of 106 names have any premarket prints, both far under the $100k thin threshold. Summary file agrees: no movers with $100k+.
+- XHLD: PM -3.4%, PM high +17.7%, PM $ volume $3k (thin, unreliable). Night tier: watch (no HOT or MOVER tag); Fri +3.3% at 0.6502 on only $29k of volume, 3 spike days in 60, biggest 20d spike +80%, down 96% from 1y high.
+- YMAT: PM +3.8%, PM high +3.8% (at its high), PM $ volume $2k (thin, unreliable). Night tier: watch; Fri -4.1% at 0.7805, 9 spike days in 60, biggest 20d spike +49%, down 94% from 1y high, serial runner. Fourth straight morning check where YMAT is one of the only names printing, always on a few thousand dollars.
+- No DAY-2 RUNNER tags on the Nov 27 night list.
+
+Fades from the premarket high: XHLD printed +17.7% and is now -3.4%, a 21-point round trip, but on $3k of volume that is noise, not a real spike-and-fade. YMAT has not faded (last = high).
+
+Friday's HOT names with no premarket prints yet: POM (+93.8% Fri, rel vol 78x, $155M traded, AH -7.0%), VESI (AH SPIKE +75.4% after the close; it showed up in Friday's Rule A log only as a late watch-only row at 11:48 PT), WETO (+29.3%, $46M), ELOG (HOT volume, 8 spike days). MOVERs NXAT (+33.4%), RAYA (+33.5%), SPRC (+39.4%), XLAB, SLSN and AIOK (-48.8%) also have no prints. POM and VESI are the two to recheck on a later morning run: POM for any day-2 follow-through or fade after a near-double, VESI for whether the Friday after-hours spike holds after the weekend.
+
+Calendar: Mon Nov 30, normal session, regular open 6:30 AM PT. The list is from a thin holiday half-day plus a weekend, so Friday's volumes and moves may overstate real interest.
+
+Where to look, not a buy signal.
