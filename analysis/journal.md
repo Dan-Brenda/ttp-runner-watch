@@ -436,3 +436,34 @@ Live-only running stats: 0 of 30 signals. The 22 live rows (Nov 23 to Nov 25) we
 For reference only (not counted): pre-log 3 trades, all covered (FGL +1.56R, FCHL +3.72R, MACI +1.94R); shadow 2 trades (APUS stopped -1.10R, SRTM covered +1.59R).
 
 Next live chance: today, Mon Nov 30, after the 1:00 PM PT close.
+
+## 2026-11-30 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (2acdea0); runner-watch-bot committed 384b490 at 1:24 PM PT (2026-11-30_1324_night.csv). 112 names: 9 HOT, 20 MOVER, 83 WATCH. Normal full session today (Mon Nov 30).
+
+Scorecard, Fri Nov 27 list scored on today's session (+50% at any point today):
+- HOT 1 of 4: VESI (open +50.6%, high +62.4%, close +34.9%). It carried the Friday "AH SPIKE: check Rule A" tag (+75.4% after hours Friday). POM (Friday +93.8%) opened -22.8% and closed -7.7%; WETO closed -11.4%; ELOG +1.7%.
+- MOVER 2 of 15: APUS (open +14.1%, high +115.4%, close +80.3%) and BRAI (open +11.3%, high +50.9%, close -15.7%, a full round trip from the high). Other MOVERs mostly faded: BENF -24.8%, SLSN -22.4%, RAYA -17.0%, NXAT -10.6%; STAK +14.0% close (high +24.5%) was the best non-hit.
+- WATCH 0 of 87.
+- Running all-time (5 scored lists, Nov 20 to Nov 27): HOT 2 of 32 (6.3%, about 1 in 16) vs backtest about 1 in 21; MOVER 4 of 116 (3.4%, about 1 in 29) vs about 1 in 30; WATCH 9 of 401 (2.2%). Both tiers are near expectation, but with only 32 scored HOT names (under 50) the sample is still small and one hit moves the HOT rate a lot.
+
+HOT names tonight (all tagged "down 80%+ from 1y high" except QTEX; all show shortable no, easy to borrow no in the scan data):
+- APUS $4.22, +80.3%, rel vol 11.5x, $113M traded, 7 spike days in 60, -93% from 1y high, AH -2.8%. Most dollar volume on the list. Third straight night on the list (HOT Nov 25, MOVER Nov 27, HOT tonight).
+- VESI $1.03, +34.9%, rel vol 61.9x (highest), $51.5M, 4 spike days, -96% from 1y high, AH -6.8% (weakest AH among HOT). Third straight night (WATCH Nov 25, HOT Nov 27, HOT tonight). Today is effectively its second run day after Friday's AH spike.
+- DOGZ $0.54, +54.3%, rel vol 6.9x, $23.6M, 2 spike days, -96% from 1y high, AH +4.9%. New name, not on either prior list.
+- MNDR $1.38, +49.7%, rel vol 6.2x, $31.1M, 4 spike days, biggest 20d spike +92%, -91% from 1y high, AH -2.2%. New name.
+- BRAI $1.34, -15.7%, rel vol 4.5x, $14.5M, 5 spike days, -96% from 1y high, AH +6.7% (strongest AH among HOT). Third straight night (MOVER Nov 25 and Nov 27). Spiked to +50.9% intraday and closed red.
+- GRML $3.63, +21.0%, rel vol 3.6x, $8.6M, 4 spike days, -90% from 1y high, AH -0.7%. On all three lists, WATCH the prior two.
+- MGN $4.61, +3.4%, rel vol 3.0x, $7.5M, 5 spike days, -97% from 1y high, AH 0.0%. On all three lists (HOT Nov 25, WATCH Nov 27). HOT on volume only, price barely moved.
+- LGHL $0.96, +11.5%, rel vol 2.8x, $9.7M, 5 spike days, -100% from 1y high, AH +1.4%. On the Nov 27 list (WATCH).
+- QTEX $0.82, -11.0%, rel vol 2.2x, $5.8M, 2 spike days, -79% from 1y high, AH +1.2%. On all three lists (WATCH both prior nights).
+
+What stands out: three HOT names (APUS, DOGZ, MNDR) closed up roughly 50% or more today on 6x+ rel volume, and APUS plus VESI were also scorecard hits, so tonight's top HOT names are day-2 or day-3 runners rather than fresh ones. BRAI is the only HOT name that spiked and reversed to a red close. After-hours readings are from about 24 minutes after the 1:00 PM PT close, so they are thin and early.
+
+MOVERs: top gainers SKYA +22.7%, IREG +21.7%, CRWG +17.4%, HUTG +15.3%, SGRX +15.2% (7 spike days); biggest decliners MEDS -26.9%, NRSN -26.4%, BENF -24.8%, SLSN -22.4%, INLF -22.3%. All MOVERs are on rel vol 1.3x or less.
+
+AH SPIKE: no names carry the "AH SPIKE: check Rule A" tag tonight. Largest AH moves list-wide: FGL +7.8%, YMAT +6.9%, SPRC +6.8%, BRAI +6.7%; AIMD -6.9% and VESI -6.8% on the downside. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether any name qualified today.
+
+Repeats and DAY-2: 102 of 112 names were on at least one of the two prior night lists (Nov 25, Nov 27), and 93 were on all three, so the list is mostly the same serial-runner universe night to night. Only 10 names are new: DOGZ, MNDR, SES, UFG, FISN, GDHG, NIVF, WHLR, GOVX, SEAT. No names carry a DAY-2 RUNNER tag tonight, though APUS and VESI meet the description informally (scorecard hits today that remain HOT).
+
+Where to look, not a buy signal. Rule A rules and earnings check still apply.
