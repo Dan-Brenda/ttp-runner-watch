@@ -424,3 +424,15 @@ Where to look, not a buy signal.
 
 ## 2026-11-30 04:09 PT premarket
 Run did not finish: the scan job for trigger commit 3ec7017 ended in failure (Actions run 46415935967, logs unavailable) and no runner-watch-bot commit appeared within 10 minutes. See https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+## 2026-11-30 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (f2cbb0f); rule-a-logger-bot committed 23e609f at 7:26 AM PT. The bot only updated rule_a_state.json (2026-11-30 added to morning_done); no rows in signals.csv changed.
+
+Results filled in this morning: none. The only open session was Fri Nov 27 (early close, watch-only phase), and all 14 of its rows were no-trade, so there was nothing to cover at today's 7:00 AM PT open. No shadow, late-surge or sympathy results to fill (late_surge.csv has only the Nov 25 JDZG no-trade row; sympathy.csv does not exist yet).
+
+Live-only running stats: 0 of 30 signals. The 22 live rows (Nov 23 to Nov 25) were all no-trade; no win rate, mean R, worst trade or total R yet. Sample is far too small to judge against the plan (+0.10 to +0.20R expected, backtest +0.33R; after 30: below 0 = stop, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed). Nothing alarming: no live stop-outs.
+
+For reference only (not counted): pre-log 3 trades, all covered (FGL +1.56R, FCHL +3.72R, MACI +1.94R); shadow 2 trades (APUS stopped -1.10R, SRTM covered +1.59R).
+
+Next live chance: today, Mon Nov 30, after the 1:00 PM PT close.
