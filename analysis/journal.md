@@ -421,3 +421,6 @@ Friday's HOT names with no premarket prints yet: POM (+93.8% Fri, rel vol 78x, $
 Calendar: Mon Nov 30, normal session, regular open 6:30 AM PT. The list is from a thin holiday half-day plus a weekend, so Friday's volumes and moves may overstate real interest.
 
 Where to look, not a buy signal.
+
+## 2026-11-30 04:09 PT premarket
+Run did not finish: the scan job for trigger commit 3ec7017 ended in failure (Actions run 46415935967, logs unavailable) and no runner-watch-bot commit appeared within 10 minutes. See https://github.com/Dan-Brenda/ttp-runner-watch/actions
