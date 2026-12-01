@@ -233,17 +233,18 @@ def morning():
     if now <= pm_start:
         sys.exit('Premarket opens 1:00 AM PT; data is delayed 15 min, so run after 1:16 AM PT.')
     lst = [r['symbol'] for r in rows]
-    for i in range(0, len(lst), 100):
-        m = bars(lst[i:i + 100], timeframe='1Min', start=iso(pm_start), end=iso(now))
-        for r in rows:
-            b = m.get(r['symbol'])
-            ref = float(r['price'])
-            if b:
-                r['pm_pct'] = round((b[-1]['c'] / ref - 1) * 100, 1)
-                r['pm_high_pct'] = round((max(x['h'] for x in b) / ref - 1) * 100, 1)
-                r['pm_dvol_k'] = round(sum(x['c'] * x['v'] for x in b) / 1000)
-            else:
-                r['pm_pct'] = r['pm_high_pct'] = r['pm_dvol_k'] = ''
+    m = {}
+    for i in range(0, len(lst), 100):   # collect every batch first; assigning per batch blanked all but the last 100
+        m.update(bars(lst[i:i + 100], timeframe='1Min', start=iso(pm_start), end=iso(now)))
+    for r in rows:
+        b = m.get(r['symbol'])
+        ref = float(r['price'])
+        if b:
+            r['pm_pct'] = round((b[-1]['c'] / ref - 1) * 100, 1)
+            r['pm_high_pct'] = round((max(x['h'] for x in b) / ref - 1) * 100, 1)
+            r['pm_dvol_k'] = round(sum(x['c'] * x['v'] for x in b) / 1000)
+        else:
+            r['pm_pct'] = r['pm_high_pct'] = r['pm_dvol_k'] = ''
     # real movers first (enough premarket $ volume), each group sorted by premarket $ volume
     def key(r):
         dv = float(r['pm_dvol_k']) if r.get('pm_dvol_k') not in ('', None) else -1
