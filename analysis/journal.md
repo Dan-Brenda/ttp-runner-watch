@@ -467,3 +467,31 @@ AH SPIKE: no names carry the "AH SPIKE: check Rule A" tag tonight. Largest AH mo
 Repeats and DAY-2: 102 of 112 names were on at least one of the two prior night lists (Nov 25, Nov 27), and 93 were on all three, so the list is mostly the same serial-runner universe night to night. Only 10 names are new: DOGZ, MNDR, SES, UFG, FISN, GDHG, NIVF, WHLR, GOVX, SEAT. No names carry a DAY-2 RUNNER tag tonight, though APUS and VESI meet the description informally (scorecard hits today that remain HOT).
 
 Where to look, not a buy signal. Rule A rules and earnings check still apply.
+
+## 2026-11-30 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (db1d358); rule-a-logger-bot committed 9317741 at 5:26 PM PT. Saved correctly: 12 rows added to signals.csv (11 live, 1 shadow) and 2026-11-30 added to evening_done. Normal full session (close 1:00 PM PT, Rule A window to 1:15 PM PT).
+
+Results:
+- No qualifying live Rule A signal tonight. No live trade; nothing to cover tomorrow for the forward test.
+- Shadow (not counted): JEM, entry 1:10 PM PT (10 min after the close) @ 2.03, stop 2.5375, 78 shares at $40 risk (39 shares at $20), close 1.85, AH $ volume $419k. Failed live only on "faded too far": +9.7% above the close vs the +10% minimum. Cover 7:00 AM PT Tue Dec 1. ATM flag: unknown.
+- JEM check before the cover (web search): no earnings date, SPAC merger, ticker or name change, scheduled reverse split, or halt found for Dec 1. Context only: 707 Cayman Holdings did share consolidations in 2026 (20-for-1 on Apr 13 and 12-for-1 on Jul 14) to keep its Nasdaq listing, appears on a Nasdaq delisting watchlist, and previously announced it would not proceed with its Crucial Innovation acquisition. Nothing found that takes effect before tomorrow's cover.
+
+No-trade candidates (11 live rows):
+- GELS 13:19 PT @ 0.3765: late (19 min); price under $0.50
+- GOSS 13:21 PT @ 11.00: late (21 min); faded too far (-6.4%)
+- PWCM 13:23 PT @ 0.5826: late (23 min), only failure (+21.4% vs close, AH $ volume $2.1M)
+- HAO 13:52 PT @ 1.99: late (52 min), only failure
+- CNET 13:57 PT @ 0.8001: late (57 min); AH $ volume $134k
+- CIRC 14:02 PT @ 0.4152: late (62 min); price under $0.50
+- TWG 14:17 PT @ 1.29: late (77 min); faded too far (+3.2%)
+- PBM 14:18 PT @ 2.60: late (78 min); faded too far (-5.5%); AH $ volume $197k
+- BOXL 14:52 PT @ 0.5399: late (112 min); faded too far (-2.1%)
+- KIDZ 15:00 PT @ 0.8233: late (120 min), only failure
+- TPST 16:03 PT @ 0.373: late (183 min); price under $0.50
+- Most common reasons: late (11 of 11), faded too far (4), price under $0.50 (3), AH $ volume under $250k (2).
+- Near misses: JEM (shadow row) missed the +10% filter by 0.3 points and was otherwise on time and liquid. PWCM failed only on time, 8 minutes past the 1:15 PM PT cutoff, with $2.1M of AH $ volume. HAO and KIDZ also failed only on time, but by 37 and 105 minutes.
+- None of tonight's night-list HOT names (APUS, VESI, DOGZ, MNDR, BRAI, GRML, MGN, LGHL, QTEX) produced a Rule A row; KIDZ was a WATCH-pool repeat (also late on Nov 27).
+- Late-surge (watch only): no rows today. Sympathy (watch only): no sympathy.csv yet.
+
+Live signal count toward 30: 0 (33 live no-trade rows across Nov 23 to Nov 25 and Nov 30; no qualifying live signal yet). Next live chance: Tue Dec 1 after the 1:00 PM PT close. JEM shadow result fills in on the 7:25 AM PT morning run.
