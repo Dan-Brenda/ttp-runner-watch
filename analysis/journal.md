@@ -561,3 +561,34 @@ For reference only (not counted): pre-log 3 trades, all covered (FGL +1.56R, FCH
 Fact to note: JEM's stop was hit at 1:03 AM PT, a time when nobody would be watching. For a live trade, the stop has to be a resting order (or ATM) that works in the overnight/early premarket session, or the loss could run past -1R before the 7:00 AM PT cover. The atm_in_place column for JEM reads "unknown".
 
 Next live chance: today, Tue Dec 1, after the 1:00 PM PT close.
+
+## 2026-12-01 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (92595a4); runner-watch-bot committed 14750c1 at 1:26 PM PT (2026-12-01_1326_night.csv). 113 names: 8 HOT, 22 MOVER, rest WATCH. Data from Tue Dec 1.
+
+Scorecard (Nov 30 list, scored on today's session):
+- HOT 0/9, MOVER 0/20, WATCH 4/83 ran +50% at some point today. Biggest: INHD (WATCH) high +88% / close +67%, ELPW (WATCH) high +63% / close +48%, SMX (WATCH) high +60% / close +53%; the 4th WATCH hit is SDEV-class territory (SDEV high +18.7%, so not it; see scorecard.csv).
+- Best HOT/MOVER today: HUTG (MOVER) high +37.5% / close +29.7%, LVWR (MOVER) high +28.4%, NBIG high +26.9%, NBIL high +26.6%. Worst: NCPL close -30.3%, MNDR close -21.0%.
+- All-time (6 scored lists, Nov 20 to Nov 30): HOT 2/41 (4.9%, about 1 in 20.5), MOVER 4/136 (2.9%, about 1 in 34), WATCH 13/484 (2.7%, about 1 in 37). Backtest expects about 1 in 21 HOT and 1 in 30 MOVER, so both tiers sit right on expectation. With 41 scored HOT names (under 50), the sample is still small; one more or one fewer hit moves the HOT rate by about 2.4 points.
+- Note: WATCH (1 in 37) is running close to MOVER (1 in 34) so far, and three of today's four +50% days came from WATCH names. Small sample; worth watching whether the tier split holds.
+
+HOT names tonight:
+- PARA $3.13, +27.8%, rel vol 19.1x (by far the top), $59.6M traded vs $22.9M average, 5 spike days, biggest 20-day spike +428%, AH 0.0%. On every night list since Nov 23 (WATCH tier until tonight).
+- ELPW $0.995, +47.9%, rel vol 4.4x, $16.0M, 4 spike days, AH -1.8%. Was a WATCH name on the Nov 30 list and ran high +63% today; on every night list since Nov 22. Under $1.
+- CODX $1.89, -11.7%, rel vol 4.2x, 2 spike days, AH -4.2%. The only HOT name that was down today; HOT on volume alone.
+- ELOG $2.49, +5.5%, rel vol 4.1x, 8 spike days (most on the HOT list), only 12% off its 1-year high (every other HOT name is 89% to 100% off). HOT on Nov 27 too.
+- HXHX $2.31, +26.4%, rel vol 2.8x, 4 spike days, AH -3.5%. New: not on any prior night list.
+- MGN $4.67, +1.3%, rel vol 2.8x, 5 spike days, AH 0.0%. HOT on Nov 30 too (scored high +10.8%, close +1.3%).
+- GRML $4.03, +11.0%, rel vol 2.1x, 5 spike days, AH +1.7% (the only HOT name green after hours). HOT on Nov 30 too (scored high +21.2%, close +11.0%).
+- HUTG $4.765, +29.7%, rel vol 2.0x, 3 spike days, no AH print. MOVER on Nov 30, the best HOT/MOVER performer today.
+- Common traits: 7 of 8 are 89% to 100% off their 1-year high, 6 of 8 tagged serial runner, 4 of 8 under 0 AH (ELPW, CODX, HXHX at -1.8% to -4.2%), none moved more than +1.7% AH. All 8 show shortable = no, easy_to_borrow = no in the scan.
+- Data check: PARA, ELPW, SMX and WHLR show -100% off the 1-year high. For PARA in particular (a reused or changed ticker is possible), the 1-year high may come from a different security or a pre-reverse-split price; confirm on the chart before using that field.
+
+AH SPIKE: no names tagged "AH SPIKE: check Rule A" tonight. The Rule A entry window closed at 1:15 PM PT; the 5:25 PM PT logger run decides whether anything qualified.
+
+Repeats and DAY-2:
+- On all three of the last night lists (Nov 27, Nov 30, Dec 1): PARA, ELPW, CODX, ELOG, MGN, GRML, HUTG among the HOT names, and INHD, MEDS, MSTX, NCPL, RGTX, NBIL, OKLL, IONL, NBIG, SDEV, CRWG, SMCX, XHLD, IREG, MRKR, SMX, STAK, LVWR among the MOVERs. Only HXHX (HOT) is new. The list is mostly the same pool of serial low-priced names night to night.
+- Back-to-back HOT (Nov 30 and Dec 1): MGN, GRML. Moved up a tier: PARA, ELPW, CODX (WATCH to HOT), HUTG (MOVER to HOT), INHD and SMX (WATCH to MOVER after today's +50% days).
+- DAY-2 RUNNER: CRIS $3.81, tagged +1,038.7% today, but on 0.1x rel vol and $560k traded vs a $12.5M average, and not on any prior night list. A tenfold move on almost no volume usually means a reverse split or price adjustment in the data, not a real run; verify before treating it as a day-2 runner.
+
+Where to look, not a buy signal.
