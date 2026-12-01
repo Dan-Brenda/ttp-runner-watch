@@ -516,3 +516,31 @@ Last night's HOT names with no premarket prints yet: APUS (+80.3% Mon, rel vol 1
 Calendar: Tue Dec 1, normal session, regular open 6:30 AM PT. JEM shadow Rule A cover is at 7:00 AM PT (filled in by the 7:25 AM PT run).
 
 Where to look, not a buy signal.
+
+## 2026-12-01 4:09 AM PT premarket
+
+Run: triggered 4:08 AM PT (b33292d); runner-watch-bot committed the morning list (2026-12-01_0409_morning.csv, c935f77) within about 20 seconds. Second morning check today, compared with the 1:23 AM PT check. Checked against 2026-11-30_1324_night.csv (112 names, Mon Nov 30 data). Data delayed 15 minutes, so this reflects premarket through roughly 6:54 AM ET.
+
+Movers:
+- Still no meaningful premarket movers. 10 of 112 names now have premarket rows (up from 5), but the largest is $32k, all far under the $100k thin threshold. Summary file agrees: no movers with $100k+.
+- SVRE: PM -6.1%, PM high +5.1%, PM $ volume $32k (thin, but the most active name on the list). Night tier: watch; Mon -15.4% at 1.04 on $288k, 6 spike days in 60, biggest 20d spike +181%, down 95% from 1y high, serial runner, AH -1.9%.
+- RAYA: PM -13.1%, PM high -7.5%, PM $ volume $11k (thin). Night tier: watch; Mon -17.0% at 0.7262, 5 spike days, biggest 20d spike +133%, down 99%, serial runner. Friday MOVER (+33.5%), now a third straight leg lower.
+- POAS: PM +1.1%, PM high +3.6%, $8k (thin). Watch tier; 4 spike days, biggest 20d spike +522%, down 97%, serial runner.
+- NWGL (new since 1:23): PM -3.3%, PM high +2.4%, $7k (thin). Watch tier; Mon +2.0% at 2.09, 5 spike days, biggest 20d spike +229%, down 99%, serial runner, AH +2.5%.
+- RCT (new): PM +1.7%, PM high +2.3%, $6k (thin). Watch tier; 4 spike days, serial runner.
+- YMT: PM +3.7%, PM high +4.7%, $2k, no added volume since 1:23. VSA (new, -1.9%, $2k), RAIN (new, -4.3% after a +0.1% high, $1k), SMTK (-0.1%, $1k), TNMG (new, flat, under $1k): all noise.
+- No DAY-2 RUNNER tags on the Nov 30 night list. Every printing name is a low-rel-vol watch-tier name; none of last night's HOT or MOVER names has a premarket row yet.
+
+What changed since 1:23 AM PT:
+- New prints: NWGL, RCT, VSA, RAIN, TNMG, all under $10k.
+- Faded: SVRE went from +4.8% to -6.1% with no new high (high still +5.1%), an 11-point give-back while its PM $ volume rose from $7k to $32k, so the extra volume came on the way down. YMT slipped 1 point off its high.
+- Kept running: none. RAYA kept falling (-7.8% to -13.1%), on $11k.
+- POAS recovered from -0.7% to +1.1% but stays 2.5 points under its early +3.6% high.
+
+Fades from the premarket high: SVRE (-11.2 points from high), NWGL (-5.7), RAYA (-5.6), RAIN (-4.4), POAS (-2.5). Same pattern as these stocks usually show (early pop, then give-back), but only SVRE has enough prints to mean much, and even it is thin.
+
+Last night's HOT names still with no premarket rows: APUS (+80.3% Mon, $113M), VESI (+34.9%, rel vol 61.9x), DOGZ (+54.3%), MNDR (+49.7%), BRAI, GRML, MGN, LGHL, QTEX; MOVERs SKYA, IREG, CRWG also blank. With 2.5 hours of premarket elapsed, a blank row on Monday's highest-volume names may reflect the scanner's data feed coverage rather than no trading; worth a direct chart check on APUS, VESI, DOGZ and MNDR before the open.
+
+Calendar: Tue Dec 1, normal session, regular open 6:30 AM PT. JEM shadow Rule A cover at 7:00 AM PT (filled in by the 7:25 AM PT run).
+
+Where to look, not a buy signal.
