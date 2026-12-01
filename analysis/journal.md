@@ -567,7 +567,7 @@ Next live chance: today, Tue Dec 1, after the 1:00 PM PT close.
 Run: triggered 1:22 PM PT (92595a4); runner-watch-bot committed 14750c1 at 1:26 PM PT (2026-12-01_1326_night.csv). 113 names: 8 HOT, 22 MOVER, rest WATCH. Data from Tue Dec 1.
 
 Scorecard (Nov 30 list, scored on today's session):
-- HOT 0/9, MOVER 0/20, WATCH 4/83 ran +50% at some point today. Biggest: INHD (WATCH) high +88% / close +67%, ELPW (WATCH) high +63% / close +48%, SMX (WATCH) high +60% / close +53%; the 4th WATCH hit is SDEV-class territory (SDEV high +18.7%, so not it; see scorecard.csv).
+- HOT 0/9, MOVER 0/20, WATCH 4/83 ran +50% at some point today. Biggest: INHD (WATCH) high +88% / close +67%, ELPW (WATCH) high +63% / close +48%, SMX (WATCH) high +60% / close +53%; the 4th was XHLD (WATCH) high +51.6% / close +37.9%.
 - Best HOT/MOVER today: HUTG (MOVER) high +37.5% / close +29.7%, LVWR (MOVER) high +28.4%, NBIG high +26.9%, NBIL high +26.6%. Worst: NCPL close -30.3%, MNDR close -21.0%.
 - All-time (6 scored lists, Nov 20 to Nov 30): HOT 2/41 (4.9%, about 1 in 20.5), MOVER 4/136 (2.9%, about 1 in 34), WATCH 13/484 (2.7%, about 1 in 37). Backtest expects about 1 in 21 HOT and 1 in 30 MOVER, so both tiers sit right on expectation. With 41 scored HOT names (under 50), the sample is still small; one more or one fewer hit moves the HOT rate by about 2.4 points.
 - Note: WATCH (1 in 37) is running close to MOVER (1 in 34) so far, and three of today's four +50% days came from WATCH names. Small sample; worth watching whether the tier split holds.
