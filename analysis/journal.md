@@ -495,3 +495,24 @@ No-trade candidates (11 live rows):
 - Late-surge (watch only): no rows today. Sympathy (watch only): no sympathy.csv yet.
 
 Live signal count toward 30: 0 (33 live no-trade rows across Nov 23 to Nov 25 and Nov 30; no qualifying live signal yet). Next live chance: Tue Dec 1 after the 1:00 PM PT close. JEM shadow result fills in on the 7:25 AM PT morning run.
+
+## 2026-12-01 1:23 AM PT premarket
+
+Run: triggered 1:23 AM PT (c2941ad); runner-watch-bot committed the morning list (2026-12-01_0123_morning.csv, a19d550) about 20 seconds later. First morning check today. Checked against the newest night list, 2026-11-30_1324_night.csv (112 names, data from Mon Nov 30). Data delayed 15 minutes, so this reflects roughly the first 8 minutes of premarket (4:00 AM ET open).
+
+Movers:
+- No meaningful premarket movers. Only 5 of 112 names have any premarket prints, all between $1k and $7k, far under the $100k thin threshold. Summary file agrees: no movers with $100k+.
+- SVRE: PM +4.8%, PM high +5.1%, PM $ volume $7k (thin, unreliable). Night tier: watch (no HOT or MOVER tag); Mon -15.4% at 1.04 on $288k, 6 spike days in 60, biggest 20d spike +181%, down 95% from 1y high, serial runner, AH -1.9%.
+- YMT: PM +4.7%, at its PM high, PM $ volume $2k (thin). Night tier: watch; Mon -1.8% at 1.07 on $19k, 5 spike days, biggest 20d spike +456%, down 100% from 1y high, serial runner.
+- RAYA: PM -7.8%, PM high -7.5%, PM $ volume $2k (thin). Night tier: watch; Mon -17.0% at 0.7262 on $446k, 5 spike days, biggest 20d spike +133%, down 99%, serial runner, AH -2.4%. It was a Friday MOVER (+33.5%), gave back 17% Monday, and the few early prints are lower again.
+- POAS: PM -0.7%, PM high +3.6%, PM $ volume $1k (thin). Night tier: watch; Mon +6.0% at 2.81 on $472k, 4 spike days, biggest 20d spike +522%, down 97%, serial runner.
+- SMTK: PM 0.0%, PM high +1.0%, PM $ volume $1k (thin). Night tier: watch; Mon -5.9% at 0.9509, 3 spike days, down 100% from 1y high.
+- No DAY-2 RUNNER tags on the Nov 30 night list. All 5 printing names are low-rel-vol watch-tier names from the bottom of the list, not last night's HOT or MOVER names.
+
+Fades from the premarket high: POAS printed +3.6% and is now -0.7%, a 4-point give-back on $1k; SVRE is 0.3 points off its high; YMT is at its high. None of this is a real spike-and-fade at these volumes.
+
+Last night's HOT names with no premarket prints yet: APUS (+80.3% Mon, rel vol 11.5x, $113M, AH -2.8%), VESI (+34.9%, rel vol 61.9x, $51.5M, AH -6.8%), DOGZ (+54.3%, $23.6M, AH +4.9%), MNDR (+49.7%, $31.1M, AH -2.2%), BRAI (-15.7% after a spike, AH +6.7%), GRML (+21.0%), MGN, LGHL, QTEX. APUS and VESI are day-2/day-3 runners informally (scorecard hits Monday that stayed HOT), and APUS, DOGZ and MNDR each closed up about 50% or more; these are the names to recheck on a later morning run for follow-through or a fade from any premarket spike. Top MOVERs (SKYA +22.7%, IREG +21.7%, CRWG +17.4%) also have no prints.
+
+Calendar: Tue Dec 1, normal session, regular open 6:30 AM PT. JEM shadow Rule A cover is at 7:00 AM PT (filled in by the 7:25 AM PT run).
+
+Where to look, not a buy signal.
