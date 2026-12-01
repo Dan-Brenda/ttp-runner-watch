@@ -544,3 +544,20 @@ Last night's HOT names still with no premarket rows: APUS (+80.3% Mon, $113M), V
 Calendar: Tue Dec 1, normal session, regular open 6:30 AM PT. JEM shadow Rule A cover at 7:00 AM PT (filled in by the 7:25 AM PT run).
 
 Where to look, not a buy signal.
+
+## 2026-12-01 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (b936866); rule-a-logger-bot committed 43a5beb at 7:26 AM PT. The bot changed one row in signals.csv (JEM shadow) and added 2026-12-01 to morning_done.
+
+Results filled in this morning:
+- JEM (shadow, NOT counted): stopped. Short 78 shares at 2.03 (1:10 PM PT Mon, 10 min after the close, +9.7% above the close, just under the +10% rule, which is why it was shadow only). Stop 2.5375 hit at 1:03 AM PT today in the overnight/early premarket session, before the 7:00 AM PT cover. Exit 2.5375, R -1.10, P&L -$44.65 at $40 risk (about -$22.33 at $20 risk). The extra 0.10R beyond -1R is costs.
+- All 11 live rows from Mon Nov 30 were no-trade (late, faded too far, under $0.50, or AH $ volume under $250k), so no live results to fill.
+- Late-surge: no new rows (only the Nov 25 JDZG no-trade). Sympathy: sympathy.csv does not exist yet.
+
+Live-only running stats: 0 of 30 signals. 33 live rows so far (Nov 23 to Nov 30), all no-trade; no win rate, mean R, worst trade or total R yet. Sample is far too small to judge against the plan (+0.10 to +0.20R expected, backtest +0.33R; after 30: below 0 = stop, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed). Nothing alarming: no live stop-outs.
+
+For reference only (not counted): pre-log 3 trades, all covered (FGL +1.56R, FCHL +3.72R, MACI +1.94R), total +7.22R. Shadow 3 trades: APUS -1.10R, SRTM +1.59R, JEM -1.10R, total -0.61R, mean -0.20R. Both shadow stop-outs were near-miss entries; 3 trades say nothing about the rule yet.
+
+Fact to note: JEM's stop was hit at 1:03 AM PT, a time when nobody would be watching. For a live trade, the stop has to be a resting order (or ATM) that works in the overnight/early premarket session, or the loss could run past -1R before the 7:00 AM PT cover. The atm_in_place column for JEM reads "unknown".
+
+Next live chance: today, Tue Dec 1, after the 1:00 PM PT close.
