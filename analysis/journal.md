@@ -653,3 +653,43 @@ What changed since an earlier check: none, this is the first morning check today
 Calendar: Wed Dec 2, normal session, regular open 6:30 AM PT. BYAH shadow Rule A cover at 7:00 AM PT (filled in by the 7:25 AM PT run).
 
 Where to look, not a buy signal.
+
+## 2026-12-02 4:09 AM PT premarket
+
+Run: triggered 4:09 AM PT (480b2ac); runner-watch-bot committed the morning list (2026-12-02_0409_morning.csv, 24859dc) within about 20 seconds. Second morning check today, compared with the 1:23 AM PT check (2026-12-02_0123_morning.csv). Checked against the newest night list, 2026-12-01_1326_night.csv (113 names, data from Tue Dec 1). Data delayed 15 minutes.
+
+Coverage: 106 of 113 names have premarket prints, 23 with $100k+ and 9 with $500k+ (at 1:23 AM: 94, 12 and 3).
+
+Meaningful movers ($500k+), with approximate prices from close x PM %:
+- WHLR: PM +41.0% (about 0.99 vs 0.6999 close), PM high +157.2% (about 1.80, unchanged since 1:23 AM), $14.70M (was $3.99M). MOVER, row 25; Tue -43.6%, 6 spike days, biggest 20d spike +243%, serial runner, not shortable per the list. Not a DAY-2 RUNNER (rebound after two down days). Now about 45% below its premarket high and has given back more than half of its 1:23 AM gain (+117% to +41%) on heavy volume.
+- SMX: PM +5.1% (about 3.27), PM high +30.9% (about 4.07, new high since 1:23 AM when it was +9.3%), $8.21M (was $153k). MOVER, row 24; Tue +53.2% at 3.11, 5 spike days, biggest 20d spike +130%, serial runner. Spiked a second leg then faded about 20% from the high; back near where it was at 1:23 AM.
+- NIVF: PM +1.0% (about 1.02), PM high +38.6% (about 1.40), $2.58M (was $18k). Watch tier, row 44; Tue -19.2%, 6 spike days, serial runner. New mover since 1:23 AM; spiked and fully faded, about 27% below its high and flat on the close.
+- GDHG: PM -1.0% (about 3.91), PM high +42.5% (about 5.63), $709k (was $3k). Watch tier, row 54; Tue -12.6% on rel vol 0.3, 2 spike days, biggest 20d spike +1504%. New mover; spike fully faded, now below Tuesday's close (about 30% off the high).
+- VIVK: PM -1.5% (about 1.35), PM high +22.6% (about 1.68), $678k (was $5k). Watch tier, row 53; Tue -8.6%, 4 spike days, biggest 20d spike +157%, serial runner. New mover; spike fully faded, below the close (about 20% off the high).
+- SDEV: PM +2.8%, PM high +18.7% (unchanged), $557k (was $217k). MOVER, row 18; Tue +18.7% at 0.69, 8 spike days, serial runner. Kept fading (+8.7% at 1:23 AM to +2.8%), about 13% off the high.
+- MSTX -3.3% ($3.00M), NBIL -8.3% ($2.67M), CRWG -7.8% ($831k): leveraged single-stock ETF group, still lower, little change since 1:23 AM.
+
+Moderate ($100k to $500k):
+- MEDS -14.9% ($461k, was -9.7%), row 10, Tue +14.5%: fade deepened.
+- INHD -12.9% ($405k, was -11.2%), row 9, Tue +67.3%: day-after fade continuing, never above the close premarket.
+- DDC +0.8%, high +16.8%, $287k (was +14.5%): watch tier row 41; gave back nearly the whole premarket gain.
+- WFF +4.8%, high +8.7%, $209k, row 34, 8 spike days: holding part of a small gain.
+- Others: NBIG -7.9% ($426k), SMCX -6.7% ($334k), QTEX -3.8% ($297k), IONL -6.5% ($289k), BRAI -2.0% ($176k), STAK 0.0% ($140k), WETO -9.5% ($130k), OKLL -5.3% ($128k), GMM -2.2% ($113k), POM -7.5% ($108k).
+
+DAY-2 RUNNER: CRIS only. PM +1.0%, high +19.4%, $21k: thin, and faded from +13.6% at 1:23 AM. Tuesday's +1038.7% print still looks like a split or data artifact.
+
+Last night's HOT names: no meaningful volume. PARA -6.7% ($89k), ELPW -14.7% ($70k), GRML +1.0% ($47k), HXHX -2.6% ($11k), CODX -10.4% ($10k), ELOG +0.8% ($8k), HUTG -6.0% ($3k), MGN -2.4% (no $ volume). PARA and ELPW drifted lower since 1:23 AM.
+
+Thin movers (ignore unless volume picks up): VCIG +10.1% (high +17.5%, $13k), POAS +8.6% ($30k).
+
+What changed since 1:23 AM PT:
+- New meaningful movers: SMX (second spike to +30.9%), NIVF (+38.6% high), GDHG (+42.5% high), VIVK (+22.6% high). All four came from quiet at 1:23 AM, and three of the four are watch tier (rows 44 to 54), not HOT or MOVER.
+- Faded: WHLR (+117% to +41%), SDEV (+8.7% to +2.8%), DDC (+14.5% to +0.8%), CRIS (+13.6% to +1.0%). Every new spike also faded: NIVF, GDHG and VIVK are flat to below the close.
+- Kept running: none. No list name is holding near its premarket high on real volume.
+- Day-after gainers kept slipping: INHD, MEDS, ELPW lower than at 1:23 AM.
+
+Fades from the premarket high (the common pattern again): WHLR about -45%, GDHG about -30%, NIVF about -27%, SMX about -20%, VIVK about -20%, DDC about -14%, SDEV about -13%. All of the $500k+ spikers are short-list names marked not shortable / not easy to borrow on the list.
+
+Calendar: Wed Dec 2, normal session, regular open 6:30 AM PT. BYAH shadow Rule A cover at 7:00 AM PT (filled in by the 7:25 AM PT run).
+
+Where to look, not a buy signal.
