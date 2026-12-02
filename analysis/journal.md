@@ -710,3 +710,39 @@ For reference only (not counted): pre-log 3 trades, all covered (FGL +1.56R, FCH
 Fact to note: BYAH's stop was hit at 1:04 AM PT, the second night running (JEM at 1:03 AM PT) that a stop fired in the overnight session around 1 AM. For a live trade, the stop has to be a resting order (or ATM) that works in that session, or the loss could run past -1R before the 7:00 AM PT cover. The atm_in_place column for BYAH reads "unknown".
 
 Next live chance: today, Wed Dec 2, after the 1:00 PM PT close.
+
+## 2026-12-02 1:22 PM PT night list
+
+Run: triggered 1:23 PM PT (99f4e2a); runner-watch-bot committed 264e430 at 1:24 PM PT. 119 names: 9 HOT, 15 MOVER, rest WATCH (data 2026-12-02).
+
+Scorecard, Tue Dec 1 list scored on today:
+- HOT 0 of 8, MOVER 0 of 22, WATCH 1 of 83 ran +50%. The one hit was GOVX (watch tier on 12/01): high +54%, close +44%.
+- Best HOT next-day highs: GRML +27.3% (close +23.3%), HXHX +18.6% (close -4.8%), HUTG +12.7%. Worst: ELPW open -22.6%, high -10.9%; CODX high -4.2%; PARA high +0.6%, close -8.0%.
+- Best MOVER highs: LVWR +19.7% (close +19.1%), SMX +19.3%, WHLR +11.6%, RGTX +11.3%, CRWG +11.4%. Most MOVERs opened red (15 of 22 opened below the prior close).
+- All-time: HOT 2 of 49 (4.1%, about 1 in 24.5) vs backtest about 1 in 21 (4.8%). MOVER 4 of 158 (2.5%, about 1 in 40) vs backtest about 1 in 30 (3.3%). WATCH 14 of 567 (2.5%). HOT is one name short of 50, so the HOT sample is still small; 2 vs an expected 2.3 is in line. MOVER is running a bit under backtest (4 vs about 5.3 expected), not a meaningful gap at this size.
+
+HOT names tonight:
+- TWG $3.90, +146.8%, rel vol 51.6x, $270M traded (vs $2.2M average), 3 spike days, AH -4.1%. DAY-2 RUNNER, about 100% off 1y high (rounds to -100). Largest dollar volume on the list by far.
+- BYAH $2.36, +96.7%, rel vol 46.2x, $87M, 4 spike days, AH -6.8%, -98% off 1y high, serial runner. This is the same BYAH whose Rule A shadow short (1.5501 entry Tue) was stopped at 1.9376 at 1:04 AM PT today; it has since closed well above that stop.
+- LAES $3.01, +35.6%, rel vol 6.5x, $274M (avg $23M), 2 spike days, AH -1.5%, only -45% off 1y high. The one HOT name not in the down-80% bucket and the most liquid on average.
+- CIRC $0.511, +46.9%, rel vol 2.0x, $36.5M, 3 spike days, AH +0.6%, -89%.
+- TDIC $2.33, +29.4%, rel vol 5.6x, $18.2M, 4 spike days, AH -6.9%, serial runner.
+- GRML $4.97, +23.3%, rel vol 3.4x, $11.9M, 5 spike days, AH +0.6%, serial runner. Third straight night as HOT.
+- WHLR $0.719, +2.7%, rel vol 7.7x, $13.1M, 6 spike days, AH -10.3% (the largest AH drop on the list). Under the $0.50 to $1 zone; faded about 45% from its premarket high today per the morning entry.
+- MGN $4.88, +4.5%, rel vol 3.4x, $11.8M, 5 spike days, AH -0.8%. Third straight night as HOT, small daily moves each time.
+- NIVF $0.939, -7.0% on the day, rel vol 3.8x, 6 spike days, AH -5.2%. HOT on volume only after a +38.6% premarket spike that faded.
+- Common thread: 8 of 9 HOT names are down 80%+ from the 1y high; 7 of 9 show red AH prints; none has an AH spike. Every HOT name is marked shortable "no" and easy_to_borrow "no" on the list.
+
+AH SPIKE: check Rule A: no names carry that tag tonight. In any case the Rule A entry window closed at 1:15 PM PT; the 5:25 PM PT logger run decides whether anything qualified today.
+
+Repeats from the prior two night lists (11/30, 12/01):
+- HOT all three nights: GRML, MGN.
+- HOT tonight, MOVER or WATCH before: WHLR (MOVER 12/01, WATCH 11/30), NIVF (WATCH both nights).
+- MOVER all three nights: NCPL (19 spike days in 60, closed -10.5% today), LVWR, STAK.
+- MOVER tonight and on one prior list as MOVER or HOT: SMX, INHD, SES, SKYA, APUS (HOT 11/30).
+- MOVER tonight, WATCH before: GOVX (the +54% hit), PDSB, DDC, POAS.
+- New tonight among HOT: TWG, BYAH, LAES, TDIC, CIRC (not on either prior HOT list; BYAH traded via Rule A shadow Tue).
+
+DAY-2 RUNNER: TWG only (+146.8% on 51.6x rel vol after a prior spike; biggest 20-day spike 105%).
+
+Where to look, not a buy signal. Rule A rules and earnings check still apply.
