@@ -718,7 +718,7 @@ Run: triggered 1:23 PM PT (99f4e2a); runner-watch-bot committed 264e430 at 1:24 
 Scorecard, Tue Dec 1 list scored on today:
 - HOT 0 of 8, MOVER 0 of 22, WATCH 1 of 83 ran +50%. The one hit was GOVX (watch tier on 12/01): high +54%, close +44%.
 - Best HOT next-day highs: GRML +27.3% (close +23.3%), HXHX +18.6% (close -4.8%), HUTG +12.7%. Worst: ELPW open -22.6%, high -10.9%; CODX high -4.2%; PARA high +0.6%, close -8.0%.
-- Best MOVER highs: LVWR +19.7% (close +19.1%), SMX +19.3%, WHLR +11.6%, RGTX +11.3%, CRWG +11.4%. Most MOVERs opened red (15 of 22 opened below the prior close).
+- Best MOVER highs: LVWR +19.7% (close +19.1%), SMX +19.3%, WHLR +11.6%, RGTX +11.3%, CRWG +11.4%. Most MOVERs opened red (17 of 22 opened below the prior close).
 - All-time: HOT 2 of 49 (4.1%, about 1 in 24.5) vs backtest about 1 in 21 (4.8%). MOVER 4 of 158 (2.5%, about 1 in 40) vs backtest about 1 in 30 (3.3%). WATCH 14 of 567 (2.5%). HOT is one name short of 50, so the HOT sample is still small; 2 vs an expected 2.3 is in line. MOVER is running a bit under backtest (4 vs about 5.3 expected), not a meaningful gap at this size.
 
 HOT names tonight:
@@ -728,7 +728,7 @@ HOT names tonight:
 - CIRC $0.511, +46.9%, rel vol 2.0x, $36.5M, 3 spike days, AH +0.6%, -89%.
 - TDIC $2.33, +29.4%, rel vol 5.6x, $18.2M, 4 spike days, AH -6.9%, serial runner.
 - GRML $4.97, +23.3%, rel vol 3.4x, $11.9M, 5 spike days, AH +0.6%, serial runner. Third straight night as HOT.
-- WHLR $0.719, +2.7%, rel vol 7.7x, $13.1M, 6 spike days, AH -10.3% (the largest AH drop on the list). Under the $0.50 to $1 zone; faded about 45% from its premarket high today per the morning entry.
+- WHLR $0.719, +2.7%, rel vol 7.7x, $13.1M, 6 spike days, AH -10.3% (the largest AH drop on the list). Price is in the $0.50 to $1 range; it faded about 45% from its premarket high today per the morning entry.
 - MGN $4.88, +4.5%, rel vol 3.4x, $11.8M, 5 spike days, AH -0.8%. Third straight night as HOT, small daily moves each time.
 - NIVF $0.939, -7.0% on the day, rel vol 3.8x, 6 spike days, AH -5.2%. HOT on volume only after a +38.6% premarket spike that faded.
 - Common thread: 8 of 9 HOT names are down 80%+ from the 1y high; 7 of 9 show red AH prints; none has an AH spike. Every HOT name is marked shortable "no" and easy_to_borrow "no" on the list.
