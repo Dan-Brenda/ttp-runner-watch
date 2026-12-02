@@ -620,3 +620,36 @@ No-trade candidates (10 live rows):
 - Late-surge (watch only): no rows today. Sympathy (watch only): no sympathy.csv yet.
 
 Live signal count toward 30: 0 (43 live no-trade rows across Nov 23 to Dec 1; no qualifying live signal yet). Next live chance: Wed Dec 2 after the 1:00 PM PT close. BYAH shadow result fills in on the 7:25 AM PT morning run.
+
+## 2026-12-02 1:23 AM PT premarket
+
+Run: triggered 1:23 AM PT (5f96fa1); runner-watch-bot committed the morning list (2026-12-02_0123_morning.csv, da0ca88) within about 20 seconds. First morning check today. Checked against the newest night list, 2026-12-01_1326_night.csv (113 names, data from Tue Dec 1). Data delayed 15 minutes.
+
+Data note: 94 of 113 names already have premarket rows and 12 have $100k+ (3 at $500k+). At the same 1:23 AM PT check yesterday only 5 of 112 had rows, all under $7k. Either activity is much heavier this morning or the premarket figures now include overnight-session prints; worth keeping in mind before trusting the PM % as "since 4:00 AM ET".
+
+Meaningful movers ($500k+):
+- WHLR: PM +117.1% (about 1.52 vs 0.6999 close), PM high +157.2% (about 1.80), PM $ volume $3.99M. Night tier: MOVER, row 25 of 113; Tue -43.6% at 0.6999 on $1.04M (rel vol 0.7), Mon -23.0% at 1.24, 6 spike days in 60, biggest 20d spike +243%, down 100% from 1y high, serial runner, AH -2.8%. Not tagged DAY-2 RUNNER (the move is a rebound after two down days, not a continuation). Already 40 points (about 16% in price) off its premarket high.
+- MSTX: PM -4.0%, PM high -0.8%, $1.47M. MOVER, row 11; Tue +14.4% at 4.78, 2 spike days. Appears to be a leveraged single-stock ETF, so it tracks its underlying rather than runner dynamics.
+- NBIL: PM -9.5%, PM high -8.3%, $1.25M. MOVER, row 14; Tue +17.5% at 3.49. Same caveat (likely a leveraged ETF, as are NBIG, CRWG, IONL, SMCX, OKLL on this list); this group is giving back Tuesday's gains (-6% to -10%).
+
+Moderate ($100k to $500k):
+- SDEV: PM +8.7%, PM high +18.7%, $217k. MOVER, row 18; Tue +18.7% at 0.69, rel vol 0.9, 8 spike days, serial runner. Popped to roughly a second +18% leg, then gave back 10 points.
+- DDC: PM +14.5%, PM high +16.8%, $181k. Watch tier, row 41; Tue -3.7% at 1.31, 2 spike days, biggest 20d spike +116%, AH -4.9%. Holding near its high.
+- INHD: PM -11.2%, PM high -1.8%, $161k. MOVER, row 9; Tue +67.3% at 2.86, rel vol 2.0, $9.8M, AH -4.2%. Day-after fade so far: never traded above the close premarket.
+- SMX: PM +5.8%, PM high +9.3%, $153k. MOVER, row 24; Tue +53.2% at 3.11, 5 spike days, biggest 20d spike +130%, serial runner. Follow-through, small give-back.
+- MEDS: PM -9.7%, PM high -3.7%, $107k. MOVER, row 10; Tue +14.5% at 1.34, 8 spike days, serial runner, AH -5.6%. Fading.
+- CRWG -9.4% ($279k), NBIG -9.6% ($166k), IONL -7.3% ($146k): leveraged ETF group, lower. QTEX -0.4% ($128k): flat.
+
+DAY-2 RUNNER: CRIS is the only tagged name (Tue +1038.7% at 3.81, but only $560k on the day with rel vol 0.1, which looks more like a reverse split or data artifact than a real 11x move; check the chart). PM +13.6%, high +19.4%, on $10k: thin.
+
+Last night's HOT names: all quiet or thin. PARA (row 1, Tue +27.8%, rel vol 19.1x, $59.6M) PM -2.2%, high +0.3%, $44k. ELPW (row 2, +47.9%, rel vol 4.4x) PM -17.0%, high -8.8%, $23k. GRML +1.7% ($13k), ELOG +0.4% ($3k), CODX -3.2% ($1k), HXHX -3.9% ($1k). MGN and HUTG have no prints.
+
+Thin movers (ignore unless volume picks up): CRIS +13.6% ($10k), VCIG +11.9% ($4k), SGRX +10.7% ($3k), SLSN +9.0% ($2k), POAS +8.8% ($2k).
+
+Fades from the premarket high: WHLR (-40 points from high, on real volume, the main one), SDEV (-10.0), INHD (-9.4), ELPW (-8.2), IREG (-8.1, $19k), VESI (-9.1, $6k), NXAT (-10.5, $5k), CRIS (-5.8, thin). Pattern matches the usual: the biggest early spike (WHLR) is already giving back, and Tuesday's big gainers (INHD, MEDS, ELPW) are lower premarket.
+
+What changed since an earlier check: none, this is the first morning check today.
+
+Calendar: Wed Dec 2, normal session, regular open 6:30 AM PT. BYAH shadow Rule A cover at 7:00 AM PT (filled in by the 7:25 AM PT run).
+
+Where to look, not a buy signal.
