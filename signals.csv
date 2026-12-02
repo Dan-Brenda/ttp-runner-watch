@@ -85,7 +85,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-01,live,JEM,no trade,"faded too far (-2.1%, need +10%)",2026-12-01 13:04,13.7296,,,,14.03,-2.1,13594033,4,,,,,
 2026-12-01,live,TGHL,no trade,"faded too far (+0.1%, need +10%); AH $ volume $130k < $250k; price under $0.50",2026-12-01 13:11,0.1723,,,,0.1721,0.1,130115,11,,,,,
 2026-12-01,live,VGAS,no trade,AH $ volume $76k < $250k,2026-12-01 13:15,1.67,,,,0.9988,67.2,76094,15,,,,,
-2026-12-01,shadow,BYAH,open,late (19 min after the close),2026-12-01 13:19,1.5501,1.9376,103,40.0,1.2,29.2,6361727,19,,,,,unknown
+2026-12-01,shadow,BYAH,stopped,late (19 min after the close),2026-12-01 13:19,1.5501,1.9376,103,40.0,1.2,29.2,6361727,19,2026-12-02 01:04,1.9376,-1.101,-45.0,unknown
 2026-12-01,live,MIRA,no trade,"late (25 min after the close); faded too far (+9.5%, need +10%); price under $0.50",2026-12-01 13:25,0.2312,,,,0.2112,9.5,2215397,25,,,,,
 2026-12-01,live,TDIC,no trade,late (66 min after the close),2026-12-01 14:06,2.08,,,,1.8,15.6,7256898,66,,,,,
 2026-12-01,live,DFNS,no trade,late (105 min after the close),2026-12-01 14:45,1.77,,,,1.53,15.7,8366226,105,,,,,
