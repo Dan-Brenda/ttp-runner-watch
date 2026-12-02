@@ -693,3 +693,20 @@ Fades from the premarket high (the common pattern again): WHLR about -45%, GDHG 
 Calendar: Wed Dec 2, normal session, regular open 6:30 AM PT. BYAH shadow Rule A cover at 7:00 AM PT (filled in by the 7:25 AM PT run).
 
 Where to look, not a buy signal.
+
+## 2026-12-02 7:25 AM PT Rule A morning results
+
+Run: triggered 7:26 AM PT (d85172c); rule-a-logger-bot committed 9121347 at 7:26 AM PT. The bot changed one row in signals.csv (BYAH shadow) and added 2026-12-02 to morning_done.
+
+Results filled in this morning:
+- BYAH (shadow, NOT counted): stopped. Short 103 shares at 1.5501 (1:19 PM PT Tue, 19 min after the close, +29.2% above the 1.20 close, AH $ volume about $6.36M; shadow only because it was later than the entry window). Stop 1.9376 hit at 1:04 AM PT today in the overnight/early premarket session, before the 7:00 AM PT cover. Exit 1.9376, R -1.10, P&L -$45.00 at $40 risk (about -$22.50 at $20 risk). The extra 0.10R beyond -1R is costs.
+- All 10 live rows from Tue Dec 1 were no-trade (late, faded too far, under $0.50, or AH $ volume under $250k), so no live results to fill.
+- Late-surge: no new rows (only the Nov 25 JDZG no-trade). Sympathy: sympathy.csv does not exist yet.
+
+Live-only running stats: 0 of 30 signals. 43 live rows so far (Nov 23 to Dec 1), all no-trade; no win rate, mean R, worst trade or total R yet. Sample is far too small to judge against the plan (+0.10 to +0.20R expected, backtest +0.33R; after 30: below 0 = stop, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed). Nothing alarming on live: no live stop-outs.
+
+For reference only (not counted): pre-log 3 trades, all covered (FGL +1.56R, FCHL +3.72R, MACI +1.94R), total +7.22R. Shadow 4 trades: APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R; total -1.71R, mean -0.43R, 1 win of 4. Two shadow stop-outs in a row (JEM, BYAH), not 5+, and 4 trades say nothing about the rule yet.
+
+Fact to note: BYAH's stop was hit at 1:04 AM PT, the second night running (JEM at 1:03 AM PT) that a stop fired in the overnight session around 1 AM. For a live trade, the stop has to be a resting order (or ATM) that works in that session, or the loss could run past -1R before the 7:00 AM PT cover. The atm_in_place column for BYAH reads "unknown".
+
+Next live chance: today, Wed Dec 2, after the 1:00 PM PT close.
