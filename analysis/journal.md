@@ -592,3 +592,31 @@ Repeats and DAY-2:
 - DAY-2 RUNNER: CRIS $3.81, tagged +1,038.7% today, but on 0.1x rel vol and $560k traded vs a $12.5M average, and not on any prior night list. A tenfold move on almost no volume usually means a reverse split or price adjustment in the data, not a real run; verify before treating it as a day-2 runner.
 
 Where to look, not a buy signal.
+
+## 2026-12-01 5:25 PM PT Rule A evening log
+
+Run: triggered 5:26 PM PT (610d013); rule-a-logger-bot committed fb4507a at 5:26 PM PT. Saved correctly: 11 rows added to signals.csv (10 live, 1 shadow) and 2026-12-01 added to evening_done. Normal full session (close 1:00 PM PT, Rule A window to 1:15 PM PT).
+
+Results:
+- No qualifying live Rule A signal tonight. No live trade; nothing to cover tomorrow for the forward test.
+- Shadow (not counted): BYAH (Park Ha Biological Technology), entry 1:19 PM PT (19 min after the close) @ 1.5501, stop 1.9376, 103 shares at $40 risk (51 shares at $20), close 1.20, +29.2% above the close, AH $ volume $6.36M. Failed live only on time: 4 minutes past the 1:15 PM PT cutoff. Cover 7:00 AM PT Wed Dec 2. ATM flag: unknown.
+- BYAH check before the cover (web search): no earnings date, SPAC merger, ticker or name change, scheduled reverse split, or halt found for Dec 2. Context only: BYAH did a 1-for-50 reverse split (effective Feb 20, 2026) and a 1-for-8 reverse split (effective Aug 6, 2026), and has announced several small offerings (a $2.0M registered direct and a $2.45M follow-on public offering; dates not confirmed). Dilution history is a reason the atm_in_place check matters here.
+- Data check on JEM: today's 1:00 PM PT close is 14.03 vs 1.85 on Nov 30, about 7.6x higher. That jump looks like a share consolidation taking effect around Dec 1 (707 Cayman has done 20-for-1 and 12-for-1 consolidations this year). A search did not confirm a December consolidation. If one did take effect, the Nov 30 JEM shadow result (stopped at 2.5375 at 1:03 AM PT, -1.10R) may be a split artifact rather than a real stop; worth confirming on the chart before counting that shadow result.
+
+No-trade candidates (10 live rows):
+- JEM 13:04 PT @ 13.73: faded too far (-2.1%), only failure (on time, AH $ volume $13.6M)
+- TGHL 13:11 PT @ 0.1723: faded too far (+0.1%); AH $ volume $130k; price under $0.50
+- VGAS 13:15 PT @ 1.67: AH $ volume $76k < $250k, only failure (+67.2% above the close, right at the cutoff)
+- MIRA 13:25 PT @ 0.2312: late (25 min); faded too far (+9.5%); price under $0.50
+- TDIC 14:06 PT @ 2.08: late (66 min), only failure
+- DFNS 14:45 PT @ 1.77: late (105 min), only failure
+- ZNB 14:46 PT @ 0.2508: late (106 min); price under $0.50
+- XCUR 14:49 PT @ 2.6158: late (109 min), only failure
+- GIPR 15:00 PT @ 0.2302: late (120 min); price under $0.50
+- SRFM 16:40 PT @ 0.5501: late (220 min); faded too far (+4.2%)
+- Most common reasons: late (7 of 10), faded too far (4), price under $0.50 (4), AH $ volume under $250k (2).
+- Near misses: BYAH (shadow row) missed the time cutoff by 4 minutes with heavy AH $ volume. No live row failed a single filter by a small margin: VGAS failed only AH $ volume but at $76k (under a third of $250k); JEM failed only the fade filter but sat 2.1% below the close; TDIC, DFNS and XCUR failed only on time, by 51 to 94 minutes.
+- None of tonight's night-list HOT names (PARA, ELPW, CODX, ELOG, HXHX, MGN, GRML, HUTG) produced a Rule A row.
+- Late-surge (watch only): no rows today. Sympathy (watch only): no sympathy.csv yet.
+
+Live signal count toward 30: 0 (43 live no-trade rows across Nov 23 to Dec 1; no qualifying live signal yet). Next live chance: Wed Dec 2 after the 1:00 PM PT close. BYAH shadow result fills in on the 7:25 AM PT morning run.
