@@ -1,14 +1,19 @@
-**Premarket check, Thu Dec 03, 04:08 AM PT** (list from the last night run)
-- LAES $3.010 close, PM +36.9%, PM high +50.5%, PM $115192k, 2 spike days
-- LICN $1.350 close, PM +61.5%, PM high +143.0%, PM $32853k, 2 spike days
-- FGL $0.525 close, PM +86.5%, PM high +109.3%, PM $18727k, 6 spike days
-- INLF $1.670 close, PM +22.8%, PM high +58.7%, PM $6737k, 9 spike days
-- BIAF $2.160 close, PM +17.6%, PM high +25.9%, PM $2213k, 5 spike days
-- RGTX $3.070 close, PM +17.3%, PM high +21.8%, PM $1700k, 2 spike days
-- LGHL $0.899 close, PM +10.8%, PM high +30.2%, PM $456k, 6 spike days
-- GDHG $4.170 close, PM +10.3%, PM high +17.5%, PM $133k, 2 spike days
-Moving on thin volume (ignore unless volume picks up): POM -1% on $98k, CRVO +1% on $5k, GOVX +12% on $1k
+**Night list, Thu Dec 03, 01:24 PM PT**: 121 names, 12 HOT, 13 MOVER (data 2026-12-03)
 
-Data delayed 15 min. Regular open 6:30 AM PT.
+Scorecard for the 2026-12-02 list (ran +50% at some point today): HOT 0/9 (all-time 2/58), MOVER 4/15 (all-time 8/173), WATCH 2/95 (all-time 16/662). Biggest: FGL high +180% / close +123%, LICN high +84% / close +58%, GP high +57% / close +37%. Backtest expects about 1 in 21 HOT and 1 in 30 MOVER.
+
+**HOT (volume 2x+ and $1M+ today, ~37x odds of a +50% day):**
+- FGL $1.170, today +122.6%, rel vol 198.6x, 6 spike days, AH +4.3% (DAY-2 RUNNER, down 80%+ from 1y high, serial runner)
+- BTQ $2.900, today +5.8%, rel vol 11.3x, 2 spike days, AH -0.2%
+- LAES $3.530, today +17.3%, rel vol 9.9x, 3 spike days, AH -2.8%
+- MSTX $3.190, today -30.7%, rel vol 8.2x, 2 spike days, AH -0.6% (down 80%+ from 1y high)
+- QTEX $0.959, today +16.8%, rel vol 6.4x, 2 spike days, AH +0.1%
+- LICN $2.140, today +58.5%, rel vol 5.3x, 2 spike days, AH +0.0% (down 80%+ from 1y high)
+- BIAF $2.500, today +15.7%, rel vol 3.8x, 5 spike days, AH +1.6% (down 80%+ from 1y high, serial runner)
+- GDHG $4.030, today -3.4%, rel vol 3.3x, 2 spike days, AH +0.0% (down 80%+ from 1y high)
+- RGTX $4.060, today +32.2%, rel vol 3.2x, 2 spike days, AH -0.4% (down 80%+ from 1y high)
+- HUBC $0.858, today -16.7%, rel vol 2.6x, 5 spike days, AH -0.9% (down 80%+ from 1y high, serial runner)
+
+Day-2 runners: FGL
 
 _Where to look, not a buy signal. Rule A rules and earnings check still apply._
