@@ -807,3 +807,43 @@ What changed since an earlier check: none, this is the first morning check today
 Calendar: Thu Dec 3, normal session, regular open 6:30 AM PT. No Rule A position or shadow cover from last night.
 
 Where to look, not a buy signal.
+
+## 2026-12-03 4:08 AM PT premarket
+
+Run: triggered 4:08 AM PT (857e18d); runner-watch-bot committed the morning list (2026-12-03_0408_morning.csv, ec7d5b0) within about 20 seconds. Second morning check today; compared against the 1:23 AM PT check (2026-12-03_0123_morning.csv). List checked: 2026-12-02_1324_night.csv (119 names, data from Wed Dec 2). Data delayed 15 minutes.
+
+Data note: 110 of 119 names have premarket rows (100 at 1:23 AM); 32 have $100k+ (15 at 1:23 AM) and 15 have $500k+ (8 at 1:23 AM). Volume is building into the 4 AM ET session open.
+
+Meaningful movers ($500k+):
+- LAES: PM +36.9% (about 4.12 vs 3.01 close), PM high +50.5% (about 4.53), PM $ volume $115.2M, by far the heaviest on the list (was $19.0M at 1:23 AM). Night tier: HOT, row 4; Wed +35.6% on $273.6M (rel vol 6.5), 2 spike days, only 45% off its 1y high. Not tagged DAY-2 RUNNER, but trading as a second up day. Kept running: from +13.6% to +36.9% and set a new high (+40.5% to +50.5%). About 9% in price below the premarket high.
+- LICN: PM +61.5% (about 2.18 vs 1.35), PM high +143.0% (about 3.28), $32.9M (was $3.2M). MOVER, row 19; Wed -24.6% on $1.17M, 2 spike days, biggest 20d spike +68%, down 100% from 1y high. Spiked to a new high after 1:23 AM (+107% to +143%) and then gave back 81 points, about 33% in price. Largest fade on the list with real volume.
+- FGL: PM +86.5% (about 0.98 vs 0.5255), PM high +109.3% (about 1.10, unchanged since 1:23 AM), $18.7M (was $2.8M). Watch tier, row 74; Wed -4.1% on only $44k, 6 spike days, serial runner. Recovered from +55% back toward its high; now about 11% below the high. Under $1.
+- INLF: PM +22.8% (about 2.05 vs 1.67), PM high +58.7% (about 2.65), $6.74M (was $382k). Watch tier, row 60; Wed -15.7%, 9 spike days, biggest 20d spike +128%, serial runner. New spike high after 1:23 AM (+38% to +59%), then faded back to the same +23% level: about 23% in price off the high.
+- BIAF: PM +17.6% (about 2.54 vs 2.16), PM high +25.9% (about 2.72), $2.21M (was $46k). MOVER, row 12; Wed -18.5%, 5 spike days, biggest 20d spike +105%, serial runner. New mover since 1:23 AM (was +3.2% on thin volume). About 7% off its high.
+- RGTX: PM +17.3% (about 3.60 vs 3.07), PM high +21.8%, $1.70M (was $422k). Watch tier, row 25; Wed +8.5% on rel vol 2.0, 2 spike days. Kept running and is near its high (about 4% off).
+- QTEX: PM +7.8%, PM high +19.3% (unchanged), $3.18M. Watch tier, row 41. Still about 10% in price below the early high.
+- BYAH: PM +5.1%, PM high +16.5% (about 2.75, new high vs +10.6%), $1.01M. HOT, row 2; Wed +96.7% on $87.0M (rel vol 46.2), 4 spike days, serial runner, AH -6.8%. Pushed to a new high, then gave back about 10% in price.
+- TWG: PM -12.8% (about 3.40 vs 3.90), PM high +9.8% (about 4.28, unchanged), $990k. HOT, row 1, the only DAY-2 RUNNER; Wed +146.8% on $270.3M (rel vol 51.6), 3 spike days. Kept fading: -3.8% at 1:23 AM, now -12.8%, about 21% in price below the early high.
+- GRML: PM -3.0%, high +6.4%, $639k. HOT, row 7; Wed +23.3%, 5 spike days. Slipped from +1.6% to red.
+- MSTX -31.1% ($40.8M, was -18.9%), CRWG -2.1% ($3.73M), NBIL -1.8% ($3.20M), NBIG -2.3% ($769k), USDE -10.0% ($569k): leveraged ETF or crypto-linked group, tracking underlyings rather than runner dynamics. MSTX and USDE fell further since 1:23 AM.
+
+Moderate ($100k to $500k):
+- LGHL: PM +10.8%, high +30.2% (unchanged), $456k. Watch tier, row 79; serial runner. Faded from +21.3% at 1:23 AM; about 15% off its high.
+- GDHG: PM +10.3%, high +17.5%, $133k. Watch tier, row 28; 2 spike days, biggest 20d spike +1504%. New since 1:23 AM (flat then).
+- SLSN: PM +7.9%, high +14.3%, $105k. Watch tier, row 88. Eased from +11.8%.
+- WHLR: PM -7.3%, high +16.7%, $262k. HOT, row 3; serial runner. Went from +6.5% to red; about 21% in price off the high.
+- SDEV -8.9% (high +4.8%, $390k), TDIC -8.4% (never green, $228k), DDC -10.0% (never green, $170k), INHD -7.6% ($147k, never green), CIRC -7.0% ($112k, never green), IREG -5.1% (high +7.2%, $124k): last night's movers and HOT names drifting lower.
+- WFF +3.0%, SMX -1.6%, STAK +1.6%, MEDS 0.0%, BRAI -0.7%, SMCX, OKLL: quiet.
+
+Thin movers (ignore unless volume picks up): POM -0.6% (high +21.9%, $98k, spiked and fully faded), POAS +7.1% (high +19.7%, $35k), CRVO +1.4% (high +20.8%, $5k), GOVX +11.7% ($1k). MGN still has no prints.
+
+What changed since 1:23 AM PT:
+- New movers: BIAF (+3% to +18%, $2.2M), GDHG (flat to +10%), POM (brief spike to +22%, faded).
+- Kept running: LAES (+13.6% to +36.9%, new high, volume up 6x), RGTX (+13.0% to +17.3%, new high), FGL (+55% back up to +87%, high unchanged).
+- Faded or reversed: LICN (new high +143%, now +61.5%, down from +92.6%), INLF (new high +59%, back to +23%), LGHL (+21% to +11%), TWG (-4% to -13%), WHLR (+6.5% to -7.3%), GRML (+1.6% to -3.0%), SDEV and TDIC further red.
+
+Fades from the premarket high (points / price): LICN (-81.5 / 33%, $32.9M, the main one), INLF (-36 / 23%, $6.7M), WHLR (-24 / 21%), FGL (-23 / 11%), TWG (-23 / 21%, below the close), POM (-22.5 / 18%, thin), LGHL (-19 / 15%), LAES (-14 / 9%), SDEV (-14 / 13%, red), QTEX (-11.5 / 10%), BYAH (-11 / 10%). Same pattern as most mornings: the new spikes after 1:23 AM (LICN, INLF) gave most of it back within the hour; LAES and RGTX are the ones holding near highs, and both HOT Wednesday runners (TWG, BYAH) are giving back.
+
+Calendar: Thu Dec 3, normal session, regular open 6:30 AM PT.
+
+Where to look, not a buy signal.
