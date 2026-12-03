@@ -863,3 +863,47 @@ For reference only (not counted): pre-log 3 trades, all covered, total +7.22R. S
 Fact to note: 6 live signal days (Nov 23 to Dec 2; Nov 27 was watch-only) with no qualifying live signal. No-trade reasons across the 50 live rows (a row can have more than one): late 41, price under $0.50 20, faded too far 19, AH $ volume under $250k 9.
 
 Next live chance: today, Thu Dec 3, after the 1:00 PM PT close.
+
+## 2026-12-03 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (72d5e90); runner-watch-bot committed b6309d4 at 1:24 PM PT. 121 names: 12 HOT, 13 MOVER, 96 WATCH (data 2026-12-03). The summary file lists only 10 of the 12 HOT names; JEM and INLF are HOT in the CSV but cut from the summary bullets.
+
+Scorecard, Wed Dec 2 list scored on today:
+- HOT 0 of 9, MOVER 4 of 15, WATCH 2 of 95 ran +50%. Six hits in total, the most of any day so far.
+- MOVER hits: LICN (open +48.9%, high +84.4%, close +58.5%), GOVX (high +51.6%, close +32.3%; second straight +50% day after the 12/01 hit), SMX (high +51.0%, close +33.5%), BIAF (open +19.7%, high +50.0% exactly, close +15.7%). All four are down 80%+ from the 1y high; SMX and BIAF are serial runners.
+- WATCH hits: FGL (open +99.8%, high +179.7%, close +122.6%, the biggest), GP (high +57.0%, close +37.2%). Both serial runners, down 80%+, rel vol 0.0 to 0.1x on the list day.
+- HOT results: best LAES high +42.5% (close +17.3%), BYAH high +27.1% but close -9.7%; TWG high -19.2%, close -43.8% (the Dec 2 DAY-2 RUNNER collapsed); NIVF close -16.4%, TDIC -12.0%, WHLR -9.0%; GRML, MGN, CIRC small (+1.9% to +4.7% closes).
+- All-time: HOT 2 of 58 (3.4%, about 1 in 29) vs backtest about 1 in 21 (4.8%); expected about 2.8 hits, got 2. MOVER 8 of 173 (4.6%, about 1 in 22) vs backtest about 1 in 30 (3.3%); expected about 5.8, got 8, so MOVER moved from under to over backtest in one day. WATCH 16 of 662 (2.4%). HOT is now past 50 scored names but at 58 the sample is still modest; the HOT and MOVER gaps to backtest are within one to two hits.
+- Fact to note: across both scored days with hits (12/01, 12/02), 0 of 7 hits came from the HOT tier; the hits came from MOVER and WATCH names with low rel vol on the list day.
+
+HOT names tonight ($ traded today vs average):
+- FGL $1.17, +122.6%, rel vol 198.6x, $200.6M (avg $5.0M), 6 spike days, AH +4.3%. DAY-2 RUNNER, about 100% off 1y high, serial runner. Last night's top hit; the only HOT name with a green AH print above +2%.
+- LAES $3.53, +17.3%, rel vol 9.9x, $642.9M (avg $36.8M), 3 spike days, AH -2.8%, -36% off 1y high. HOT for the second night running; by far the most liquid name and again the only HOT name not in the down-80% bucket besides BTQ and QTEX.
+- MSTX $3.19, -30.7%, rel vol 8.2x, $247.7M, 2 spike days, AH -0.6%, -95% off 1y high. HOT on volume during a large down day.
+- BTQ $2.90, +5.8%, rel vol 11.3x, $100.5M, 2 spike days, AH -0.2%, -60% off 1y high. New tonight.
+- LICN $2.14, +58.5%, rel vol 5.3x, $47.5M, 2 spike days, AH 0.0%. Promoted from MOVER (last night's hit).
+- RGTX $4.06, +32.2%, rel vol 3.2x, $31.2M, AH -0.4%, -96%.
+- BIAF $2.50, +15.7%, rel vol 3.8x, $26.5M, 5 spike days, AH +1.6%, -97%, serial runner (last night's hit; biggest 20-day spike 105%).
+- QTEX $0.959, +16.8%, rel vol 6.4x, $21.3M, AH +0.1%, -75%.
+- INLF $2.06, +23.4%, rel vol 2.2x, $10.5M, 9 spike days (most among HOT), AH -0.8%, serial runner. Morning entry noted a new high at +59% that faded back to +23%.
+- JEM $2.02, -93.7% on the day, rel vol 2.5x, AH +1.5%, biggest 20-day spike 830%. A -93.7% day is unusual; worth checking for a reverse split, ticker event or data issue before trusting this row. JEM was a Rule A shadow trade earlier (-1.10R).
+- GDHG $4.03, -3.4%, rel vol 3.3x, only $3.7M (below its $11.9M average), biggest 20-day spike 1504%.
+- HUBC $0.858, -16.7%, rel vol 2.6x, $1.9M, 5 spike days, AH -0.9%, serial runner.
+- Common thread: 9 of 12 HOT names are down 80%+ from the 1y high; AH moves are small (-2.8% to +4.3%), no AH spike. Every HOT name is shortable "no" and easy_to_borrow "no"; only 5 names on the whole list are shortable (QSI, TGEN, MNTK, NAUT, MRKR, all WATCH).
+
+AH SPIKE: check Rule A: no names carry that tag tonight. In any case the Rule A entry window closed at 1:15 PM PT; the 5:25 PM PT logger run decides whether anything qualified today.
+
+Repeats from the prior two night lists (12/01, 12/02):
+- HOT tonight and HOT last night: LAES.
+- HOT tonight, MOVER last night: LICN, BIAF (both +50% hits today).
+- HOT tonight, MOVER on 12/01: MSTX, RGTX (WATCH on 12/02).
+- HOT tonight, WATCH both prior nights: FGL, QTEX, GDHG, HUBC, INLF.
+- New tonight among HOT: BTQ, JEM.
+- MOVER all three nights: SMX (+50% hit today), LVWR.
+- MOVER tonight and on one prior list as MOVER or HOT: PDSB, EMAT, SDEV, NBIG, NBIL, HUTG (HOT 12/01).
+- Last night's HOT names now MOVER: TDIC (-12.0%), TWG (-43.8%, AH -6.4%).
+- 110 of 121 names were on at least one of the two prior night lists.
+
+DAY-2 RUNNER: FGL only (+122.6% on 198.6x rel vol, after opening +99.8%).
+
+Where to look, not a buy signal. Rule A rules and earnings check still apply.
