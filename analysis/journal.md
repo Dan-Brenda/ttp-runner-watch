@@ -746,3 +746,30 @@ Repeats from the prior two night lists (11/30, 12/01):
 DAY-2 RUNNER: TWG only (+146.8% on 51.6x rel vol after a prior spike; biggest 20-day spike 105%).
 
 Where to look, not a buy signal. Rule A rules and earnings check still apply.
+
+## 2026-12-02 5:25 PM PT Rule A evening log
+
+Run: triggered 5:26 PM PT (8f669be); rule-a-logger-bot committed 80a1344 at 5:26 PM PT. Saved correctly: 7 live rows added to signals.csv for 2026-12-02, 3 rows to late_surge.csv, the BYAH shadow row from Dec 1 filled in, and 2026-12-02 added to evening_done. Normal full session (close 1:00 PM PT, Rule A window to 1:15 PM PT).
+
+Results:
+- No qualifying live Rule A signal tonight. No live trade; nothing to cover tomorrow (Thu Dec 3) for the forward test.
+- No shadow row tonight either, so there is no stock to check for earnings, a SPAC close, a ticker change, a reverse split or a halt before a cover.
+- Dec 1 shadow result (not counted): BYAH stopped at 1.9376 at 1:04 AM PT Dec 2, -1.10R (-$45 on 103 shares), ATM flag unknown. Matches what the 1:22 PM PT night-list entry noted.
+
+No-trade candidates (7 live rows):
+- MKDW 13:07 PT @ 2.10: faded too far (+1.9%); AH $ volume $100k
+- WXM 13:12 PT @ 1.09: faded too far (+3.8%); AH $ volume $145k
+- LBGJ 13:32 PT @ 1.8016: late (32 min); faded too far (+0.1%); AH $ volume $216k
+- ISPC 13:33 PT @ 3.45: late (33 min), only failure (+25.0% above the close, AH $ volume $6.84M)
+- LOOP 14:00 PT @ 0.4973: late (60 min); price under $0.50 (+165.9% above a 0.187 close, AH $ volume $27.7M)
+- SXTP 14:08 PT @ 4.69: late (68 min), only failure (+20.6%, AH $ volume $23.0M)
+- SLGB 14:26 PT @ 0.2139: late (86 min); price under $0.50
+- Most common reasons: late (5 of 7), faded too far (3), AH $ volume under $250k (3), price under $0.50 (2).
+- Near misses: none by a small margin. The two in-window names (MKDW, WXM) failed two filters each, both well short (+1.9% and +3.8% vs the +10% floor; $100k and $145k vs $250k). Closest overall was ISPC, which passed everything but time and missed the 1:15 PM PT cutoff by 18 minutes. LOOP would also have failed price at 0.4973, just under $0.50, but it was 45 minutes late as well.
+- None of the night-list HOT names (TWG, BYAH, LAES, CIRC, TDIC, GRML, WHLR, MGN, NIVF) produced a Rule A row tonight.
+
+Watch only (not counted):
+- Late-surge: MKDW 13:07 PT @ 2.10, +28.8% surge, 31.3% above the 12:30 price, no trade (AH $ volume $100k). SXTP 14:08 PT @ 4.69, +30.5% surge, no trade (candle after 1:30 PM PT). OXBR 14:30 PT @ 0.7323, +16.7% surge, no trade (after 1:30 PM PT; only 7.5% above the 12:30 price).
+- Sympathy: no sympathy.csv in the repo yet.
+
+Live signal count toward 30: 0 (50 live no-trade rows across Nov 23 to Dec 2; no qualifying live signal yet). Next live chance: Thu Dec 3 after the 1:00 PM PT close.
