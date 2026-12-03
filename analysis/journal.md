@@ -860,6 +860,6 @@ Live-only running stats: 0 of 30 signals. 50 live rows so far (Nov 23 to Dec 2),
 
 For reference only (not counted): pre-log 3 trades, all covered, total +7.22R. Shadow 4 trades (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R), total -1.71R, mean -0.43R; unchanged since yesterday.
 
-Fact to note: 8 trading days into the live phase with no qualifying live signal. The most common no-trade reason remains "late" (spike printed after the 1:15 PM PT window), followed by "faded too far" and "price under $0.50".
+Fact to note: 6 live signal days (Nov 23 to Dec 2; Nov 27 was watch-only) with no qualifying live signal. No-trade reasons across the 50 live rows (a row can have more than one): late 41, price under $0.50 20, faded too far 19, AH $ volume under $250k 9.
 
 Next live chance: today, Thu Dec 3, after the 1:00 PM PT close.
