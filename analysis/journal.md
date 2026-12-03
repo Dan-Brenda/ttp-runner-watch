@@ -847,3 +847,19 @@ Fades from the premarket high (points / price): LICN (-81.5 / 33%, $32.9M, the m
 Calendar: Thu Dec 3, normal session, regular open 6:30 AM PT.
 
 Where to look, not a buy signal.
+
+## 2026-12-03 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (808fb5a); rule-a-logger-bot committed 13cb47e at 7:25 AM PT. The bot only added 2026-12-03 to morning_done in rule_a_state.json; signals.csv was not changed.
+
+Results filled in this morning:
+- None. All 7 live rows from Wed Dec 2 (MKDW, WXM, LBGJ, ISPC, LOOP, SXTP, SLGB) were no-trade, and there was no shadow row, so nothing was open to cover at 7:00 AM PT today.
+- Late-surge (NOT counted): the 3 Dec 2 rows (MKDW, SXTP, OXBR) were all no-trade; no results to fill. Sympathy: sympathy.csv does not exist yet.
+
+Live-only running stats: 0 of 30 signals. 50 live rows so far (Nov 23 to Dec 2), all no-trade; no win rate, mean R, worst trade or total R yet. Sample is far too small to judge against the plan (+0.10 to +0.20R expected, backtest +0.33R; after 30: below 0 = stop, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed). Nothing alarming on live: no live trades, no live stop-outs.
+
+For reference only (not counted): pre-log 3 trades, all covered, total +7.22R. Shadow 4 trades (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R), total -1.71R, mean -0.43R; unchanged since yesterday.
+
+Fact to note: 8 trading days into the live phase with no qualifying live signal. The most common no-trade reason remains "late" (spike printed after the 1:15 PM PT window), followed by "faded too far" and "price under $0.50".
+
+Next live chance: today, Thu Dec 3, after the 1:00 PM PT close.
