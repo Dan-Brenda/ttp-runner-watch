@@ -1,2 +1,5 @@
 signal_date,phase,symbol,status,reason,p1230,close_1pm,surge_pct,comb_high,entry_time_pt,entry,pct_above_1230,ah_dollar_vol,stop,price_1min_later,shares,shortable_at_ttp,ttp_fill,exit_time_pt,exit,R,pnl_usd
 2026-11-25,late-surge,JDZG,no trade,less than 10% above the 12:30 price; AH $ volume $249k < $250k; under $0.50,0.09,0.109,21.1,0.1444,2026-11-25 13:05,0.07,-22.2,248639,,0.0807,,,,,,,
+2026-12-02,late-surge,MKDW,no trade,AH $ volume $100k < $250k,1.5991,2.06,28.8,2.64,2026-12-02 13:07,2.1,31.3,100128,,1.97,,,,,,,
+2026-12-02,late-surge,SXTP,no trade,candle after 1:30 PM PT,2.98,3.89,30.5,5.87,2026-12-02 14:08,4.69,57.4,23011104,,4.6139,,,,,,,
+2026-12-02,late-surge,OXBR,no trade,candle after 1:30 PM PT; less than 10% above the 12:30 price,0.6813,0.7949,16.7,0.917,2026-12-02 14:30,0.7323,7.5,1799316,,0.731,,,,,,,
