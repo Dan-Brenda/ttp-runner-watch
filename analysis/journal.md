@@ -951,7 +951,7 @@ Data note: 94 of 121 names have premarket rows; 15 have $100k+ and 6 have $500k+
 
 Meaningful movers ($500k+):
 - JEM: PM +22.2% (about 2.47 vs 2.02 close), PM high +46.0% (about 2.95), PM $ volume $4.44M, the only big green mover. Night tier: HOT, row 11; Thu -93.7% on $30.9M (rel vol 2.5), 2 spike days, biggest 20d spike +830%, down 99% from 1y high, AH +1.5%. Already about 16% in price (24 points) off its premarket high: spike then fade. The -93.7% Thursday row was flagged last night as needing a check for a reverse split, ticker event or data issue; that is still unverified, so the % figures for JEM may not be comparable to the other names.
-- LAES: PM -10.5% (about 3.16 vs 3.53), PM high -2.8% (about 3.43), $3.87M. HOT, row 3; Thu +17.3% on $642.9M (rel vol 9.9), 3 spike days, biggest 20d spike +50%, 36% off its 1y high (not a down-80% name), AH -2.8%. Never traded above Thursday's close premarket; third straight HOT night list (12/02, 12/03) and now red early, after Thursday morning's spike to +40.5% also faded.
+- LAES: PM -10.5% (about 3.16 vs 3.53), PM high -2.8% (about 3.43), $3.87M. HOT, row 3; Thu +17.3% on $642.9M (rel vol 9.9), 3 spike days, biggest 20d spike +50%, 36% off its 1y high (not a down-80% name), AH -2.8%. Never traded above Thursday's close premarket; HOT on both the 12/02 and 12/03 night lists, and now red early, after Thursday morning's spike to +40.5% also faded.
 - MSTX -4.7% (high +1.6%, $5.37M), NBIL -15.3% ($1.56M), NBIG -14.8% ($630k), SMCX -10.5% ($509k): leveraged single-stock ETF group, tracking their underlyings, not runner dynamics. NBIL and NBIG gave back most of Thursday's +24% moves; OKLL also -9.7% (thin, $41k).
 
 Moderate ($100k to $500k):
@@ -960,7 +960,7 @@ Moderate ($100k to $500k):
 - FGL: PM -16.2% (about 0.98 vs 1.17), PM high +6.8% (about 1.25), $217k. HOT, row 1, the only DAY-2 RUNNER; Thu +122.6% on $200.6M (rel vol 198.6), 6 spike days, serial runner, AH +4.3%. Popped above the close then dropped about 22% in price (23 points) from its premarket high, now back under $1. Day-3 fade so far, on light volume relative to Thursday.
 - SMX: PM -4.8%, high -2.6%, $153k. MOVER, row 15; Thu +33.5%, 6 spike days, serial runner. Quiet, below the close.
 - LICN: PM +7.9%, high +15.9%, $147k. HOT, row 6; Thu +58.5% on $47.5M, 2 spike days. Modest follow-through after yesterday's premarket double; about 7% in price off its high.
-- BRAI +0.7% ($146k, Watch, row 45), QTEX -5.6% ($138k, HOT, row 5), HUTG -13.6% ($114k, MOVER, row 17): no real move up; HUTG gave back Thursday's late bounce.
+- BRAI +0.7% ($146k, Watch, row 45), QTEX -5.6% ($138k, HOT, row 5), HUTG -13.6% ($114k, MOVER, row 17): no real move up; HUTG is extending Thursday's -10.8%.
 - TWG: PM +3.7%, high +14.2% (about 2.50 vs 2.19), $112k. MOVER, row 23; Thu -43.8% after Wednesday's +146.8%, 4 spike days, serial runner, AH -6.4%. Bounce attempt faded about 9% in price from its high.
 
 Last night's other HOT names: INLF -8.2% ($30k), BIAF -1.6% ($17k), GDHG +1.7% ($4k), HUBC +2.6% ($2k). Other MOVERs: TDIC -5.4% ($26k), SDEV -3.5% ($34k), GP +2.4% ($9k), LVWR +9.0% ($2k, thin), PDSB, EMAT, CABO, STEM all under $15k.
