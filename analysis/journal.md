@@ -942,3 +942,35 @@ Late-surge and sympathy (watch only, not counted): no late_surge.csv rows today;
 Running count: 1 of 30 live signals (YMAT, open). 62 live rows so far (Nov 23 to Dec 3), 61 no-trade. Across all live rows: late 50, faded too far 24, price under $0.50 24, AH $ volume under $250k 10.
 
 Sources: https://finscans.com/news/2026/12/03/j-star-holding-to-execute-1-for-10-reverse-stock-split-on ; https://www.gurufocus.com/news/9237705/jstar-ymat-sets-1for10-share-consolidation-pricetosales-check ; https://finviz.com/news/415561/j-star-holding-co-ltd-provides-update-on-capital-structure-authorization-and-strategic-execution-timeline
+
+## 2026-12-04 1:22 AM PT premarket
+
+Run: triggered 1:22 AM PT (b9f2e9e); runner-watch-bot committed the morning list (2026-12-04_0122_morning.csv, 6b71b17) within about 20 seconds. First morning check today. Checked against the newest night list, 2026-12-03_1324_night.csv (121 names, data from Thu Dec 3). Data delayed 15 minutes.
+
+Data note: 94 of 121 names have premarket rows; 15 have $100k+ and 6 have $500k+. Same early-hour pattern as the prior two 1:2x AM PT checks (100 and 94 rows), so the overnight-session caveat on PM % figures still applies.
+
+Meaningful movers ($500k+):
+- JEM: PM +22.2% (about 2.47 vs 2.02 close), PM high +46.0% (about 2.95), PM $ volume $4.44M, the only big green mover. Night tier: HOT, row 11; Thu -93.7% on $30.9M (rel vol 2.5), 2 spike days, biggest 20d spike +830%, down 99% from 1y high, AH +1.5%. Already about 16% in price (24 points) off its premarket high: spike then fade. The -93.7% Thursday row was flagged last night as needing a check for a reverse split, ticker event or data issue; that is still unverified, so the % figures for JEM may not be comparable to the other names.
+- LAES: PM -10.5% (about 3.16 vs 3.53), PM high -2.8% (about 3.43), $3.87M. HOT, row 3; Thu +17.3% on $642.9M (rel vol 9.9), 3 spike days, biggest 20d spike +50%, 36% off its 1y high (not a down-80% name), AH -2.8%. Never traded above Thursday's close premarket; third straight HOT night list (12/02, 12/03) and now red early, after Thursday morning's spike to +40.5% also faded.
+- MSTX -4.7% (high +1.6%, $5.37M), NBIL -15.3% ($1.56M), NBIG -14.8% ($630k), SMCX -10.5% ($509k): leveraged single-stock ETF group, tracking their underlyings, not runner dynamics. NBIL and NBIG gave back most of Thursday's +24% moves; OKLL also -9.7% (thin, $41k).
+
+Moderate ($100k to $500k):
+- BTQ: PM -6.8%, high -2.1%, $474k. HOT, row 2 (new last night); Thu +5.8% on $100.5M (rel vol 11.3). Below the close all premarket.
+- RGTX: PM -13.8%, high -10.6%, $267k. HOT, row 9; Thu +32.2% on $31.2M. Giving back about 40% of Thursday's gain, in step with the ETF group.
+- FGL: PM -16.2% (about 0.98 vs 1.17), PM high +6.8% (about 1.25), $217k. HOT, row 1, the only DAY-2 RUNNER; Thu +122.6% on $200.6M (rel vol 198.6), 6 spike days, serial runner, AH +4.3%. Popped above the close then dropped about 22% in price (23 points) from its premarket high, now back under $1. Day-3 fade so far, on light volume relative to Thursday.
+- SMX: PM -4.8%, high -2.6%, $153k. MOVER, row 15; Thu +33.5%, 6 spike days, serial runner. Quiet, below the close.
+- LICN: PM +7.9%, high +15.9%, $147k. HOT, row 6; Thu +58.5% on $47.5M, 2 spike days. Modest follow-through after yesterday's premarket double; about 7% in price off its high.
+- BRAI +0.7% ($146k, Watch, row 45), QTEX -5.6% ($138k, HOT, row 5), HUTG -13.6% ($114k, MOVER, row 17): no real move up; HUTG gave back Thursday's late bounce.
+- TWG: PM +3.7%, high +14.2% (about 2.50 vs 2.19), $112k. MOVER, row 23; Thu -43.8% after Wednesday's +146.8%, 4 spike days, serial runner, AH -6.4%. Bounce attempt faded about 9% in price from its high.
+
+Last night's other HOT names: INLF -8.2% ($30k), BIAF -1.6% ($17k), GDHG +1.7% ($4k), HUBC +2.6% ($2k). Other MOVERs: TDIC -5.4% ($26k), SDEV -3.5% ($34k), GP +2.4% ($9k), LVWR +9.0% ($2k, thin), PDSB, EMAT, CABO, STEM all under $15k.
+
+Thin movers (ignore unless volume picks up): BFRG +11.5% ($14k), VRAX +10.4% (under $1k), LVWR +9.0% ($2k), POM -12.2% ($43k), SEGG -10.3% (under $1k, high +13.9%), RAYA high +12.1% (now +1.5%, $1k).
+
+Fades from the premarket high: JEM (-24 points, about 16% in price, on $4.4M, the main one), FGL (-23, about 22%, now below the close), TWG (-10.5, about 9%), LICN (-8, about 7%), LAES (-8, about 8%, never green), OKLL (-9, thin), POM (-8.5, thin), SEGG (-24, thin, under $1k). Same pattern as most mornings: the one real green spike (JEM) is already giving back, the Thursday DAY-2 RUNNER FGL slipped below its close, and most of Thursday's HOT and MOVER names are red premarket.
+
+What changed since an earlier check: none, this is the first morning check today.
+
+Calendar: Fri Dec 4, normal session, regular open 6:30 AM PT. Open Rule A position from last night: YMAT (live, entry $0.5024, stop $0.628), cover scheduled 7:00 AM PT today; YMAT is not on the runner night list, so it has no row in this check.
+
+Where to look, not a buy signal.
