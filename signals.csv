@@ -102,7 +102,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-02,live,SLGB,no trade,late (86 min after the close); price under $0.50,2026-12-02 14:26,0.2139,,,,0.1509,41.7,6655177,86,,,,,
 2026-12-03,live,AIFC,no trade,"faded too far (+9.1%, need +10%); AH $ volume $150k < $250k; price under $0.50",2026-12-03 13:03,0.107,,,,0.0981,9.1,150238,3,,,,,
 2026-12-03,live,RETO,no trade,"faded too far (-4.9%, need +10%)",2026-12-03 13:09,9.86,,,,10.37,-4.9,1653151,9,,,,,
-2026-12-03,live,YMAT,open,,2026-12-03 13:12,0.5024,0.628,318,40.0,0.3899,28.9,2580801,12,,,,,unknown
+2026-12-03,live,YMAT,covered,,2026-12-03 13:12,0.5024,0.628,318,40.0,0.3899,28.9,2580801,12,2026-12-04 07:00,0.3847,0.875,33.11,unknown
 2026-12-03,live,PLAG,no trade,"late (35 min after the close); faded too far (+6.8%, need +10%); price under $0.50",2026-12-03 13:35,0.4262,,,,0.399,6.8,285439,35,,,,,
 2026-12-03,live,POLA,no trade,late (45 min after the close); price under $0.50,2026-12-03 13:45,0.3476,,,,0.1965,76.9,18581951,45,,,,,
 2026-12-03,live,SXTC,no trade,late (56 min after the close),2026-12-03 13:56,4.4925,,,,3.1,44.9,8488882,56,,,,,
