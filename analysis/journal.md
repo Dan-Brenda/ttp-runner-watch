@@ -974,3 +974,40 @@ What changed since an earlier check: none, this is the first morning check today
 Calendar: Fri Dec 4, normal session, regular open 6:30 AM PT. Open Rule A position from last night: YMAT (live, entry $0.5024, stop $0.628), cover scheduled 7:00 AM PT today; YMAT is not on the runner night list, so it has no row in this check.
 
 Where to look, not a buy signal.
+
+## 2026-12-04 4:08 AM PT premarket
+
+Run: triggered 4:07 AM PT (8c819f0); runner-watch-bot committed the morning list (2026-12-04_0408_morning.csv, 4c71003) within about 20 seconds. Second morning check today; compared with the 1:22 AM PT check (2026-12-04_0122_morning.csv). Checked against the newest night list, 2026-12-03_1324_night.csv (121 names, data from Thu Dec 3). Data delayed 15 minutes.
+
+Data note: 106 of 121 names have premarket rows (94 at 1:22); 20 have $100k+ (15 at 1:22) and 10 have $500k+ (6 at 1:22).
+
+Meaningful movers ($500k+):
+- JEM: PM +1.5% (about 2.05 vs 2.02 close), PM high +46.0% (about 2.95, unchanged since 1:22), PM $ volume $13.94M (up from $4.44M). HOT, row 11; Thu -93.7%, 2 spike days, down 99% from 1y high. About $9.5M traded since 1:22 while it slid from +22.2% to +1.5%: now about 30% in price off its premarket high, nearly back to the close. The -93.7% Thursday row is still unverified (possible reverse split, ticker event or data issue), so JEM % figures may not compare cleanly.
+- VESI: PM -0.7% (about 0.870 vs 0.876 close), PM high +26.7% (about 1.11), $1.45M (from $4k at 1:22). Watch tier, row 90; Thu -6.8%, 5 spike days, serial runner, down 96% from 1y high. New mover since 1:22; spiked to +26.7% and has already given back all of it, about 22% in price off the high, now slightly red.
+- FGL: PM -23.1% (about 0.90 vs 1.17), PM high +6.8% (about 1.25), $573k (from $217k). HOT, row 1, the only DAY-2 RUNNER; Thu +122.6% on $200.6M, 6 spike days, serial runner. Still sliding: -16.2% at 1:22, -23.1% now, about 28% in price off its premarket high. Day-3 fade continuing on volume now in the meaningful band.
+- LICN: PM -6.5% (about 2.00 vs 2.14), PM high +15.9% (about 2.48, unchanged), $622k (from $147k). HOT, row 6; Thu +58.5%, 2 spike days. Flipped from +7.9% at 1:22 to red; about 19% in price off the high.
+- LAES: PM -3.7% (about 3.40 vs 3.53), PM high now +3.1% (was -2.8% at 1:22), $11.13M. HOT, row 3; Thu +17.3% on $642.9M, 3 spike days, 36% off 1y high. Recovered from -10.5% at 1:22, briefly went green, now about 7% in price off that new high.
+- BTQ -6.2% (high -2.1%, $1.18M), HOT row 2: below the close all premarket.
+- Leveraged single-stock ETF group: MSTX -3.8% ($9.44M), NBIL -15.2% ($3.23M), NBIG -14.8% ($1.04M), SMCX -8.1% ($825k). Little change since 1:22; tracking underlyings, not runner dynamics.
+
+Moderate ($100k to $500k):
+- RGTX -9.1% (high -8.2%, $490k), HOT row 9: improved from -13.8%, still giving back Thursday's +32.2%.
+- QTEX -6.4% ($474k), HOT row 5; SMX -6.0% ($363k), MOVER row 15: quiet, below the close.
+- TWG: PM -6.8% (about 2.04 vs 2.19), high +14.2% (about 2.50, unchanged), $322k. MOVER, row 23, 4 spike days, serial runner. Was +3.7% at 1:22; bounce attempt fully faded, about 18% in price off the high.
+- SXTP: PM +10.0% (about 4.12 vs 3.745), PM high +20.2% (about 4.50, new since 1:22 when the high was +8.1%), $278k (from $54k). Watch tier, row 26; Thu -3.7%, 2 spike days, down 94% from 1y high. The one list name still green by a meaningful amount, but under the $500k mark and about 8.5% in price off its high.
+- BRAI 0.0% ($200k, Watch row 45), WHLR -13.1% ($157k, Watch row 51, 6 spike days), WFF -3.8% ($138k), HUTG -6.2% ($115k, MOVER row 17, improved from -13.6%): no move up.
+
+Last night's other HOT names: INLF -8.7% ($178k), BIAF -4.8% ($38k), GDHG -3.2% ($41k), HUBC -3.3% ($8k). Other MOVERs: TDIC -9.8% ($59k), SDEV -2.0% ($61k), GP -0.6% ($22k), NBIL/NBIG covered above; LVWR, PDSB, EMAT, CABO, STEM all under $15k.
+
+Thin movers (ignore unless volume picks up): DWTX +10.0% ($6k, the scanner's flagged thin name), BFRG +7.9% (high +11.5%, $80k), BYAH +6.1% (high +17.1%, new since 1:22, $35k), BENF +6.0% (high +13.8%, $11k), DOGZ +3.6% (high +10.3%, $18k), AMBR -15.8% ($75k), TRUG -13.3% ($43k), POM -11.0% ($55k).
+
+What changed since the 1:22 AM PT check:
+- New movers: VESI (spike to +26.7% on $1.45M, then gave it all back) and SXTP (new high +20.2%, still +10%, volume up from $54k to $278k). BYAH and BENF made new thin highs.
+- Faded: JEM (+22.2% to +1.5% on $9.5M more volume), LICN (+7.9% to -6.5%), TWG (+3.7% to -6.8%), FGL (-16.2% to -23.1%).
+- Kept running: none on meaningful volume. SXTP is the only name higher than at 1:22, on moderate volume. LAES, RGTX and HUTG recovered part of their early losses but stay red.
+
+Fades from the premarket high (price terms): JEM about 30% (on $13.9M, the largest), FGL about 28%, VESI about 22%, LICN about 19%, TWG about 18%, BYAH about 9% (thin), SXTP about 8.5%, LAES about 7%. Every name that spiked premarket on real volume has faded most or all of the spike by 4:08 AM PT, consistent with the usual pattern for these stocks.
+
+Calendar: Fri Dec 4, normal session, regular open 6:30 AM PT. Open Rule A position from last night: YMAT (entry $0.5024, stop $0.628), cover scheduled 7:00 AM PT today; not on the runner night list, no row in this check.
+
+Where to look, not a buy signal.
