@@ -907,3 +907,38 @@ Repeats from the prior two night lists (12/01, 12/02):
 DAY-2 RUNNER: FGL only (+122.6% on 198.6x rel vol, after opening +99.8%).
 
 Where to look, not a buy signal. Rule A rules and earnings check still apply.
+
+## 2026-12-03 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (3c46d72); rule-a-logger-bot committed b8195f0 at 5:26 PM PT. 12 live rows added to signals.csv; 2026-12-03 added to evening_done. No late_surge.csv rows today; sympathy.csv does not exist yet.
+
+Qualifying Rule A signal: YES, the first live signal of the forward test.
+- YMAT (J-Star Holding), phase live, status open.
+- Entry: first qualifying 1-min close at 1:12 PM PT (12 min after the close), $0.5024.
+- Stop: $0.628 (25% above entry); risk $0.1256 per share.
+- Shares: 318 at $40 risk ($39.94 risk, about $160 notional); 159 at $20 risk ($19.97).
+- Close at 1:00 PM PT $0.3899; entry was +28.9% above the close. AH $ volume $2.58M.
+- Cover: 7:00 AM PT Fri Dec 4 (next trading day; not a weekend case).
+- ATM flag: unknown.
+- Filter margins: price $0.5024 vs the $0.50 floor (0.5% above it, the tightest margin); +28.9% vs the +10% floor; $2.58M vs $250k; 1:12 vs 1:15 PM PT cutoff (3 min to spare).
+- Context: YMAT was on the 11/27, 11/30 and 12/01 night lists as a WATCH name tagged "down 80%+ from 1y high, serial runner", with shortable "no" and easy_to_borrow "no" in those rows. Whether TTP can short it at the entry was not checked by the logger.
+
+Events before the cover (web check):
+- Reverse split: a 1-for-10 reverse split is reported effective Monday, Dec 7, 2026, with a new CUSIP (G81237144) and par value $0.001 to $0.01 (FinScans, Dec 3, citing a Nasdaq Trader notice; gurufocus and moomoo/futunn headlines say the same date). That is after the 7:00 AM PT Fri Dec 4 cover, so it does not fall inside the hold. Shareholders approved the consolidation Oct 29; the company's Nov 4 release said no date was set then. No ticker change was reported.
+- Earnings: none found before the cover (last interim report was a 6-K on Oct 23). Rule A skip does not apply.
+- SPAC merger or name change: none found.
+- Trading halt: no current halt found. Older halt items exist (a volatility pause and a "news pending" halt, dates not confirmed); nothing tied to Dec 3 or Dec 4.
+- Offering: no new offering or ATM announcement found; an F-3 shelf is referenced in the Nov 4 release.
+
+No-trade candidates: 11 of 12 rows.
+- Reasons (a row can have more than one): late 9, faded too far 5, price under $0.50 4, AH $ volume under $250k 1.
+- Late names (all after 1:15 PM PT): PLAG 1:35, POLA 1:45, SXTC 1:56, BDRX 2:06, DFNS 2:22, QUCY 2:27, UK 2:43, FCHL 2:53, LOOP 4:47.
+- Early but failed: AIFC 1:03 (+9.1% vs +10%, AH $ vol $150k, price $0.107); RETO 1:09 (-4.9%, below the close).
+- Near misses: none. No row failed exactly one filter by a small margin. The late-only rows (SXTC, BDRX, DFNS, UK, FCHL) were 41 to 98 min past the 1:15 PM PT cutoff. AIFC was +9.1% vs +10% but also failed AH $ volume and price.
+- FCHL is a repeat name (pre-log covered +3.72R on Nov 18); tonight it surged +39.2% but too late.
+
+Late-surge and sympathy (watch only, not counted): no late_surge.csv rows today; sympathy.csv not present.
+
+Running count: 1 of 30 live signals (YMAT, open). 62 live rows so far (Nov 23 to Dec 3), 61 no-trade. Across all live rows: late 50, faded too far 24, price under $0.50 24, AH $ volume under $250k 10.
+
+Sources: https://finscans.com/news/2026/12/03/j-star-holding-to-execute-1-for-10-reverse-stock-split-on ; https://www.gurufocus.com/news/9237705/jstar-ymat-sets-1for10-share-consolidation-pricetosales-check ; https://finviz.com/news/415561/j-star-holding-co-ltd-provides-update-on-capital-structure-authorization-and-strategic-execution-timeline
