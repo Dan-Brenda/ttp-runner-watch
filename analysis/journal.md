@@ -1032,3 +1032,16 @@ Week of Nov 30 to Dec 4 (Friday summary):
 - Shadow (looser rule, not counted): 2 closed this week, both stopped overnight. JEM (Nov 30) stopped Dec 1 1:03 AM PT @ 2.5375, -1.10R, -$44.65 at $40. BYAH (Dec 1) stopped Dec 2 1:04 AM PT @ 1.9376, -1.10R, -$45.00 at $40. Week total -2.20R. JEM's row is from 9.7% above the close (just under the 10% live cut) and BYAH's from 19 min after the close (outside the live 15 min window).
 - Late-surge (watch only): 3 rows on Dec 2 (MKDW, SXTP, OXBR), all no trade. Sympathy: no file yet.
 - Ops: every evening and morning run this week saved; no missed runs.
+
+## 2026-12-04 5:25 PM PT Rule A evening log (backfilled Sat Dec 5)
+
+Run: the scheduled 5:25 PM PT run (and the 1:22 PM PT night list) failed on Fri Dec 4 because the Claude usage limit was reached; GitHub's own schedule did not fire either. Backfilled Sat Dec 5 9:17 AM PT with workflow_dispatch (mode evening, date 2026-12-04); rule-a-logger-bot committed ea021de. The Dec 3 night list was not re-run, so Monday's scorecard will score the 12/03 list against Monday's bars (treat that line as unreliable).
+
+Qualifying Rule A signal: YES, live.
+- NTH (Nth Cycle Holdings), entry 1:14 PM PT at $35.00, +233.3% above the 1:00 PM close of $10.50, AH $ volume $1.25M, stop $43.75, 4 shares at $40 risk.
+- Weekend case: covered Fri 4:59 PM PT at $12.80. R +2.51, +$85.39 at $40 risk.
+- Context: NTH began trading after its SPAC merger with Kensington Capital Acquisition Corp.; the after-hours prints match public post-market quotes ($12.80 last). A newly listed de-SPAC is very unlikely to have shares to borrow at TTP; the $20 price cap is applied to the close ($10.50), not the $35 entry, consistent with the backtest.
+
+No-trade: 15 rows (late, faded too far, price under $0.50, AH $ volume). No near misses.
+
+Running count: 2 of 30 live signals (YMAT +0.88R, NTH +2.51R).
