@@ -1074,3 +1074,44 @@ What changed since an earlier check: none, this is the first morning check today
 Calendar: Mon Dec 7, normal session, regular open 6:30 AM PT. Rule A: Friday's NTH signal was logged as covered Fri 4:59 PM PT (weekend case), so no open Rule A position is recorded for this morning. Because the Friday night list is missing, today's scorecard line for the 12/03 list will be unreliable (noted Dec 5).
 
 Where to look, not a buy signal.
+
+## 2026-12-07 4:08 AM PT premarket
+
+Run: triggered 4:08 AM PT (71b4281); runner-watch-bot committed the morning list (2026-12-07_0408_morning.csv, c5ddb75) about 10 seconds later. Second morning check today, compared with the 1:22 AM PT check. Checked against the newest night list, 2026-12-03_1324_night.csv (121 names, data from Thu Dec 3). Data delayed 15 minutes, so this covers premarket to about 3:53 AM PT.
+
+Stale-list caveat (same as 1:22): no Fri Dec 4 night list, so every PM % is measured from the Thu Dec 3 close and includes Friday's session. Where a name had a 1:22 print on $0 to $1k volume, that print is probably close to Friday's last trade, which gives a rough read on what moved this morning.
+
+Data note: 105 of 121 names have premarket rows (69 at 1:22); 17 have $100k+, 8 have $500k+ (5 and 5 at 1:22).
+
+Meaningful movers ($500k+):
+- TWG: PM +39.3% (about 3.05 vs 2.19 Thu close), high +69.9% (about 3.72, unchanged since 1:22, so the high was set in the first minutes), $14.27M, the largest by far. MOVER, row 23; Thu -43.8% after Wed +146.8%, 4 spike days, serial runner, AH -6.4%. Faded from +54.8% (about 3.39) at 1:22 to +39.3% now; about 18% in price off the premarket high on heavy volume. A clear spike-and-fade so far.
+- WFF: PM +4.7% (about 1.10 vs 1.05), high +22.9% (about 1.29, new high since 1:22, was +13.3%), $9.15M (was $508k). Watch tier, row 38; Thu +5.0%, 8 spike days, serial runner. Made a second, bigger spike after 1:22 and again gave most of it back; about 15% in price off the high.
+- POAS: PM +74.7% (about 2.76 vs 1.58), high +76.6% (about 2.79), $9.02M. NEW since 1:22 (then -6.9% on $0k, likely Friday's last print near 1.47). Watch tier, row 112 of 121; 4 spike days, serial runner, down 80%+ from 1y high. Holding within about 1% of its high, the strongest-held move on the list. If the 1:22 print was Friday's close, today's move is roughly +88% from Friday.
+- LAES: PM +9.9% (about 3.88 vs 3.53), high +11.3% (about 3.93), $8.85M (was $628k). HOT, row 3; Thu +17.3% on $642.9M (rel vol 9.9), 3 spike days, only 36% off its 1y high (not a down-80% name). Kept grinding up from +5.4% at 1:22; about 1% off the high.
+- JEM: PM -32.7% (about 1.36 vs 2.02), high -16.3% (unchanged), $5.0M. HOT, row 11; Thu -93.7% (possible split or data issue, still unverified). Slightly up from -35.6% at 1:22; still about 20% under the early high.
+- MSTX: PM -16.0%, high -9.4%, $2.75M. HOT, row 4; leveraged single-stock ETF, tracks its underlying. Weaker than 1:22 (-10.7%).
+- NBIL: PM -26.2%, $782k. MOVER, row 21; leveraged ETF, same as 1:22, now with volume.
+- BTQ: PM -5.9%, high -3.1%, $569k. HOT, row 2; little change from 1:22 (-6.9%).
+
+Moderate ($100k to $500k):
+- NBIG -25.4% ($401k), SMCX -14.3% ($133k), OKLL -27.3% ($100k): leveraged ETFs, flat versus 1:22; likely Friday moves.
+- LICN: PM -8.9%, high +4.7% (about 2.24), $397k. HOT, row 6. Was +2.3% at 1:22; faded about 13% in price from the high.
+- NIVF: PM -27.0% (about 0.57 vs 0.785), high +11.6% (about 0.88), $360k. NEW volume since 1:22 (then -16.0% on $2k). Watch, row 48; 6 spike days, serial runner. Spiked above the Thu close and then dropped about 35% from the high, the biggest fade on the list.
+- RGTX -14.1% ($198k, HOT row 9) and QTEX -7.4% ($195k, HOT row 5): red and near their lows, little change.
+- FGL: PM +37.6% (about 1.61 vs 1.17), high +38.5% (about 1.62, new high, was +35.9%), $186k (was $20k). HOT, row 1, the only DAY-2 RUNNER; Thu +122.6% on $200.6M, 6 spike days. Kept running since 1:22 and sits at its high, but volume is still only moderate. Most of the gap from Thursday is likely Friday's session (it was about 0.90 at 4:08 AM PT Friday).
+- ELPW: PM +12.1% (about 0.87), high +19.3% (about 0.93, unchanged), $123k. Watch row 76, 5 spike days. Slipped from +15.9% at 1:22; about 6% off the high.
+
+Thin movers (ignore unless volume picks up): SPWR +46.1% (high +63.8%, $92k, about 11% off the high), NAUT +2.1% ($88k), IREG +1026% ($57k) and ONDG +1679% ($9k, new) are almost certainly reverse splits or data issues, CABO +21.5% ($4k), IVVD +9.4% ($33k), DOGZ +7.8% ($1k). Large red prints on small volume (NXAT -55.1%, CIRC -25.1%, VRAX -26.3%, TRUG -25.4%, WHLR -24.2%, UFG -22.8%, CODX -22.1%, HUBC -21.5%) are unchanged in character from 1:22; likely Friday moves or splits, unverified.
+
+Other HOT names: BIAF -12.4% ($12k), GDHG -11.2% ($12k), INLF -11.1% ($33k), HUBC -21.5% ($7k); none meaningful.
+
+What changed since 1:22 AM PT:
+- New movers: POAS (from flat to +74.7% on $9.0M), NIVF (spike to +11.6% then -27.0% on $360k). WFF's volume jumped from $508k to $9.15M on a second spike.
+- Kept running: LAES (+5.4% to +9.9%, $8.85M), FGL (+29.1% to +37.6%, new high, $186k), POAS.
+- Faded: TWG (+54.8% to +39.3%, high unchanged), WFF (new high +22.9%, back to +4.7%), LICN (+2.3% to -8.9%), ELPW (+15.9% to +12.1%). MSTX weaker (-10.7% to -16.0%).
+
+Fades from the premarket high (price terms): NIVF about 35% ($360k), JEM about 20% ($5.0M, high was below the Thu close), TWG about 18% ($14.27M), WFF about 15% ($9.15M), LICN about 13% ($397k), SPWR about 11% (thin), MSTX about 7%, ELPW about 6%. Holding near highs: POAS about 1%, LAES about 1%, FGL under 1%. The pattern holds for the two earliest spikes (TWG, WFF): both faded hard on real volume; the three names near their highs (POAS, LAES, FGL) still have about 2.5 hours to the open.
+
+Calendar: Mon Dec 7, normal session, regular open 6:30 AM PT. No open Rule A position recorded for this morning. Today's scorecard line for the 12/03 list will be unreliable (no Friday night list).
+
+Where to look, not a buy signal.
