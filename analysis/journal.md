@@ -1045,3 +1045,32 @@ Qualifying Rule A signal: YES, live.
 No-trade: 15 rows (late, faded too far, price under $0.50, AH $ volume). No near misses.
 
 Running count: 2 of 30 live signals (YMAT +0.88R, NTH +2.51R).
+
+## 2026-12-07 1:22 AM PT premarket
+
+Run: triggered 1:22 AM PT (15f4ad2); runner-watch-bot committed the morning list (2026-12-07_0122_morning.csv, 01bf82f) within about 20 seconds. First morning check today. Checked against the newest night list, 2026-12-03_1324_night.csv (121 names, data from Thu Dec 3). Data delayed 15 minutes, so this covers only about the first 7 minutes of premarket.
+
+Stale-list caveat: the Fri Dec 4 night list did not run (usage limit, see the Dec 4 evening entry) and was not backfilled, so the scanner measured PM % against the Thu Dec 3 close. Every PM % below includes Friday's full session plus today's premarket; it is not a move from Friday's close. Friday closes are not in the repo, so moves "since Friday" cannot be separated out here. Big red numbers on the leveraged ETFs and many small caps are probably mostly Friday moves.
+
+Data note: 69 of 121 names have premarket rows; 5 have $100k+, and all 5 are $500k+. Fewer rows than the 94 to 106 seen on the Dec 3 and Dec 4 early checks.
+
+Meaningful movers ($500k+):
+- TWG: PM +54.8% (about 3.39 vs 2.19 Thu close), PM high +69.9% (about 3.72), PM $ volume $3.18M, the largest by far and the only big green mover. Night tier: MOVER, row 23; Thu -43.8% after Wed +146.8%, 4 spike days, serial runner, biggest 20d spike +196%, down 100% (rounded) from 1y high, AH -6.4%. Not tagged DAY-2 RUNNER (that tag was from Thursday's data). Already about 9% in price off its premarket high. Friday premarket it faded from +14.2% to -6.8% by 4:08 AM PT; how much of today's +54.8% came Friday versus this morning is unknown.
+- LAES: PM +5.4% (about 3.72 vs 3.53), high +7.6% (about 3.80), $628k. HOT, row 3; Thu +17.3% on $642.9M (rel vol 9.9), 3 spike days, 36% off 1y high (not a down-80% name). Quiet green, about 2% off the high.
+- JEM: PM -35.6% (about 1.30 vs 2.02), high -16.3% (about 1.69), $530k. HOT, row 11; Thu -93.7%, 2 spike days, down 99% from 1y high. Never near Thursday's close; about 23% in price off its premarket high already. The -93.7% Thursday row (possible reverse split or data issue) is still unverified, so JEM % figures may not compare cleanly.
+- MSTX: PM -10.7%, high -10.0%, $516k. HOT, row 4; leveraged single-stock ETF, tracks its underlying, not runner dynamics. NBIL -25.7% and NBIG -25.4% (both under $20k) and SMCX -13.6% (no volume yet) are the same group; their drops are likely mostly Friday.
+- WFF: PM +1.9% (about 1.07 vs 1.05), high +13.3% (about 1.19), $508k. Watch tier, row 38; Thu +5.0%, 8 spike days, serial runner, down 100% from 1y high, AH -3.8%. Spiked to +13% and gave nearly all of it back, about 10% in price off the high.
+
+Moderate ($100k to $500k): none.
+
+Last night's (Thursday's) HOT names: FGL, the only DAY-2 RUNNER (row 1; Thu +122.6% on $200.6M, 6 spike days), PM +29.1% (about 1.51), high +35.9% (about 1.59), but only $20k, so thin; it had faded to about 0.90 by 4:08 AM PT Friday, so most of this gap is Friday's session or later. BTQ -6.9% ($60k), LICN +2.3% ($57k), QTEX -3.1% ($16k), RGTX -14.0% ($5k), BIAF -18.7% (under $1k); GDHG, HUBC, INLF no rows yet. Other MOVERs: NBIL, NBIG covered above; SMX -17.2% ($5k), GP -13.9%, CABO +18.2% (both under $1k); TDIC, SDEV, PDSB, STEM, HUTG, EMAT, LVWR no meaningful volume.
+
+Thin movers (ignore unless volume picks up): SPWR +47.4% (high +63.8%, about 3.42 vs 2.32, $16k, watch row 30), ELPW +15.9% (high +19.3%, $11k, 5 spike days), HIHO +7.7% (high +13.2%, $5k), CABO +18.2% ($0k). IREG shows +1060% (about 9.58 vs 0.83) on $2k: almost certainly a reverse split or data issue, not a real move. Large red prints on near-zero volume (NXAT -53.5%, CIRC -27.0%, VRAX -26.9%, TRUG -25.4%, CODX -22.7%, WHLR -20.5%) may also be Friday moves or splits; unverified.
+
+Fades from the premarket high (price terms): JEM about 23% (on $530k), WFF about 10% (on $508k), SPWR about 10% (thin), TWG about 9% (on $3.18M), HIHO about 5% (thin), FGL about 5% (thin), LAES about 2%. Seven minutes in, the two real spikes (TWG, WFF) are already off their highs; WFF has given back almost the whole spike.
+
+What changed since an earlier check: none, this is the first morning check today.
+
+Calendar: Mon Dec 7, normal session, regular open 6:30 AM PT. Rule A: Friday's NTH signal was logged as covered Fri 4:59 PM PT (weekend case), so no open Rule A position is recorded for this morning. Because the Friday night list is missing, today's scorecard line for the 12/03 list will be unreliable (noted Dec 5).
+
+Where to look, not a buy signal.
