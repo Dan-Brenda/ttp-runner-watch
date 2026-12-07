@@ -1,8 +1,6 @@
-**Premarket check, Fri Dec 04, 04:08 AM PT** (list from the last night run)
-- JEM $2.020 close, PM +1.5%, PM high +46.0%, PM $13939k, 2 spike days
-- VESI $0.876 close, PM -0.7%, PM high +26.7%, PM $1445k, 5 spike days
-- SXTP $3.745 close, PM +10.0%, PM high +20.2%, PM $278k, 2 spike days
-Moving on thin volume (ignore unless volume picks up): DWTX +10% on $6k
+**Premarket check, Mon Dec 07, 01:22 AM PT** (list from the last night run)
+- TWG $2.190 close, PM +54.8%, PM high +69.9%, PM $3175k, 4 spike days
+Moving on thin volume (ignore unless volume picks up): FGL +29% on $20k, SPWR +47% on $16k, ELPW +16% on $11k, IREG +1060% on $2k, CABO +18% on $0k
 
 Data delayed 15 min. Regular open 6:30 AM PT.
 
