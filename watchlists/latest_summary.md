@@ -1,11 +1,17 @@
-**Premarket check, Mon Dec 07, 04:08 AM PT** (list from the last night run)
-- TWG $2.190 close, PM +39.3%, PM high +69.9%, PM $14266k, 4 spike days
-- WFF $1.050 close, PM +4.7%, PM high +22.9%, PM $9149k, 8 spike days
-- POAS $1.580 close, PM +74.7%, PM high +76.6%, PM $9021k, 4 spike days
-- FGL $1.170 close, PM +37.6%, PM high +38.5%, PM $186k, 6 spike days
-- ELPW $0.777 close, PM +12.1%, PM high +19.3%, PM $123k, 5 spike days
-Moving on thin volume (ignore unless volume picks up): SPWR +46% on $92k, IREG +1026% on $57k, ONDG +1679% on $9k, CABO +22% on $4k
+**Night list, Mon Dec 07, 01:23 PM PT**: 129 names, 7 HOT, 17 MOVER (data 2026-12-07)
 
-Data delayed 15 min. Regular open 6:30 AM PT.
+Scorecard for the 2026-12-03 list (ran +50% at some point today): HOT 0/12 (all-time 2/70), MOVER 1/13 (all-time 9/186), WATCH 7/96 (all-time 23/758). Biggest: CIFG high +4122% / close +4088%, ONDG high +1640% / close +1530%, IREG high +980% / close +864%. Backtest expects about 1 in 21 HOT and 1 in 30 MOVER.
+
+**After-hours spikes (check Rule A):**
+- ABTS $1.640, today -10.6%, AH +39.0%, rel vol 3.1x, 2 spike days
+
+**HOT (volume 2x+ and $1M+ today, ~37x odds of a +50% day):**
+- WFF $1.160, today +62.2%, rel vol 66.1x, 8 spike days, AH +2.2% (down 80%+ from 1y high, serial runner)
+- POAS $2.090, today +43.2%, rel vol 6.8x, 4 spike days, AH +0.5% (down 80%+ from 1y high, serial runner)
+- YMAT $4.160, today -7.1%, rel vol 6.6x, 8 spike days, AH -0.2% (down 80%+ from 1y high, serial runner)
+- TWG $2.230, today +31.2%, rel vol 4.5x, 4 spike days, AH +0.4% (down 80%+ from 1y high, serial runner)
+- XTND $2.450, today +33.2%, rel vol 3.5x, 2 spike days, AH -0.8% (down 80%+ from 1y high)
+- ABTS $1.640, today -10.6%, rel vol 3.1x, 2 spike days, AH +39.0% (down 80%+ from 1y high, AH SPIKE: check Rule A)
+- LAES $3.720, today +10.4%, rel vol 2.1x, 4 spike days, AH +0.0% (serial runner)
 
 _Where to look, not a buy signal. Rule A rules and earnings check still apply._
