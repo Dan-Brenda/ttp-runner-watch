@@ -1115,3 +1115,17 @@ Fades from the premarket high (price terms): NIVF about 35% ($360k), JEM about 2
 Calendar: Mon Dec 7, normal session, regular open 6:30 AM PT. No open Rule A position recorded for this morning. Today's scorecard line for the 12/03 list will be unreliable (no Friday night list).
 
 Where to look, not a buy signal.
+
+## 2026-12-07 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (63d6988); rule-a-logger-bot committed b913283 at 7:26 AM PT. The bot only added 2026-12-07 to morning_done in rule_a_state.json; signals.csv, late_surge.csv were unchanged.
+
+Results filled in this morning: none. No Rule A position was open over the weekend: Friday's only live signal, NTH, was already logged as covered Fri Dec 4 4:59 PM PT @ 12.80 (+2.51R, +$85.39 at $40 risk, about +$42.70 at $20) in the backfilled Friday evening log. No shadow rows from Fri Dec 4. Late-surge (not counted): no new rows since Dec 2. Sympathy: sympathy.csv still does not exist.
+
+Live-only running stats (forward test from Nov 23):
+- Signals: 2 of 30. Win rate 100% (2 of 2). Mean R +1.69. Worst trade: YMAT +0.88R. Total +3.38R, +$118.50 at $40 risk (about +$59.25 at $20).
+- Trades: YMAT (Dec 3) +0.875R, +$33.11; NTH (Dec 4) +2.508R, +$85.39.
+- Caveat on NTH: newly listed de-SPAC, very unlikely to have been borrowable at TTP, and the cover was a Friday 4:59 PM PT weekend-case exit rather than the normal next-morning 7:00 AM PT cover. Without NTH the live record is 1 trade, +0.88R.
+- Compared with the plan set in advance (realistic +0.10 to +0.20R per trade, backtest +0.33R; after 30: below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed): 2 signals is far too small a sample to judge. Nothing alarming; no live stop-outs.
+
+For reference only (not counted): pre-log 3 trades, all covered, total +7.22R. Shadow 4 closed (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R), total -1.71R, mean -0.43R; unchanged.
