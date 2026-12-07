@@ -1129,3 +1129,34 @@ Live-only running stats (forward test from Nov 23):
 - Compared with the plan set in advance (realistic +0.10 to +0.20R per trade, backtest +0.33R; after 30: below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed): 2 signals is far too small a sample to judge. Nothing alarming; no live stop-outs.
 
 For reference only (not counted): pre-log 3 trades, all covered, total +7.22R. Shadow 4 closed (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R), total -1.71R, mean -0.43R; unchanged.
+
+## 2026-12-07 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (24582af); runner-watch-bot committed the list at 1:23 PM PT (965d483), about 80 seconds. File: watchlists/2026-12-07_1323_night.csv, 129 names (7 HOT, 17 MOVER, 105 WATCH), data 2026-12-07. Previous lists compared: 2026-12-03_1324_night.csv (Thu) and 2026-12-02_1324_night.csv (Wed). There is no Friday Dec 4 night list.
+
+Scorecard, Thu Dec 3 list scored on Mon Dec 7 (+50% intraday high counts as a hit):
+- Caveat: with no Friday list, these percentages run from the Thursday close to Monday, so they span two sessions (Friday and today).
+- HOT 0/12 today; all-time 2/70 (about 1 in 35; backtest about 1 in 21, about 3.3 expected). Every Dec 3 HOT name closed red except LAES (high +12.7%, close +5.4%); JEM was worst (close -43.1%). 70 scored HOT names now clears 50, so the tier is past the small-sample stage, but it is running below the backtest rate.
+- MOVER 1/13 today (TWG, high +54.3%, close +1.8%); all-time 9/186 (about 1 in 21; backtest about 1 in 30), ahead of expectation.
+- WATCH 7/96 today; all-time 23/758 (3.0%). Hits: CIFG (high +4122%, close +4088%), ONDG (+1640% / +1530%), IREG (+980% / +864%), WFF (+170.5% / +10.5%), POAS (+81.0% / +32.3%), SPWR (+77.2% / +54.3%), STAK (+72.5% / -20.4%). CIFG, ONDG and IREG moves of that size are almost certainly reverse splits or data issues (the morning journal flagged IREG and ONDG as such), so the true WATCH count is likely 4 of 96.
+- Three of tonight's HOT names (WFF, POAS, TWG) were scorecard hits from the Dec 3 list, all from below the HOT tier.
+
+HOT names tonight:
+- WFF $1.16, +62.2%, rel vol 66.1x (the highest on the list), $186.6M traded vs a $2.6M average, 8 spike days in 60, about 100% below its 1y high, AH +2.2%. Was WATCH on Dec 2 and Dec 3; ran +170% intraday from Thursday's close before settling.
+- POAS $2.09, +43.2%, rel vol 6.8x, $103.3M traded, 4 spike days, biggest 20d spike +522%, down 98% from 1y high, AH +0.5%. MOVER on Dec 2 (-23.8%), WATCH on Dec 3; premarket it was near its high at about +75%, so it gave back much of that in the session.
+- YMAT $4.16, -7.1%, rel vol 6.6x, $10.3M traded, 8 spike days, down 97% from 1y high, AH -0.2%. It was $0.70 on the Dec 2 list, so a reverse split is likely (unverified). It is the same ticker as the Dec 3 live Rule A trade (+0.88R).
+- TWG $2.23, +31.2%, rel vol 4.5x, $53.2M traded, 4 spike days, biggest 20d spike +196%, about 100% below its 1y high, AH +0.4%. HOT on Dec 2 (+146.8%), MOVER on Dec 3 (-43.8%), HOT again: its third straight night on the list, alternating spike and crash.
+- XTND $2.45, +33.2%, rel vol 3.5x, $16.8M traded, 2 spike days, down 86% from 1y high, AH -0.8%. WATCH the prior two nights ($1.67, then $1.83); a steady climb, now a volume day.
+- ABTS $1.64, -10.6%, rel vol 3.1x, $4.2M traded, 2 spike days, down 99% from 1y high, AH +39.0% (about $2.28 at the time of the scan). New to the list. See the AH note below.
+- LAES $3.72, +10.4%, rel vol 2.1x, $235.8M traded (largest dollar volume on the list), 4 spike days, only 32% off its 1y high (the only HOT name not down 80%+), AH 0.0%. HOT for the third night in a row ($3.01, $3.53, $3.72); a slow grind higher rather than a spike.
+- Common traits: 6 of 7 HOT names are down 80%+ from the 1y high, 4 are tagged serial runner. None show shortable or easy to borrow at Alpaca; only 4 names on the whole list do (NAUT, QSI, TGEN, MRKR), so TTP locate availability stays the deciding check for any short idea.
+
+AH SPIKE (check Rule A): ABTS, AH +39.0% on a red regular session (-10.6%). The Rule A entry window closed at 1:15 PM PT, so this list cannot decide it; the 5:25 PM PT logger run decides whether ABTS qualified. Other AH moves of note: LABT -14.6% (MOVER, +23.0% today), RAYA +10.1% (MOVER, +22.6% today, on only $1.4M traded).
+
+Repeats and day-2:
+- 113 of 129 names were also on the Dec 2 or Dec 3 list; the WATCH universe is mostly the same serial-runner pool each night.
+- HOT repeats: LAES (HOT all three nights), TWG (HOT, MOVER, HOT), WFF, POAS, XTND (all moved up from WATCH), YMAT (WATCH Dec 2). ABTS is the only new HOT name.
+- MOVER repeats from the Dec 3 list: CABO, NBIL, NBIG, SMX (SMX is a MOVER for the third night running), plus FGL, which dropped from HOT (Dec 3, +122.6%) to MOVER tonight at -54.3%, a full round trip from Thursday's spike. GOVX (MOVER Dec 2, +43.5%) is back as a MOVER at -51.1%. NBIL, NBIG, SMCX, OKLL are leveraged single-stock ETFs, so their moves track an underlying.
+- DAY-2 RUNNER: none tagged tonight.
+
+Where to look, not a buy signal. Rule A rules and earnings check still apply.
