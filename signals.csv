@@ -131,7 +131,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-07,live,RAYA,no trade,"late (18 min after the close); faded too far (+1.6%, need +10%)",2026-12-07 13:18,0.5802,,,,0.571,1.6,1417007,18,,,,,
 2026-12-07,live,BFLR,no trade,late (20 min after the close); price under $0.50,2026-12-07 13:20,0.0133,,,,0.0067,98.5,2281240,20,,,,,
 2026-12-07,live,JYD,no trade,"late (20 min after the close); faded too far (-14.2%, need +10%); AH $ volume $187k < $250k; price under $0.50",2026-12-07 13:20,0.3951,,,,0.4603,-14.2,187363,20,,,,,
-2026-12-07,shadow,ABTS,open,late (26 min after the close),2026-12-07 13:26,1.9,2.375,84,40.0,1.64,15.9,5859341,26,,,,,unknown
+2026-12-07,shadow,ABTS,covered,late (26 min after the close),2026-12-07 13:26,1.9,2.375,84,40.0,1.64,15.9,5859341,26,2026-12-08 07:01,1.11,1.616,62.33,unknown
 2026-12-07,live,ZCMD,no trade,late (27 min after the close); price under $0.50,2026-12-07 13:27,0.059,,,,0.0507,16.4,1720153,27,,,,,
 2026-12-07,live,MTEN,no trade,"late (30 min after the close); faded too far (-1.7%, need +10%)",2026-12-07 13:30,1.1302,,,,1.15,-1.7,265738,30,,,,,
 2026-12-07,live,FGL,no trade,late (41 min after the close),2026-12-07 13:41,1.1799,,,,0.8826,33.7,2004443,41,,,,,
