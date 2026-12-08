@@ -1160,3 +1160,28 @@ Repeats and day-2:
 - DAY-2 RUNNER: none tagged tonight.
 
 Where to look, not a buy signal. Rule A rules and earnings check still apply.
+
+## 2026-12-07 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (4c21492); rule-a-logger-bot committed at 5:26 PM PT (f7d3d5e). 2026-12-07 added to evening_done. 12 new signals.csv rows (11 live, 1 shadow) and 1 late_surge.csv row. sympathy.csv still does not exist.
+
+Qualifying Rule A signal: NO. None of the 11 live candidates met all filters, so nothing to cover tomorrow at 7:00 AM PT.
+
+Shadow (not counted): ABTS (Abits Group), first candle 1:26 PM PT at $1.90, 15.9% above the 1:00 PM close of $1.64, AH $ volume $5.86M, stop $2.375, 84 shares at $40 risk (42 at $20). Status open; ATM flag unknown. It failed only the time filter (26 min after the close, 11 min past the 1:15 PM PT cutoff). This is the AH spike flagged on tonight's 1:22 PM PT night list (AH +39%).
+- Catalyst check before the 7:00 AM PT Dec 8 cover: Abits Group announced on Dec 3 a 1-for-22 share consolidation that took effect at the open today, Mon Dec 7. Same ticker (ABTS), new CUSIP G6S34K121, fractional shares rounded up to the next whole share, stated purpose the Nasdaq $1 minimum bid rule. So the split already happened before the signal; nothing takes effect between the signal and the cover. Today's $1.64 close and the AH prints are on the post-split basis; if any data source mixes pre-split and post-split prices, the shadow result could be off.
+- Earnings: none found before the cover (last reported: H1 2026 results in October). Trading halt: none found. SPAC merger or ticker change: none.
+- No news found for today's AH move itself. The "jumped 48% after hours" headline in search results is from April 2026 (FY2025 results), not today.
+
+No-trade candidates (11 live): RAYA, BFLR, JYD, ZCMD, MTEN, FGL, LNKS, WBUY, EDBL, FFAI, PLAG.
+- Every one was late (first qualifying candle 18 to 135 min after the close). Also: faded too far 6, price under $0.50 6, AH $ volume under $250k 2.
+- Failed only the time filter: FGL (1:41 PM PT, $1.18, +33.7% above the $0.88 close, $2.0M AH $ volume), 26 min past the cutoff; not a small margin.
+- Closest on time: RAYA at 1:18 PM PT (3 min past the cutoff), but it was only +1.6% above the close (needs +10%), so it fails two filters.
+- Near misses (one filter, small margin): none.
+
+Late-surge (watch only, not counted): RAYA, 12:30 PM price $0.4918, 1:00 PM close $0.571 (+16.1% surge into the close), entry 1:18 PM PT at $0.5802 (+18.0% above the 12:30 price), AH $ volume $1.42M, stop $0.7253, price 1 min later $0.59. Status open. Search turned up no news for RAYA today.
+
+Sympathy (watch only): no file, no rows.
+
+Running count: 2 of 30 live signals, unchanged (YMAT +0.88R, NTH +2.51R). 89 live rows since Nov 23, 87 no-trade. Across all live rows: late 73, faded too far 44, price under $0.50 34, AH $ volume under $250k 16.
+
+Sources: [financialcontent, ABTS share consolidation Dec 3 2026](https://www.financialcontent.com/article/accwirecq-2026-12-3-abits-group-announces-share-consolidation); [Finviz, same release](https://finviz.com/news/429881/abits-group-announces-share-consolidation); [Tiger/Benzinga, April 2026 AH jump](https://www-web.itiger.com/news/2631060605).
