@@ -1185,3 +1185,31 @@ Sympathy (watch only): no file, no rows.
 Running count: 2 of 30 live signals, unchanged (YMAT +0.88R, NTH +2.51R). 89 live rows since Nov 23, 87 no-trade. Across all live rows: late 73, faded too far 44, price under $0.50 34, AH $ volume under $250k 16.
 
 Sources: [financialcontent, ABTS share consolidation Dec 3 2026](https://www.financialcontent.com/article/accwirecq-2026-12-3-abits-group-announces-share-consolidation); [Finviz, same release](https://finviz.com/news/429881/abits-group-announces-share-consolidation); [Tiger/Benzinga, April 2026 AH jump](https://www-web.itiger.com/news/2631060605).
+
+## 2026-12-08 1:22 AM PT premarket
+
+Run: triggered 1:22 AM PT (c7cc6c7); runner-watch-bot committed the morning list (2026-12-08_0122_morning.csv, 9c9b106) within about 20 seconds. First morning check today. Checked against the newest night list, 2026-12-07_1323_night.csv (129 names, data from Mon Dec 7), so PM % is measured from Monday's close. Data delayed 15 minutes, so this covers only about the first 7 minutes of premarket.
+
+Data note: 65 of 129 names have premarket rows; 5 have $100k+, 2 have $500k+.
+
+Meaningful movers ($500k+):
+- TWG: PM +37.7% (about 3.07 vs 2.23 Mon close), PM high +48.9% (about 3.32), $2.48M, the largest. HOT, row 4; Mon +31.2% on $53.2M (rel vol 4.5), 4 spike days, serial runner, biggest 20d spike +196%, about 100% below its 1y high, AH +0.4%. Not tagged DAY-2 RUNNER on last night's list, but this is a second straight up move after Monday's HOT day (list history: HOT Dec 2 +146.8%, MOVER Dec 3 -43.8%, HOT Dec 7). About 7.5% in price off its premarket high already. Same setup as yesterday morning: Mon 1:22 AM it was +54.8% and had faded to +39.3% (about 18% off the high) by 4:08 AM, then still closed +31.2%.
+- LGHL: PM +42.9% (about 1.02 vs 0.714), high +68.1% (about 1.20), $1.37M. Watch tier, row 110 (near the bottom); Mon -14.8% on only $111k (rel vol 0.0), 6 spike days, serial runner, biggest 20d spike +67%, about 100% below its 1y high. A fresh spike from a quiet name, not a continuation. Already about 15% in price off its premarket high, the largest fade among real movers. Catalyst not checked in this run.
+
+Moderate ($100k to $500k):
+- WFF: PM -9.5% (about 1.05 vs 1.16), high +2.6% (about 1.19), $476k, close to the meaningful line. HOT, row 1; Mon +62.2% on $186.6M (rel vol 66.1, the biggest volume day on the list), 8 spike days, serial runner, AH +2.2%. Opened slightly green and slid about 12% in price off the premarket high; the day after the spike is red so far.
+- MSTX: PM 0.0%, high +1.1%, $385k. Watch tier, row 30; leveraged single-stock ETF, tracks its underlying.
+- LAES: PM +1.1% (about 3.76), high +2.4% (about 3.81), $261k. HOT, row 7; Mon +10.4% on $235.8M, 4 spike days, only 32% off its 1y high. Quiet, about 1% off the high, continuing the slow grind (HOT three nights running).
+
+Other HOT names: POAS (row 2, Mon +43.2%) PM +9.1%, high +10.0%, $26k; YMAT (row 3) +5.3%, high +7.7%, $71k; ABTS (row 6) -26.2% (about 1.21 vs 1.64 close), high -23.8%, only $9k; XTND -1.6% ($1k). All thin. ABTS context: Monday's AH spike was logged as a Rule A shadow (entry $1.90, stop $2.375, cover 7:00 AM PT today); its thin premarket prints sit well below both the close and the shadow entry.
+MOVERs: NBIL +9.8% ($86k) and NBIG +10.1% ($4k), leveraged ETFs, rebounding after Monday's -15.6% and -16.0%; CRWG +11.3% ($1k); FGL +7.6% ($26k) after Monday's -54.3%; OKLL +6.5% ($10k); EVRL +7.2% ($8k); RAYA -8.9% ($16k), giving back Monday's +10.1% AH move; STAK -3.9%, FISN -3.4%, GOVX -6.4%, EHGO -1.1%, SKYA +4.1%, all under $20k. LABT, CABO, SMCX, SMX no rows yet.
+
+Thin movers (ignore unless volume picks up): STEM +25.0% (high +27.7%, $11k, row 39, Mon -28.7%), RCT +16.3% (high +22.5%, $8k, row 118, no Monday volume), BIAF +12.6% ($3k), DWTX +11.0% (under $1k), JEM +3.5% ($71k).
+
+Fades from the premarket high (price terms): LGHL about 15% (on $1.37M), WFF about 12% (on $476k), TWG about 7.5% (on $2.48M), RCT about 5% (thin), QXL and ABTS about 3% (thin), YMAT about 2%, LAES and MSTX about 1%. Seven minutes in, all three real spikes or tests (LGHL, TWG, WFF) are already off their highs; the pattern of early spikes fading holds again.
+
+What changed since an earlier check: none, this is the first morning check today.
+
+Calendar: Tue Dec 8, normal session, regular open 6:30 AM PT. Rule A: Monday's evening log had no qualifying live signal, so no live cover this morning; the ABTS shadow cover is at 7:00 AM PT.
+
+Where to look, not a buy signal.
