@@ -1213,3 +1213,43 @@ What changed since an earlier check: none, this is the first morning check today
 Calendar: Tue Dec 8, normal session, regular open 6:30 AM PT. Rule A: Monday's evening log had no qualifying live signal, so no live cover this morning; the ABTS shadow cover is at 7:00 AM PT.
 
 Where to look, not a buy signal.
+
+## 2026-12-08 4:07 AM PT premarket
+
+Run: triggered 4:08 AM PT (a7852fb); runner-watch-bot committed the morning list (2026-12-08_0407_morning.csv, 062c1ee) within about 20 seconds. Second morning check today; compared with the 1:22 AM PT check (2026-12-08_0122_morning.csv). Checked against the newest night list, 2026-12-07_1323_night.csv (129 names, Mon Dec 7 data), so PM % is from Monday's close. Data delayed 15 minutes, so this covers premarket to about 3:52 AM PT.
+
+Data note: 114 of 129 names now have premarket rows (65 at 1:22 AM); 21 have $100k+, 12 have $500k+ (2 at 1:22 AM). Prices below are derived from the close and the PM %; "off high" is in price terms.
+
+Meaningful movers ($500k+), by $ volume:
+- TWG: PM +33.6% (about 2.98 vs 2.23), high still +48.9% (about 3.32, set before 1:22 AM), $11.6M, by far the most active. HOT, row 4; Mon +31.2% on $53.2M, 4 spike days, serial runner. About 10% off its premarket high (7.5% at 1:22 AM). Holding most of the gap but drifting lower, no new high in nearly 3 hours.
+- LGHL: PM +22.5% (about 0.875 vs 0.714), high +68.1% (about 1.20, unchanged), $6.48M. Watch tier, row 110; Mon -14.8% on $111k, 6 spike days; last real spike Nov 24 (+41.7%, HOT). Now about 27% off the high (15% at 1:22 AM); gave back roughly two thirds of the gap's peak gain. Biggest fade among the early movers.
+- MSTX: PM +1.2%, $3.37M. Watch tier, row 30. Leveraged single-stock ETF; volume, not a runner move.
+- CIGL (new since 1:22 AM, no rows then): PM +1.3% (about 3.93 vs 3.88), high +69.3% (about 6.57), $3.16M. Watch tier, row 55; Mon -41.9% on $740k, 7 spike days, serial runner. Spiked and round-tripped almost all of it, about 40% off the high.
+- POAS: PM +1.4% (about 2.12 vs 2.09), high +28.2% (about 2.68, new; was +10.0% at 1:22 AM), $3.01M (was $26k). HOT, row 2; Mon +43.2% on $103.3M (rel vol 6.8), 4 spike days. Day 2 after the HOT day: spiked after 1:22 AM, then faded about 21% off the high back to roughly flat.
+- LAES: PM -0.3%, high +2.4% (unchanged), $2.70M. HOT, row 7. Flat; the slow grind paused.
+- WFF: PM -7.8% (about 1.07 vs 1.16), high +2.6% (unchanged), $2.54M. HOT, row 1; Mon +62.2% on $186.6M, 8 spike days. Day after the spike still red, about 10% off the early high; slightly better than -9.5% at 1:22 AM.
+- NBIL: PM +5.5%, high +10.5%, $1.33M. MOVER, row 17, leveraged ETF; rebound fading (was +9.8% at 1:22 AM).
+- HUBC (new): PM -7.8% (about 0.61 vs 0.661), high +58.8% (about 1.05), $1.22M. Watch tier, row 59; Mon -7.2% on $170k, 5 spike days (last HOT Dec 3). Spiked and fully reversed below Monday's close, about 42% off the high, the deepest fade on the list.
+- SMX (no rows at 1:22 AM): PM +12.8% (about 3.09 vs 2.74), high +26.6% (about 3.47), $799k. MOVER, row 24; Mon -21.0% on only $1.24M, 7 spike days; ran Dec 1 to Dec 3 (+53%, +12%, +34%, closing 4.66) and has since dropped to 2.74. About 11% off the high.
+- JEM: PM -4.3%, high +5.2%, $789k. Watch tier, row 29; was +3.5% at 1:22 AM, now red.
+- FGL: PM +17.8% (about 1.04 vs 0.883), high +40.5% (about 1.24; was +8.1% at 1:22 AM), $728k (was $26k). MOVER, row 22; Mon -54.3% after its Dec 3 DAY-2 RUNNER day (+122.6% on $200.6M). Bounce attempt that is about 16% off its high.
+- CRWG: PM +6.9%, high +11.3%, $664k. MOVER, row 15; was +11.3% at 1:22 AM, slipping.
+
+Moderate ($100k to $500k): QXL -8.2% ($282k), YMAT -3.1% (high +7.7%, $242k; HOT row 3, was +5.3% at 1:22 AM, now red and 10% off the high), BTQ +1.6% ($183k), EVRL +4.5% (high +12.6%, $182k), SMCX +1.1% ($169k), VWAV -15.3% ($151k, about 16% off a flat high), MEDS +0.8% ($132k), QTEX -4.2% ($112k).
+
+Other HOT names: XTND +2.0% ($88k, thin). ABTS -26.2% (about 1.21), high -23.8%, $85k (was $9k); still below both Monday's 1.64 close and the Rule A shadow entry of $1.90 (stop $2.375, shadow cover 7:00 AM PT).
+
+Thin movers (ignore unless volume picks up): STEM +24.1% ($73k, was +25.0%), AMBR +12.7% ($6k), GP +3.3% with high +20.7% ($7k), RCT +1.2% (was +16.3% at 1:22 AM, high +22.5%, $14k).
+
+DAY-2 RUNNER: none tagged on last night's list. Second-day names after Monday HOT days: TWG (holding +33.6%), POAS (spiked to +28% then flat), WFF (red), XTND (flat, thin). FGL is on its third session after a DAY-2 RUNNER tag (Dec 3).
+
+What changed since 1:22 AM PT:
+- New movers: CIGL, HUBC, SMX (no meaningful rows at 1:22 AM), plus POAS and FGL, which went from thin to $700k+ with new, higher premarket highs.
+- Faded from the high: LGHL (15% off the high to 27%), TWG (7.5% to 10%), and every new spike (CIGL 40%, HUBC 42%, POAS 21%, FGL 16%, SMX 11%). RCT gave back its thin +16% move; YMAT and JEM turned red.
+- Kept running: none. No name set a new premarket high and held near it; the closest are NBIL, CRWG and LAES, all within about 5% of their highs but on small moves.
+
+Fades: 7 of the 7 names that spiked 25%+ intraday premarket (TWG, LGHL, CIGL, POAS, HUBC, SMX, FGL) are now 10% to 42% off their premarket highs; two (CIGL, HUBC) are back at or below Monday's close. Spikes fading remains the dominant pattern this morning.
+
+Calendar: Tue Dec 8, normal session, regular open 6:30 AM PT. Rule A: no live cover this morning; ABTS shadow cover at 7:00 AM PT.
+
+Where to look, not a buy signal.
