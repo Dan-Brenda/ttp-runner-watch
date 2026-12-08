@@ -1273,3 +1273,38 @@ For reference only (not counted):
 - Shadow: 5 closed (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R, ABTS +1.62R). Total -0.10R, mean -0.02R, -$10.72 at $40 risk.
 - Late-surge: 1 closed (RAYA +0.006R, -$1.50).
 - Pre-log: 3 trades, all covered, total +7.22R; unchanged.
+
+## 2026-12-08 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (30a9022); runner-watch-bot committed 4f62959 at 1:23 PM PT. List: 130 names, 9 HOT, 12 MOVER, 1 after-hours spike (data 2026-12-08). Market session today: yes (Tue Dec 8, normal session).
+
+Scorecard, Dec 7 night list scored on today's session (ran +50% at some point):
+- HOT 1 of 7: TWG (high +59.2%, close +28.7%). Misses: WFF (high -81.9%, close -83.6%), POAS (high +19.6%), YMAT (high +12.0%), XTND (high +9.4%), ABTS (high -23.2%), LAES (high -3.8%).
+- MOVER 3 of 17: RAYA (high +83.9%, close +76.0%), SMX (high +65.3%, close +20.4%), STAK (high +59.1%, close -29.6%). All three had low rel vol on Dec 7 (0.1x to 1.3x) and 5 to 8 spike days.
+- WATCH 1 of 105: SPWR (high +61.7%, close +47.5%).
+- All-time: HOT 3 of 77 (about 1 in 26), MOVER 12 of 203 (about 1 in 17), WATCH 24 of 863 (about 1 in 36). Backtest expects about 1 in 21 HOT and 1 in 30 MOVER. HOT is running slightly below the backtest and MOVER well above it. With only 77 scored HOT names (and 3 hits) the sample is still small; one or two hits either way moves the HOT rate a lot.
+
+Tonight's HOT names (9):
+- STAK $1.43, -29.6% today, rel vol 8.8x (highest tonight), $52.4M traded, 9 spike days, 88% off 1y high, AH +0.7%. Ran +59% intraday today then gave it all back and closed red; on all three recent night lists.
+- TWG $2.87, +28.7%, rel vol 2.3x, $42.6M, 5 spike days, biggest 20d spike +196%, at the bottom of its 1y range (-100%), AH -1.0%. Second straight HOT night; today's HOT hit.
+- SMX $3.30, +20.4%, rel vol 2.0x, $26.4M, 7 spike days, -100% off 1y high, AH +4.5% (largest AH move among HOT). Today's MOVER hit, now upgraded to HOT.
+- CHGA $1.25, +7.8%, rel vol 4.2x, $19.5M, 2 spike days, biggest 20d spike +119%, 96% off 1y high, AH -2.4%. New: not on Dec 7 or Dec 3 lists.
+- LGHL $0.778, +9.0%, rel vol 3.3x, $11.0M, 6 spike days, -100% off 1y high, AH -0.3%. Sub-$1.
+- VEEA $3.68, -48.8%, rel vol 2.1x, $7.7M, 10 spike days (most tonight), 78% off 1y high, AH +2.3%. New: not on Dec 7 or Dec 3 lists; today was a collapse day, not a run.
+- TROO $1.60, +28.0%, rel vol 3.2x, $4.0M, 2 spike days, 70% off 1y high (the only HOT name not in the 78%+ group besides VEEA), AH flat.
+- STEM $0.84, -25.0%, rel vol 2.4x, $1.9M, 3 spike days, 96% off 1y high, AH flat. Sub-$1.
+- HUBC $0.551, -16.7%, rel vol 3.2x, $1.6M, 5 spike days, -100% off 1y high, AH -1.0%. Sub-$1.
+- Pattern: 7 of 9 are 78%+ off their 1y high and 5 are tagged serial runners. 4 of 9 closed red today (STAK, VEEA, STEM, HUBC), i.e. HOT on volume from a selloff. AH moves are small (-2.4% to +4.5%); no HOT name is spiking after hours. The scanner shows shortable = no and easy_to_borrow = no for every HOT name (Alpaca borrow data, not TTP's).
+
+After-hours spike, check Rule A:
+- LABT $3.11, -9.1% today, AH +26.7%, rel vol 2.0x, 5 spike days, -100% off 1y high, serial runner; Alpaca shortable = no. It was a Dec 7 MOVER (today: open -10.8%, high +6.6%, close -9.1%). The Rule A entry window closed at 1:15 PM PT, so this spike came after it; the 5:25 PM PT logger run decides whether anything qualified.
+
+MOVER names (12): LAES (-21.2%, $161M traded, the most liquid name on the list), RAYA (+76.0%, today's MOVER hit, now 98% off 1y high), BTQ (-13.5%), JEM (-54.5%, AH +8.9%, the largest AH move among non-tagged names), USDE (+16.7%), IVVD (-10.7%), PDSB (-12.1%, 8 spike days), SKYA (+21.1%), POAS (+15.3%, AH -6.6%), QXL (-29.4%), GOVX (-18.5%), WETO (+11.7%). JEM and BYAH-style names have appeared in the Rule A shadow log before (JEM shadow -1.10R).
+
+Repeats and DAY-2 runners:
+- 123 of 130 names were also on the Dec 7 night list and 102 were on all three (Dec 3, Dec 7, Dec 8); the list is mostly a stable universe of low-priced serial runners.
+- HOT names on all three lists: STAK, LGHL, HUBC, STEM, TWG, SMX. TROO and LABT were on Dec 7 but not Dec 3. New tonight among HOT: CHGA and VEEA.
+- Dec 7 hits that return tonight: TWG (HOT again), SMX (MOVER to HOT), STAK (MOVER to HOT), RAYA (MOVER again). SPWR is not on tonight's list.
+- No names carry a DAY-2 RUNNER tag tonight.
+
+Where to look, not a buy signal. Rule A rules and earnings check still apply.
