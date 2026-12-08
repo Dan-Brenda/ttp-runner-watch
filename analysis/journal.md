@@ -1253,3 +1253,23 @@ Fades: 7 of the 7 names that spiked 25%+ intraday premarket (TWG, LGHL, CIGL, PO
 Calendar: Tue Dec 8, normal session, regular open 6:30 AM PT. Rule A: no live cover this morning; ABTS shadow cover at 7:00 AM PT.
 
 Where to look, not a buy signal.
+
+## 2026-12-08 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (f1fd470); rule-a-logger-bot committed 9ec2b4f at 7:25 AM PT, within about 20 seconds. The bot filled in the ABTS shadow row in signals.csv and the RAYA row in late_surge.csv, and added 2026-12-08 to morning_done in rule_a_state.json.
+
+Results filled in this morning (none counted toward the 30-signal forward test):
+- ABTS (shadow, Dec 7, not counted; shadowed because the signal came 26 min after the close): short 84 @ 1.90 (1:26 PM PT), stop 2.375. Covered Tue Dec 8 7:01 AM PT @ 1.11. +1.616R, +$62.33 at $40 risk (about +$31.17 at $20). ATM status unknown. Matches the premarket read (ABTS trading about 1.21, below Monday's 1.64 close and the 1.90 entry).
+- RAYA (late-surge, Dec 7, watch-only, not counted): entry 0.5802 (1:18 PM PT), 18.0% above the 12:30 price, stop 0.7253. Covered Tue Dec 8 7:00 AM PT @ 0.5678. +0.006R, -$1.50 logged (essentially flat; costs turned a tiny gain into a small loss), about -$0.75 at $20. RAYA did not qualify for live Rule A (+1.6% vs the 1 PM close, needed +10%, and 18 min after the close).
+- Live: no live Rule A signal from Mon Dec 7 (all 11 live rows were no trade), so nothing to fill in. Sympathy: sympathy.csv still does not exist.
+
+Live-only running stats (forward test from Nov 23), unchanged:
+- Signals: 2 of 30. Win rate 100% (2 of 2). Mean R +1.69. Worst trade: YMAT +0.88R. Total +3.38R, +$118.50 at $40 risk (about +$59.25 at $20).
+- Trades: YMAT (Dec 3) +0.875R, +$33.11; NTH (Dec 4) +2.508R, +$85.39. NTH caveat stands (newly listed de-SPAC, likely not borrowable at TTP, Friday 4:59 PM PT weekend-case exit); without it, 1 trade, +0.88R.
+- Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed. At 2 of 30 the sample is far too small to judge. Nothing alarming: no live stop-outs.
+- Pace: 2 live signals in 11 trading days since Nov 23 (about 1 per 5.5 days). At that rate 30 signals would take roughly 150 more trading days; most rejections are "late" (after the 1:15 PM PT window) or "faded too far".
+
+For reference only (not counted):
+- Shadow: 5 closed (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R, ABTS +1.62R). Total -0.10R, mean -0.02R, -$10.72 at $40 risk.
+- Late-surge: 1 closed (RAYA +0.006R, -$1.50).
+- Pre-log: 3 trades, all covered, total +7.22R; unchanged.
