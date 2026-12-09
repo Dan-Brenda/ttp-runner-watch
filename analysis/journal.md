@@ -1308,3 +1308,26 @@ Repeats and DAY-2 runners:
 - No names carry a DAY-2 RUNNER tag tonight.
 
 Where to look, not a buy signal. Rule A rules and earnings check still apply.
+
+## 2026-12-08 5:25 PM PT Rule A evening log
+
+Run: the bot had already logged tonight at 5:21 PM PT (e1a3154, rule-a-logger-bot). My trigger (3817e3f, 5:25 PM PT) got no new bot commit within 8 minutes; rule_a_state.json already lists 2026-12-08 in evening_done, so the run finished with nothing new. Results below come from the 5:21 PM PT commit.
+
+Live Rule A signal: none. All 6 live candidates were no trade, so nothing to trade tonight.
+
+Shadow (looser 1:30 PM PT / +5% rule, watch only, not traded or counted):
+- NTH: would short 36 sh @ 4.35 at 1:18 PM PT (18 sh at $20 risk), stop 5.4375, cover Wed Dec 9 7:00 AM PT. 27.9% above the 3.40 close, $3.18M after-hours $ volume. Failed the live rule only on time (18 min after the close, 3 min past the 1:15 PM PT cutoff). ATM in place: unknown.
+- Pre-cover check (WebSearch): NTH is Nth Cycle Holdings, the newly listed de-SPAC (business combination and domestication closed around Dec 2 per its 8-K). Found no earnings date, reverse split, ticker change or trading halt scheduled before the Dec 9 7:00 AM PT cover. Same borrow caveat as the Dec 4 live NTH trade: newly listed de-SPAC, likely hard to borrow at TTP.
+
+No-trade candidates (6 live rows):
+- Reasons: late (after 1:15 PM PT) 6 of 6; faded too far (under +10% vs the close) 4 (LABT, RAYA, FRSX, DAIC); price under $0.50 1 (ZBAO).
+- Near misses: OMSW failed only the time filter (1:21 PM PT, 6 min late; +22.4% vs close, $2.81M AH $ volume, $1.885). LABT failed two filters by small margins (1:19 PM PT, 4 min late; +9.3% vs the +10% needed). LABT was the after-hours spike flagged on tonight's night list.
+- RAYA, FRSX, DAIC, ZBAO missed by wide margins (RAYA -8.1% vs close; FRSX/DAIC 151 to 184 min late; ZBAO $0.15).
+
+Watch only (not traded or counted):
+- Late-surge: RAYA open, entry 0.9237 at 1:19 PM PT (11.3% above the 12:30 price, $5.35M AH $ volume), stop 1.1546, cover Wed Dec 9 7:00 AM PT. Pre-cover check: Erayak Power Solution; its 1-for-10 reverse split took effect Apr 20, 2026; found nothing new scheduled (no earnings, split, ticker change or halt) before the cover. DRMA no trade (8.0% above the 12:30 price, $119k AH $ volume, under $0.50).
+- Sympathy: sympathy.csv does not exist; nothing logged.
+
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. Pace about 1 live signal per 6 trading days since Nov 23; "late" remains the dominant rejection.
+
+Sources: https://www.sec.gov/Archives/edgar/data/2102713/000119312526491060/nth-20261202.htm ; https://in.investing.com/news/stock-market-news/nth-cycle-holdings-completes-domestication-and-amends-charter-documents-93CH-5747204 ; https://www.barchart.com/story/news/4223282/erayak-power-solution-group-inc-announces-1-for-10-reverse-stock-split-effective-april-20-2026
