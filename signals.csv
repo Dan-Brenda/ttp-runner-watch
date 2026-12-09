@@ -140,7 +140,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-07,live,EDBL,no trade,"late (80 min after the close); faded too far (+7.1%, need +10%); AH $ volume $99k < $250k",2026-12-07 14:20,2.73,,,,2.55,7.1,99119,80,,,,,
 2026-12-07,live,FFAI,no trade,late (130 min after the close); price under $0.50,2026-12-07 15:10,0.1078,,,,0.0957,12.6,1073722,130,,,,,
 2026-12-07,live,PLAG,no trade,"late (135 min after the close); faded too far (+2.4%, need +10%); price under $0.50",2026-12-07 15:15,0.3605,,,,0.352,2.4,564464,135,,,,,
-2026-12-08,shadow,NTH,open,late (18 min after the close),2026-12-08 13:18,4.35,5.4375,36,40.0,3.4,27.9,3184764,18,,,,,unknown
+2026-12-08,shadow,NTH,covered,late (18 min after the close),2026-12-08 13:18,4.35,5.4375,36,40.0,3.4,27.9,3184764,18,2026-12-09 07:00,3.025,1.162,43.54,unknown
 2026-12-08,live,LABT,no trade,"late (19 min after the close); faded too far (+9.3%, need +10%)",2026-12-08 13:19,3.4003,,,,3.11,9.3,2071910,19,,,,,
 2026-12-08,live,RAYA,no trade,"late (19 min after the close); faded too far (-8.1%, need +10%)",2026-12-08 13:19,0.9237,,,,1.005,-8.1,5349437,19,,,,,
 2026-12-08,live,OMSW,no trade,late (21 min after the close),2026-12-08 13:21,1.885,,,,1.54,22.4,2807050,21,,,,,
