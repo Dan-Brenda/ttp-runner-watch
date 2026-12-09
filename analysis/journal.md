@@ -1385,3 +1385,23 @@ Follow-ups from last night:
 - NTH (Rule A shadow, cover 7:00 AM PT) is not on the night list, so no premarket row here.
 
 No DAY-2 RUNNER tags on last night's list. Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-09 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (8a706f9); rule-a-logger-bot committed 879af94 at 7:25 AM PT, within about a minute. The bot filled in the NTH shadow row in signals.csv and the RAYA row in late_surge.csv, and added 2026-12-09 to morning_done in rule_a_state.json.
+
+Results filled in this morning (none counted toward the 30-signal forward test):
+- NTH (shadow, Dec 8, not counted; shadowed because the signal came 18 min after the close): short 36 @ 4.35 (1:18 PM PT), stop 5.4375. Covered Wed Dec 9 7:00 AM PT @ 3.025. +1.162R, +$43.54 at $40 risk (about +$21.77 at $20). ATM status unknown. Same borrow caveat as the Dec 4 live NTH trade (newly listed de-SPAC, likely hard to borrow at TTP).
+- RAYA (late-surge, Dec 8, watch-only, not counted): entry 0.9237 (1:19 PM PT), 11.3% above the 12:30 price, stop 1.1546. Covered Wed Dec 9 7:00 AM PT @ 0.9655, above the entry, so a loss. -0.265R, about -$10.60 at $40 risk (about -$5.30 at $20). The logged pnl_usd is -$1.50 with the shares column blank, the same placeholder value as the Dec 7 RAYA row, so the R figure is the one to use. Consistent with the 4:07 AM premarket read (RAYA about 1.03, above the watch entry).
+- Live: no live Rule A signal from Tue Dec 8 (all live rows were no trade: LABT and RAYA faded too far, OMSW and others late), so nothing to fill in. Sympathy: sympathy.csv still does not exist.
+
+Live-only running stats (forward test from Nov 23), unchanged:
+- Signals: 2 of 30. Win rate 100% (2 of 2). Mean R +1.69. Worst trade: YMAT +0.88R. Total +3.38R, +$118.50 at $40 risk (about +$59.25 at $20).
+- Trades: YMAT (Dec 3) +0.875R, +$33.11; NTH (Dec 4) +2.508R, +$85.39. NTH caveat stands; without it, 1 trade, +0.88R.
+- Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed. At 2 of 30 the sample is far too small to judge. Nothing alarming: no live stop-outs.
+- Pace: 2 live signals in 12 trading days since Nov 23 (about 1 per 6 days). "Late" (after the 1:15 PM PT window) and "faded too far" remain the main rejections.
+
+For reference only (not counted):
+- Shadow: 6 closed (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R, ABTS +1.62R, NTH +1.16R). Total +1.06R, mean +0.18R, +$32.82 at $40 risk. Three of the six were stop-outs at -1.10R; the three winners were all +1.16R or better.
+- Late-surge: 2 closed (RAYA Dec 7 +0.006R, RAYA Dec 8 -0.265R). Total -0.26R.
+- Pre-log: 3 trades, all covered, total +7.22R; unchanged.
