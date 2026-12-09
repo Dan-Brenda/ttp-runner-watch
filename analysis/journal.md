@@ -1428,7 +1428,7 @@ HOT names tonight, what stands out:
 
 AH SPIKE: no names carry the "AH SPIKE: check Rule A" tag tonight. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified.
 
-Repeats: 125 of tonight's 129 names were also on the Dec 8 list, and 124 on both Dec 8 and Dec 7, so the WATCH tier is mostly a standing list. Among HOT names, all but FAMI and FFTT were on both prior nights. New to HOT tonight vs last night: CODX (was WATCH), GDHG, QTEX, GMEX, MSTX, HUTG (were lower tiers). Repeats from last night's HOT: HUBC and TROO. PDSB moves up from MOVER.
+Repeats: 120 of tonight's 129 names were also on the Dec 8 list, and 114 on both Dec 8 and Dec 7, so the WATCH tier is mostly a standing list. Among HOT names, all but FAMI and FFTT were on both prior nights. New to HOT tonight vs last night: CODX (was WATCH), GDHG, QTEX, GMEX, MSTX, HUTG (were lower tiers). Repeats from last night's HOT: HUBC and TROO. PDSB moves up from MOVER.
 
 DAY-2 RUNNER: FAMI (+493.5% today, at its 1-year high). See the AH data caveat above.
 
