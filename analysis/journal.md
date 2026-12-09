@@ -1405,3 +1405,31 @@ For reference only (not counted):
 - Shadow: 6 closed (APUS -1.10R, SRTM +1.59R, JEM -1.10R, BYAH -1.10R, ABTS +1.62R, NTH +1.16R). Total +1.06R, mean +0.18R, +$32.82 at $40 risk. Three of the six were stop-outs at -1.10R; the three winners were all +1.16R or better.
 - Late-surge: 2 closed (RAYA Dec 7 +0.006R, RAYA Dec 8 -0.265R). Total -0.26R.
 - Pre-log: 3 trades, all covered, total +7.22R; unchanged.
+
+## 2026-12-09 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (6ed554b); runner-watch-bot committed 926bb64 at 1:23 PM PT, within about a minute. 129 names: 11 HOT, 16 MOVER, the rest WATCH (data 2026-12-09). The summary file prints 10 HOT names; HUTG is the 11th, in the CSV only.
+
+Scorecard (Dec 8 night list, scored on today's session; "ran" = high +50% or more):
+- HOT 1 of 9: HUBC (open +49.8%, high +166.7%, close +22.0%). The other 8 HOT names did not get there; best were TROO (high +30.6%, close +24.4%) and STEM (high +29.8%). TWG was the weakest (close -27.5%).
+- MOVER 0 of 12. Best highs: GOVX +36.0%, PDSB +31.9%, JEM +26.0%.
+- WATCH 1 of 109: CODX (open +133.0%, high +148.7%, close +18.3%). It was WATCH last night at rel vol 0.3x, so the tiers did not flag it.
+- All-time: HOT 4 of 86 (4.7%, about 1 in 21.5), right on the backtest's 1 in 21. MOVER 12 of 215 (5.6%, about 1 in 18), better than the backtest's 1 in 30. WATCH 25 of 972 (about 1 in 39). HOT is now past 50 scored names, but at 86 the sample is still modest: one hit more or less moves the rate by about a point.
+- Both of today's runners (HUBC, CODX) gave back most of the move by the close, so for Rule A purposes the high-to-close fade was large on both.
+
+HOT names tonight, what stands out:
+- CODX $1.36, +18.3%, rel vol 150.6x, $93.8M traded vs $1.75M average, 3 spike days, down 80%+ from 1-year high, AH -10.3%. Yesterday's +149% runner, now HOT on extreme volume; already fading after hours.
+- HUBC $0.6725, +22.0%, rel vol 61.2x, $42.9M traded, 5 spike days, serial runner, down 80%+, AH -13.7%. Yesterday's HOT hit; also fading after hours.
+- GDHG $2.05, -19.6%, rel vol 36.8x, 3 spike days, biggest 20-day spike +1504%, down 80%+, AH +2.0%. High volume on a down day; it has fallen on all three recent lists (3.24, 2.55, 2.05).
+- FAMI $2.25, +493.5%, rel vol 7.7x, $605M traded, at its 1-year high (0% off), DAY-2 RUNNER. The AH reading of -72.5% would put it near $0.62, about where it was before today's move; that looks like a quote or data problem rather than a real after-hours move. Worth checking on a chart before trusting it.
+- FFTT $3.91, +4.3%, rel vol 7.2x, 5 spike days, serial runner, down 93% from 1-year high. Flat AH.
+- QTEX, PDSB, TROO, GMEX, MSTX, HUTG: rel vol 2.0x to 2.8x, the low end of HOT. PDSB has 7 spike days in 60. TROO is +24.4% today after +28.0% yesterday (two up days in a row, HOT both nights). MSTX is the most liquid name on the list ($68M average daily dollar volume).
+- 7 of 11 HOT names are down 80%+ from the 1-year high; 5 are serial runners. None are shortable or easy to borrow per the scanner's flags.
+
+AH SPIKE: no names carry the "AH SPIKE: check Rule A" tag tonight. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified.
+
+Repeats: 125 of tonight's 129 names were also on the Dec 8 list, and 124 on both Dec 8 and Dec 7, so the WATCH tier is mostly a standing list. Among HOT names, all but FAMI and FFTT were on both prior nights. New to HOT tonight vs last night: CODX (was WATCH), GDHG, QTEX, GMEX, MSTX, HUTG (were lower tiers). Repeats from last night's HOT: HUBC and TROO. PDSB moves up from MOVER.
+
+DAY-2 RUNNER: FAMI (+493.5% today, at its 1-year high). See the AH data caveat above.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
