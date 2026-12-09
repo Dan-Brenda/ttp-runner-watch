@@ -1331,3 +1331,24 @@ Watch only (not traded or counted):
 Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. Pace about 1 live signal per 6 trading days since Nov 23; "late" remains the dominant rejection.
 
 Sources: https://www.sec.gov/Archives/edgar/data/2102713/000119312526491060/nth-20261202.htm ; https://in.investing.com/news/stock-market-news/nth-cycle-holdings-completes-domestication-and-amends-charter-documents-93CH-5747204 ; https://www.barchart.com/story/news/4223282/erayak-power-solution-group-inc-announces-1-for-10-reverse-stock-split-effective-april-20-2026
+
+## 2026-12-09 1:22 AM PT premarket
+
+Run: trigger 31e0e44 (1:22 AM PT), bot commit 4eb64ff (1:22 AM PT, 2026-12-09_0122_morning.csv). First morning check today; no earlier run to compare. List checked: Dec 8 night list (130 names, 58 with premarket rows). Data delayed 15 min; very early session, so volumes are small for most names.
+
+Moving premarket with real volume:
+- GDHG: PM +68.2% (about 4.29 vs the 2.55 close), PM high +100.0% (about 5.10), $2.50M PM $ volume, the only name over $500k. On last night's list it was untagged watch tier (only "down 80%+ from 1y high"): Dec 8 close -21.3%, rel vol 0.2x, $166k traded vs a $12.1M average, 3 spike days, biggest 20-day spike +1504%. Not a DAY-2 RUNNER. It was HOT on earlier night lists and has a history of premarket moves logged here.
+- JEM: PM +29.4% (about 0.676 vs 0.5227), PM high +45.0% (about 0.758), $339k, between thin and meaningful. Last night: MOVER (Dec 8 -54.5%, AH +8.9%), 2 spike days, biggest 20-day spike +830%, sub-$1. Not a DAY-2 RUNNER. Prior Rule A shadow JEM was -1.10R.
+
+Thin moves (under $100k, unreliable): STAK +11.9% (high +13.3%, $15k; HOT last night, 9 spike days, serial runner); SMX +7.1% (high +11.8%, $33k; HOT, 7 spike days); DDC +5.6% ($6k); MSTX +3.9% ($67k). Down on small volume: RAYA -11.9% ($5k), ABTS -8.4% ($9k), AIXI -7.3% ($5k), QXL -6.4% ($35k). LAES -3.4% on $180k is the only other name over $100k.
+
+Other HOT names from last night: TWG -3.8% ($42k), STEM flat ($12k), LGHL flat ($4k), CHGA -3.2% ($3k); TROO, HUBC, VEEA no meaningful premarket volume.
+
+Fades from the premarket high: both real movers are already off their highs. GDHG is about 16% below its +100% high (now +68%); JEM about 11% below its +45% high (now +29%). No other name is 5+ points off its PM high.
+
+Follow-ups from last night:
+- LABT (AH +26.7% spike flagged last night): PM -0.3% on $2k, so the after-hours spike is gone.
+- RAYA late-surge watch (entry 0.9237, cover 7:00 AM PT): PM about 0.885, below the watch entry, on only $5k.
+- NTH (Rule A shadow, cover 7:00 AM PT) is not on the night list, so no premarket row here.
+
+No DAY-2 RUNNER tags on last night's list. Where to look, not a buy signal; Rule A rules and earnings check still apply.
