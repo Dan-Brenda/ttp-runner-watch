@@ -1352,3 +1352,36 @@ Follow-ups from last night:
 - NTH (Rule A shadow, cover 7:00 AM PT) is not on the night list, so no premarket row here.
 
 No DAY-2 RUNNER tags on last night's list. Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-09 4:07 AM PT premarket
+
+Run: trigger f3dff1c (4:07 AM PT), bot commit d23bf47 (2026-12-09_0407_morning.csv). Compared with the 1:22 AM PT check (2026-12-09_0122_morning.csv). List checked: Dec 8 night list (130 names, 102 with premarket rows now vs 58 at 1:22). Data delayed 15 min; regular open 6:30 AM PT.
+
+Moving premarket with meaningful volume ($500k+):
+- GDHG: PM +79.2% (about 4.57 vs the 2.55 close), PM high +100.0% (about 5.10, unchanged since 1:22), $18.53M PM $ volume (was $2.50M). Rank 68 of 130 on last night's list, untagged watch tier: Dec 8 close -21.3%, rel vol 0.2x, 3 spike days, biggest 20-day spike +1504%. Not a DAY-2 RUNNER. By far the heaviest premarket volume on the list.
+- GMEX: new since 1:22 (was flat, no volume). PM +2.1% (about 1.49 vs 1.46), PM high +30.9% (about 1.91), $1.77M. Rank 82, watch tier, serial runner, 4 spike days, Dec 8 close -12.0%. Not a DAY-2 RUNNER. Spiked and gave back almost all of it.
+- JEM: PM +20.6% (about 0.630 vs 0.5227), PM high +45.0% (about 0.758, unchanged), $1.72M (was $339k). Rank 13, MOVER (Dec 8 -54.5%, AH +8.9%), 2 spike days, biggest 20-day spike +830%, sub-$1. Not a DAY-2 RUNNER. Lower than at 1:22 (+29.4%) on much more volume.
+- LAES: PM -4.4% (high -2.4%), $1.16M. Rank 10, MOVER (Dec 8 -21.2%), serial runner. Down, not running.
+- MSTX: PM +3.9% (high +7.4%), $857k. CRWG PM -5.6%, $597k. Both rank in the watch tier and as far as I know are leveraged single-stock ETFs, so their moves track the underlying rather than a runner pattern.
+
+Between thin and meaningful ($100k to $500k):
+- WETO: new since 1:22 (no row then). PM +7.2% (high +18.8%), $485k. Rank 21, MOVER (Dec 8 +11.7%), serial runner, 6 spike days.
+- STAK: PM +3.5% (high +15.4%), $346k. Rank 1, HOT (rel vol 8.8x, Dec 8 -29.6%), serial runner, 9 spike days. Was +11.9% at 1:22.
+- TWG: PM -11.1% (high -2.1%), $258k. Rank 7, HOT (Dec 8 +28.7%), serial runner. Giving back part of Monday's gain.
+- QXL -6.4% (high +2.3%, $225k; rank 19 MOVER). SMX +8.5% (high +15.1%, $208k; rank 9 HOT, 7 spike days; was +7.1%). RAYA +2.5% ($166k; rank 11 MOVER; was -11.9% on $5k). GOVX +11.5% (high +17.2%, $137k; rank 20 MOVER, 5 spike days; was +3.3% on $1k). NBIL -6.0% ($436k), NBIG -4.9% ($198k), QPUX -5.4% ($137k), BTQ -1.9% ($109k): down moves, no runner tags beyond "down 80%+".
+
+Thin (under $100k, unreliable): INHD +12.1% (high +16.5%, $5k); DDC +7.9% ($21k); EVRL +4.5% ($45k); LGHL +4.4% ($31k; HOT); PARA -11.9% ($40k).
+
+What changed since 1:22 AM PT:
+- New movers: GMEX (+30.9% spike, now nearly flat, $1.77M) and WETO (+18.8% high, $485k). GOVX woke up (+11.5% from +3.3%).
+- Kept running: GDHG, higher (+68% to +79%) with volume up about 7x, but still below the +100% high set before 1:22. SMX edged up (+7.1% to +8.5%, new high +15.1%). RAYA flipped from -11.9% to +2.5% with real volume.
+- Faded: JEM (+29.4% to +20.6% on 5x the volume). STAK (+11.9% to +3.5% after a new +15.4% high). TWG (-3.8% to -11.1%).
+
+Fades from the premarket high (now vs PM high, price terms): GMEX about 22% below; JEM about 17%; GDHG about 10%; STAK about 10%; WETO about 10%; TWG about 9%; QXL about 9%; SMX about 6%; GOVX about 5%. Every name that spiked 15%+ premarket is now at least 5% off its high; GMEX is the clearest spike-and-fade so far.
+
+Follow-ups from last night:
+- RAYA late-surge watch (entry 0.9237, cover 7:00 AM PT): PM about 1.03, now above the watch entry, on $166k.
+- LABT (AH +26.7% spike flagged last night): PM -1.6% (high +5.8%) on $27k; the after-hours spike is still gone.
+- NTH (Rule A shadow, cover 7:00 AM PT) is not on the night list, so no premarket row here.
+
+No DAY-2 RUNNER tags on last night's list. Where to look, not a buy signal; Rule A rules and earnings check still apply.
