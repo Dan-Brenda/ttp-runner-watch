@@ -1433,3 +1433,28 @@ Repeats: 120 of tonight's 129 names were also on the Dec 8 list, and 114 on both
 DAY-2 RUNNER: FAMI (+493.5% today, at its 1-year high). See the AH data caveat above.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-09 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (49b6106); rule-a-logger-bot committed 34df9ce at 5:26 PM PT, within about a minute. rule_a_state.json now lists 2026-12-09 in evening_done.
+
+Live Rule A signal: none. All 14 live candidates were no trade, so nothing to trade tonight.
+
+Shadow: no shadow row tonight. No signal of any kind, so no pre-cover check (earnings, SPAC close, ticker change, reverse split, halt) was needed.
+
+No-trade candidates (14 live rows):
+- Reasons (a row can have several): faded too far (under +10% vs the close) 11; late (after 1:15 PM PT) 9; AH $ volume under $250k 6; price under $0.50 5 (DCX, DBGI, SXTC, DRMA, NIVF, all sub-$0.20 except NIVF $0.35).
+- Near misses (failed one filter only):
+  - TGHL: 1:06 PM PT, $0.6209, +19.2% vs the 0.5207 close; failed only on AH $ volume, $236k vs $250k (about 6% short).
+  - BRLT: 1:11 PM PT, $1.25, +12.6% vs the 1.11 close; failed only on AH $ volume, $204k vs $250k (about 19% short).
+  - TOPP failed only the time filter but by a wide margin (1:21 PM PT would be 6 min late; it came at 2:21 PM PT, 81 min after the close; +25.3% vs close, $5.42M AH $ volume, $0.5371). Not a near miss on the rule, but the only candidate with strong volume and a full +20% premium.
+- FAMI (the day's +493% runner) logged at 1:00 PM PT at 1.9615, -12.8% vs the 2.25 close, with $0 AH $ volume. Together with the night list's -72.5% AH reading, this looks like a data problem for FAMI after hours rather than a real reading; treat its row with caution.
+- GDHG and SNOA had $1.08M and $4.74M AH $ volume but were both late (16 and 22 min) and only +4% vs the close.
+
+Watch only (not traded or counted):
+- Late-surge: FAMI no trade (AH $ volume $0k < $250k; 75.8% surge from the 12:30 price of 1.28, entry would have been 1.9615 at 1:00 PM PT). Same data caveat as above.
+- Late-surge carryover: RAYA (Dec 8) covered 7:00 AM PT today at 0.9655, -0.265R, -$1.50.
+- Shadow carryover: NTH (Dec 8) covered 7:00 AM PT today at 3.025 vs 4.35 entry, +1.162R, +$43.54 on 36 sh. Shadow, not counted.
+- Sympathy: sympathy.csv does not exist; nothing logged.
+
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. Fourth straight evening with no live signal (Dec 7, 8, 9 plus Dec 5 weekend gap). Tonight the main blockers were fade below +10% and AH $ volume rather than lateness alone.
