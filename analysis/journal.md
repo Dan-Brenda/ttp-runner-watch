@@ -1447,7 +1447,7 @@ No-trade candidates (14 live rows):
 - Near misses (failed one filter only):
   - TGHL: 1:06 PM PT, $0.6209, +19.2% vs the 0.5207 close; failed only on AH $ volume, $236k vs $250k (about 6% short).
   - BRLT: 1:11 PM PT, $1.25, +12.6% vs the 1.11 close; failed only on AH $ volume, $204k vs $250k (about 19% short).
-  - TOPP failed only the time filter but by a wide margin (1:21 PM PT would be 6 min late; it came at 2:21 PM PT, 81 min after the close; +25.3% vs close, $5.42M AH $ volume, $0.5371). Not a near miss on the rule, but the only candidate with strong volume and a full +20% premium.
+  - TOPP failed only the time filter but by a wide margin (2:21 PM PT, 81 min after the close; +25.3% vs close, $5.42M AH $ volume, $0.5371). Not a near miss on the rule, but the only candidate with strong volume and a full +20% premium.
 - FAMI (the day's +493% runner) logged at 1:00 PM PT at 1.9615, -12.8% vs the 2.25 close, with $0 AH $ volume. Together with the night list's -72.5% AH reading, this looks like a data problem for FAMI after hours rather than a real reading; treat its row with caution.
 - GDHG and SNOA had $1.08M and $4.74M AH $ volume but were both late (16 and 22 min) and only +4% vs the close.
 
@@ -1457,4 +1457,4 @@ Watch only (not traded or counted):
 - Shadow carryover: NTH (Dec 8) covered 7:00 AM PT today at 3.025 vs 4.35 entry, +1.162R, +$43.54 on 36 sh. Shadow, not counted.
 - Sympathy: sympathy.csv does not exist; nothing logged.
 
-Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. Fourth straight evening with no live signal (Dec 7, 8, 9 plus Dec 5 weekend gap). Tonight the main blockers were fade below +10% and AH $ volume rather than lateness alone.
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. Third straight trading evening with no live signal (Dec 7, 8, 9). Tonight the main blockers were fade below +10% and AH $ volume rather than lateness alone.
