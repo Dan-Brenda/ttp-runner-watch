@@ -1458,3 +1458,26 @@ Watch only (not traded or counted):
 - Sympathy: sympathy.csv does not exist; nothing logged.
 
 Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. Third straight trading evening with no live signal (Dec 7, 8, 9). Tonight the main blockers were fade below +10% and AH $ volume rather than lateness alone.
+
+## 2026-12-11 7:25 AM PT Rule A morning results
+
+Run: no trigger was needed. GitHub's own 7:25 AM PT schedule started the logger (run created 7:25 AM PT) and rule-a-logger-bot committed 3d83320 at 7:25 AM PT. Only rule_a_state.json changed: 2026-12-11 added to morning_done and weekly_done. As on Dec 4, the weekly stats text is not saved in the repo, so the weekly numbers below are computed from signals.csv.
+
+Results filled in this morning: none. No open rows existed in signals.csv or late_surge.csv. Sympathy: sympathy.csv still does not exist.
+
+Ops gap: the Thu Dec 10 evening log never ran. There are no 2026-12-10 rows in signals.csv or late_surge.csv, and 2026-12-10 is missing from evening_done. GitHub's Dec 10 evening cron fired late (runs started 11:12 PM and 11:41 PM PT), outside the workflow's 5 to 9 PM PT evening window, so both runs chose "skip"; no Claude trigger commit was made that evening either (the last one was Dec 9 5:25 PM PT). Also no Dec 10 morning journal entry; the bot's Dec 10 morning run (7:30 AM PT) had nothing to fill. So any Dec 10 Rule A signal, which would have covered at 7:00 AM PT today, is not in the log. To recover it, run the "Rule A Signal Log" workflow by hand (Actions, Run workflow) with mode evening and date 2026-12-10; the logger retries earlier due dates, so Monday's morning run would then fill in the 7:00 AM PT Dec 11 cover. This run could not start that backfill. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+Live-only running stats (forward test from Nov 23), unchanged:
+- Signals: 2 of 30. Win rate 100% (2 of 2). Mean R +1.69. Worst trade: YMAT +0.88R. Total +3.38R, +$118.50 at $40 risk (about +$59.25 at $20).
+- Trades: YMAT (Dec 3) +0.875R, +$33.11; NTH (Dec 4) +2.508R, +$85.39 (weekend case, covered Fri 4:59 PM PT; borrow caveat stands). Without NTH, 1 trade, +0.88R.
+- Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed. At 2 of 30 the sample is far too small to judge. Nothing alarming: no live stop-outs.
+- Pace: 2 live signals in 11 logged live evenings (Nov 23 to Dec 9; Nov 27 was watch-only and Dec 10 is missing). No live signal on any logged evening since Dec 4.
+
+Week of Dec 7 to Dec 11 (Friday summary):
+- Live: 31 rows over 3 logged signal days (Dec 7: 11, Dec 8: 6, Dec 9: 14); Dec 10 not logged; tonight (Fri Dec 11) still to come, and any signal would be a weekend case (cover 4:59 PM PT the same evening). 0 trades, 31 rejected. Rejection reasons (a row can have several): late 26, faded too far 22, price under $0.50 12, AH $ volume under $250k 8.
+- Single-filter misses: TGHL Dec 9 (AH $ volume $236k), BRLT Dec 9 (AH $ volume $204k), OMSW Dec 8 (21 min late), FGL Dec 7 (41 min late), TOPP Dec 9 (81 min late).
+- Shadow (looser rule, not counted): 2 closed, both covered at 7:00 AM PT. ABTS (Dec 7) @ 1.11 vs 1.90 entry, +1.616R, +$62.33 at $40 (about +$31.17 at $20). NTH (Dec 8) @ 3.025 vs 4.35 entry, +1.162R, +$43.54 at $40 (about +$21.77 at $20). Week +2.78R, +$105.87 at $40.
+- Late-surge (watch only, not counted): 2 closed, RAYA Dec 7 +0.006R and RAYA Dec 8 -0.265R (week -0.26R; logged pnl_usd is a -$1.50 placeholder on both); DRMA Dec 8 and FAMI Dec 9 no trade.
+- Ops: Dec 7, 8 and 9 evening and morning runs saved; Dec 10 evening missed (above); Dec 10 and Dec 11 mornings saved by GitHub's schedule.
+
+For reference only (not counted), cumulative and unchanged: shadow 6 closed, total +1.06R, mean +0.18R; late-surge 2 closed, total -0.26R; pre-log 3 trades, total +7.22R.
