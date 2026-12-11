@@ -1481,3 +1481,34 @@ Week of Dec 7 to Dec 11 (Friday summary):
 - Ops: Dec 7, 8 and 9 evening and morning runs saved; Dec 10 evening missed (above); Dec 10 and Dec 11 mornings saved by GitHub's schedule.
 
 For reference only (not counted), cumulative and unchanged: shadow 6 closed, total +1.06R, mean +0.18R; late-surge 2 closed, total -0.26R; pre-log 3 trades, total +7.22R.
+
+## 2026-12-11 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (08b25cf); runner-watch-bot committed 72ba922 at 1:24 PM PT, about two minutes later. 136 names: 14 HOT, 19 MOVER, the rest WATCH (data 2026-12-11). The summary file prints 10 HOT names; PDSB, ELOG, GIXI and MNTK are the other 4, in the CSV only.
+
+Gap: there is no Dec 10 night list in watchlists/ (no Dec 10 trigger was made), so the scorecard below grades the Dec 9 list against today's Dec 11 session. Prices are measured from the Dec 9 list price, so each move spans two sessions (Dec 10 and Dec 11), not one.
+
+Scorecard (Dec 9 night list, scored on Dec 11; "ran" = high +50% or more from the list price):
+- HOT 0 of 11. Best was FFTT (high +36.8%, close +34.0%). Big drops: FAMI -89.9% at the close (consistent with the AH quote that looked like a data problem on Dec 9 actually being real), HUBC -70.8%, CODX -44.5%. Yesterday's two runners (CODX, HUBC) both gave back far more than their Dec 8 gains.
+- MOVER 0 of 16. Best: FISN (high and close +30.4%), STAK (high +12.8%), CRE (high +13.0%). Most closed down 10% to 37%.
+- WATCH 3 of 102: CABO (high +170%, close +127%), ELPW (high +82%, close +27%), NCT (high +53%, close +48%). All three were WATCH on Dec 9 at rel vol near 0, so the tiers did not flag them; CABO and ELPW are HOT tonight.
+- All-time: HOT 4 of 97 (4.1%, about 1 in 24), a little below the backtest's 1 in 21. MOVER 12 of 231 (5.2%, about 1 in 19), still better than the backtest's 1 in 30. WATCH 28 of 1074 (about 1 in 38). HOT is past 50 scored names, but at 97 one hit more or less moves the rate by about a point. Second straight list where the +50% hits came mostly from WATCH rather than HOT (Dec 8 list: 1 HOT, 1 WATCH; Dec 9 list: 0 HOT, 3 WATCH).
+
+HOT names tonight, what stands out:
+- CABO $3.95, +168.7% today, rel vol 79.3x, $215.7M traded vs $1.66M average, 2 spike days, down 97% from 1-year high, AH +1.8%. DAY-2 RUNNER: it was on the Dec 9 list at $1.74 and is up about 127% from there. Holding its gain after hours so far.
+- GNLN $1.15, +137.1%, rel vol 48.6x, $117.3M traded, 2 spike days, down 95% from 1-year high, AH -2.6%. DAY-2 RUNNER, new to the list (not on Dec 8 or Dec 9).
+- YSXT $2.96, -11.4%, rel vol 26.4x, $189.9M traded vs $8.05M average, biggest 20-day spike +768%, down 80% from 1-year high, AH -3.4%. Heavy volume on a down day after a large recent spike; new to the list.
+- INDP $4.01, +2.8%, rel vol 15.6x, only 33% off its 1-year high (the least beaten-down HOT name besides ELOG). Flat AH. New to the list.
+- ELPW $1.04, +33.3%, rel vol 10.5x, 6 spike days, serial runner, essentially at -100% from its 1-year high (reverse-split history likely). AH -1.0%. Up from $0.818 on Dec 9.
+- CD (+10.1%, 9.5x) and XTND (+0.7%, 9.0x) both move up from MOVER on Dec 9; XTND is down 84% from its high. Both closed lower on Dec 11 vs the Dec 9 list price in the scorecard (CD -5.5%, XTND -3.2%) yet carry heavy volume.
+- NXL (-9.8%, 6.8x, AH +3.2%) and XHG (-11.7%, 6.5x, 5 spike days, biggest 20-day spike +230%, AH +1.6%) are down days with a small AH bounce.
+- QSI, PDSB, ELOG, GIXI, MNTK: rel vol 2.0x to 6.3x, the lower end of HOT. PDSB is on its third straight list (MOVER Dec 8, HOT Dec 9, HOT tonight) and is AH -11.8%. GIXI is AH +11.6%, the largest after-hours gain among HOT names. ELOG has 8 spike days in 60 and is only 8% off its 1-year high.
+- 8 of 14 HOT names are down 80%+ from the 1-year high; 4 are serial runners. None are shortable or easy to borrow per the scanner's flags.
+
+AH SPIKE: no names carry the "AH SPIKE: check Rule A" tag tonight. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified. Tonight is Friday, so any signal would be a weekend case (cover 4:59 PM PT the same evening per the existing plan).
+
+Repeats: 118 of tonight's 136 names were also on the Dec 9 list, and 113 on both Dec 8 and Dec 9, so the WATCH tier is still mostly a standing list. Among HOT names, 9 of 14 were on both prior lists (CABO, ELPW, CD, XTND, QSI, PDSB, ELOG, GIXI, MNTK); new tonight: GNLN, YSXT, INDP, NXL, XHG. Only PDSB repeats from the Dec 9 HOT tier. Dec 9 HOT names HUTG and MSTX drop to MOVER tonight; NBIL, NBIG and OMSW stay MOVER; VEEA (HOT Dec 8) is MOVER.
+
+DAY-2 RUNNER: CABO and GNLN. CABO was a Dec 9 WATCH name that ran today; GNLN came from off the list.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
