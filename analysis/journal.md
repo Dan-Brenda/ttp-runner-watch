@@ -1512,3 +1512,28 @@ Repeats: 118 of tonight's 136 names were also on the Dec 9 list, and 113 on both
 DAY-2 RUNNER: CABO and GNLN. CABO was a Dec 9 WATCH name that ran today; GNLN came from off the list.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-11 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (0f192d0); rule-a-logger-bot committed 9e9eb7c at 5:26 PM PT, within about a minute. rule_a_state.json now lists 2026-12-11 in evening_done. Friday, so any signal tonight would have covered at 4:59 PM PT this evening, before the weekend.
+
+Live Rule A signal: none. All 12 live candidates were no trade, so nothing to trade tonight. Every live candidate printed its first qualifying candle after 1:15 PM PT.
+
+Shadow (not counted): CLDI, 1:18 PM PT (18 min after the close, 3 min past the cutoff). Entry 0.7699, stop 0.9624, 207 sh at $40 risk (about 103 sh at $20), +14.9% vs the 0.67 close, $601k AH $ volume, ATM flag unknown. Covered 4:57 PM PT this evening (weekend rule) at 0.625, +0.687R, +$25.61 as logged. Pre-cover check (web search): found no earnings, SPAC merger, ticker or name change, reverse split taking effect, or trading halt for CLDI before the cover; its Q3 2026 results came out in November. The cover has already happened, so nothing is pending.
+
+No-trade candidates (12 live rows):
+- Reasons (a row can have several): late (after 1:15 PM PT) 12; faded too far (under +10% vs the close) 8; price under $0.50 7 (TYGO, JYD, GYGY, JTAI, OLOX, NXAT, UK); AH $ volume under $250k 2 (UONEK $242k, JTAI $248k).
+- Near misses: none on a single filter by a small margin among live rows. Closest:
+  - PBM: only 1 min late (1:16 PM PT) but also faded to +1.5% vs the close, so two failures.
+  - UONEK: +20.8% vs close at $0.93, but late (38 min) and AH $ volume $242k (about 3% short).
+  - NXL failed only the time filter, by a wide margin (3:23 PM PT, 143 min after the close; +23.5% vs close, $5.18M AH $ volume, $1.94). Not a near miss on the rule, but the strongest candidate by premium and volume.
+- NXAT (+20.4%, $3.21M) and UK (+30.7%, $2.04M) had strong premiums and volume but were very late and under $0.50.
+- The shadow CLDI is the real near miss of the evening: it failed only the time cutoff, by 3 minutes.
+
+Watch only (not traded or counted):
+- Late-surge: no rows for 2026-12-11 in late_surge.csv.
+- Sympathy: sympathy.csv does not exist; nothing logged.
+
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11). The Dec 10 evening is still missing: there are no 2026-12-10 rows in signals.csv and 2026-12-10 is still absent from evening_done, so the backfill noted this morning has not run yet. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+Sources: [Calidi Q3 2026 results (BioSpace)](https://biospace.com/press-releases/calidi-biotherapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights), [CLDI on Earnings Whispers](https://www.earningswhispers.com/article/CLDI/2611137645), [CLDI quote (Yahoo Finance)](https://finance.yahoo.com/quote/CLDI/?p=CLDI)
