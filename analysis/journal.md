@@ -1609,3 +1609,33 @@ Live-only running stats (forward test from Nov 23), unchanged:
 Ops: the Thu Dec 10 evening is still missing. There are no 2026-12-10 rows in signals.csv and 2026-12-10 is still absent from evening_done, so the manual backfill (Rule A Signal Log workflow, mode evening, date 2026-12-10) has not run. https://github.com/Dan-Brenda/ttp-runner-watch/actions
 
 For reference only (not counted), cumulative: shadow 7 closed, total +1.75R, mean +0.25R (CLDI Dec 11 +0.687R added since the Dec 11 morning entry); late-surge 2 closed, total -0.26R; pre-log 3 trades, total +7.22R.
+
+## 2026-12-14 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (e9997d6); runner-watch-bot committed fbd7029 at 1:25 PM PT, about three minutes later. 140 names: 12 HOT, 12 MOVER, the rest WATCH (data 2026-12-14). The summary file prints 10 HOT names; XTND and AUC are the other 2, in the CSV only.
+
+Scorecard (Dec 11 night list, scored on today's Dec 14 session; "ran" = high +50% or more from the list price):
+- HOT 1 of 14: GNLN (open +68.7%, high +113.9%, close +80.0%). Next best: INDP (high +30.6%, close +19.7%), NXL (high +22.9% but close -8.3%), QSI (high +22.0%, close +17.9%), YSXT (high +21.6%, close -26.0%). Weakest: ELPW (close -16.4%), XHG (close -17.6%), XTND (close -13.4%), GIXI (close -11.3%). Friday's DAY-2 RUNNER CABO only reached +11.1% and closed +3.0%.
+- MOVER 0 of 19. Best: XLAB (open +18.8%, high +41.6%, close +16.3%), CRWG (high +19.5%), TOPP (high +17.2%). Big drops at the close: LVWR -34.7%, BTQ -28.6%, MOBX -23.5%.
+- WATCH 0 of 102, though two came close: CNEY (high +49.3%, close +22.4%) and YMAT (high +40.6%). CHGA high +37.1%, TWG high +32.8% (opened +29.9%).
+- All-time: HOT 5 of 111 (4.5%, about 1 in 22), close to the backtest's 1 in 21. MOVER 12 of 250 (4.8%, about 1 in 21), still better than the backtest's 1 in 30. WATCH 28 of 1176 (about 1 in 42). HOT is past 50 scored names, but one hit more or less still moves its rate by about a point. First list since the Dec 8 list where the only +50% hit came from HOT rather than WATCH.
+
+HOT names tonight, what stands out:
+- GNLN $2.07, +80.0% today, rel vol 11.4x, $185.0M traded vs $8.1M average, 3 spike days, biggest 20-day spike +259%, down 92% from 1-year high, AH -8.2% (the largest AH drop among HOT names). Second straight large up day: $1.15 on the Dec 11 list (that day +137%), now $2.07.
+- SPRC $0.529, -23.3%, rel vol 33.8x (highest tonight), $23.2M traded vs $1.77M average, 4 spike days, serial runner, down 99% from 1-year high, AH -2.3%. Price sits just above $0.50. Was WATCH on both Dec 9 and Dec 11.
+- YMAT $2.19, +3.3%, rel vol 12.5x, $14.7M traded, 8 spike days, serial runner, down 98% from 1-year high, AH -2.3%. WATCH on Dec 11 (scored high +40.6% today), MOVER on Dec 9. It was the Dec 3 live Rule A trade.
+- XLAB $2.42, +16.3%, rel vol 5.5x, 8 spike days, serial runner, down 78% from 1-year high, AH -2.1%. Moves up from MOVER; today's best MOVER on the scorecard.
+- YSXT $2.19, -26.0%, rel vol 3.8x, $47.4M traded, biggest 20-day spike +768%, down 85% from 1-year high, flat AH. Second straight heavy down day (-11.4% Dec 11).
+- ELOG $2.67, +2.7%, rel vol 3.6x, 8 spike days, serial runner, only 6% off its 1-year high (the least beaten-down HOT name), flat AH.
+- BTQ $1.36, -28.6%, rel vol 3.5x, $29.5M traded, down 81% from 1-year high, AH +0.6% (the only HOT name green after hours). Moves up from MOVER.
+- INDP $4.80, +19.7%, rel vol 3.4x (down from 15.6x on Dec 11), 19% off its 1-year high, flat AH. HOT for the second night.
+- NXL (-8.3%, 3.3x, down 94% from high, AH -1.2%), QNC (+15.5%, 2.7x, down 61%, AH -4.0%), XTND (-13.4%, 2.4x, down 86%, flat AH) and AUC (-19.6%, 2.0x, $2.1M traded, down 50%, flat AH) are the lower end of HOT. AUC is new to the list.
+- 6 of 12 HOT names were up today and 6 down. 7 of 12 are down 80%+ from the 1-year high; 4 are serial runners. None of the HOT names are shortable or easy to borrow per the scanner's flags; NAUT (MOVER) is the only name tonight flagged shortable and easy to borrow.
+
+AH SPIKE: no names carry the "AH SPIKE: check Rule A" tag tonight. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified. Monday, so the normal hold rules apply (not a weekend case).
+
+Repeats: 128 of tonight's 140 names were also on the Dec 11 list, and 111 on both Dec 9 and Dec 11, so the WATCH tier is still mostly a standing list. Among HOT names, 7 of 12 were on both prior lists (SPRC, YMAT, XLAB, ELOG, BTQ, QNC, XTND); GNLN, YSXT, INDP and NXL were on Dec 11 only; AUC is new. Six stay HOT from Dec 11 (GNLN, YSXT, INDP, XTND, NXL, ELOG). Dec 11 HOT names that dropped: QSI and XHG to MOVER; CABO, CD, PDSB, MNTK, GIXI and ELPW to WATCH. MRAL and MOBX stay MOVER.
+
+DAY-2 RUNNER: no names carry the DAY-2 RUNNER tag tonight. By the numbers, GNLN is the one name that ran from the prior list (Friday DAY-2 RUNNER, then +80% today on 11.4x rel vol); CABO, Friday's other DAY-2 RUNNER, did not follow through.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
