@@ -1559,3 +1559,37 @@ Fades from the premarket high (now vs PM high, price terms): YSXT about 18%; GNL
 DAY-2 RUNNER check: GNLN is following through hard on volume; CABO is not (slightly red, little volume).
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-14 4:10 AM PT premarket
+
+Run: trigger 79ae406 (4:10 AM PT), bot commit b846d9a (4:10 AM PT, 2026-12-14_0410_morning.csv), within about a minute. List checked: Dec 11 (Friday) night list, 136 names, now 115 with premarket rows (66 at 1:22 AM PT). Moves are vs Friday's close. Data delayed 15 min; regular open 6:30 AM PT.
+
+Moving premarket with meaningful volume ($500k+):
+- GNLN: PM +62.6% (about 1.87 vs 1.15), PM high +89.6% (about 2.18, unchanged since 1:22), $30.37M PM $ volume, up from $3.51M at 1:22 and the heaviest on the list by far. Rank 2, HOT (rel vol 48.6x), Friday +137.1%, 2 spike days, down 95% from its 1-year high, DAY-2 RUNNER. Price is flat vs 1:22 (+62.5% then) and still about 14% below its PM high: heavy volume, holding the level, no new high.
+- YSXT: PM +33.8% (about 3.96 vs 2.96), PM high +80.7% (about 5.35, unchanged), $16.76M (was $2.70M). Rank 3, HOT (rel vol 26.4x), Friday -11.4%, 2 spike days, biggest 20-day spike +768%. Not a DAY-2 RUNNER. Faded from +48.0% at 1:22 to +33.8%; now about 26% below its PM high.
+- YMAT: PM +29.7% (about 2.75 vs 2.12), PM high +83.5% (about 3.89), $9.51M (was $34k). Rank 65, WATCH tier (serial runner, 8 spike days, down 98% from its 1-year high, Friday -26.6% on 0.3x rel vol). New real mover since 1:22: it was thin then (+25.0%, high +36.8%). It made a new PM high after 1:22 and has already given back about 29% of the price from that high. Note: YMAT was the Dec 3 live Rule A signal.
+- NXL: PM +25.5% (about 1.97 vs 1.57), PM high +77.7% (about 2.79, unchanged), $2.41M (was $333k, so now meaningful). Rank 8, HOT (rel vol 6.8x), Friday -9.8%, 2 spike days. Not a DAY-2 RUNNER. Faded from +57.3% at 1:22 to +25.5%; about 29% below its PM high, the largest fade among the real movers. This is Friday's strongest Rule A no-trade candidate (late AH move), and the after-hours plus early-premarket extension is now mostly unwinding.
+- LAES: PM +3.0% (high +4.5%), $1.46M. Rank 43, serial runner. Volume but no move.
+- CABO: PM -7.1% (high flat at 0.0%), $1.14M. Rank 1, HOT, DAY-2 RUNNER, Friday +168.7%. Weaker than at 1:22 (-5.6%) on more volume; no follow-through.
+- NBIL: PM +0.9% (high +3.7%), $691k. Rank 22, MOVER. No real move.
+
+Between thin and meaningful ($100k to $500k):
+- TWG: PM +26.1% (high +37.3%, unchanged), $266k (was $27k). Rank 133, serial runner, 6 spike days. Slipped from +31.3% at 1:22; about 8% below its PM high.
+- XHG: PM -12.9% (high -6.2%), $184k. Rank 9, HOT, Friday -11.7%. Down further from -6.4% at 1:22.
+- ELPW: PM -11.6% (high -5.9%), $115k. Rank 5, HOT, Friday +33.3%. Little changed from -10.2% at 1:22; giving back part of Friday's run.
+
+Thin (under $100k, unreliable): VESI +12.1% ($7k, rank 135, new since 1:22); SVRE +11.2% ($1k, rank 130, new); SLND +10.0% ($0k, rank 93, new); UFG +13.4% ($0k, unchanged); JUNS -13.1% ($3k, new); DOGZ -13.6% ($1k, new). SMX and QNC, both +10% at 1:22 on thin volume, have faded to +3.8% and +2.0%. FGL went from -10.8% to +0.7% on $12k.
+
+Other HOT names from Friday: GIXI +0.4% ($11k), INDP +1.5% ($1k), CD -0.8% ($1k), XTND +2.5% ($14k), QSI 0.0% ($31k), PDSB -0.4% ($4k); ELOG and MNTK still have no premarket rows. None are moving.
+
+Changes since 1:22 AM PT:
+- New real mover: YMAT (thin at 1:22, now $9.5M with a new PM high and a 29% pullback from it).
+- Kept running: none made a new PM high except YMAT. GNLN held its level on about 9x the volume.
+- Faded: NXL (+57% to +26%) and YSXT (+48% to +34%) both gave back a large part of their gains while volume grew; their PM highs were set before 1:22.
+- Weaker: CABO and XHG drifted lower on more volume.
+
+Fades from the premarket high (now vs PM high, price terms): NXL about 29%; YMAT about 29%; YSXT about 26%; GNLN about 14%; TWG about 8%; CABO about 7%; XHG about 7%. Three of the four real movers are now 26% to 29% below their highs, the common spike-and-fade shape; GNLN is the exception so far, holding about 14% below its high.
+
+DAY-2 RUNNER check: GNLN holding a large gap on very heavy volume; CABO red and slipping.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
