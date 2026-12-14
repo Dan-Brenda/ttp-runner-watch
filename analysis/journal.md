@@ -1593,3 +1593,19 @@ Fades from the premarket high (now vs PM high, price terms): NXL about 29%; YMAT
 DAY-2 RUNNER check: GNLN holding a large gap on very heavy volume; CABO red and slipping.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-14 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (fcdbabf); rule-a-logger-bot committed 26f3b97 at 7:26 AM PT, within about a minute. Only rule_a_state.json changed: 2026-12-14 added to morning_done. Monday, so no weekly stats this run.
+
+Results filled in this morning: none. Friday Dec 11 had no live trade, and its only shadow trade (CLDI) already covered at 4:57 PM PT Friday under the weekend rule. No open rows in signals.csv or late_surge.csv (no late-surge rows for Dec 11). Sympathy: sympathy.csv still does not exist.
+
+Live-only running stats (forward test from Nov 23), unchanged:
+- Signals: 2 of 30. Win rate 100% (2 of 2). Mean R +1.69. Worst trade: YMAT +0.88R. Total +3.38R, +$118.50 at $40 risk (about +$59.25 at $20).
+- Trades: YMAT (Dec 3) +0.875R, +$33.11; NTH (Dec 4) +2.508R, +$85.39 (weekend case; borrow caveat stands).
+- Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed. At 2 of 30 the sample is far too small to judge. Nothing alarming: no live stop-outs.
+- Pace: 2 live signals in 12 logged live evenings (Nov 23 to Dec 11; Nov 27 was watch-only and Dec 10 is missing). No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11).
+
+Ops: the Thu Dec 10 evening is still missing. There are no 2026-12-10 rows in signals.csv and 2026-12-10 is still absent from evening_done, so the manual backfill (Rule A Signal Log workflow, mode evening, date 2026-12-10) has not run. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+For reference only (not counted), cumulative: shadow 7 closed, total +1.75R, mean +0.25R (CLDI Dec 11 +0.687R added since the Dec 11 morning entry); late-surge 2 closed, total -0.26R; pre-log 3 trades, total +7.22R.
