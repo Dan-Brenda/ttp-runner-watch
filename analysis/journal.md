@@ -1537,3 +1537,25 @@ Watch only (not traded or counted):
 Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11). The Dec 10 evening is still missing: there are no 2026-12-10 rows in signals.csv and 2026-12-10 is still absent from evening_done, so the backfill noted this morning has not run yet. https://github.com/Dan-Brenda/ttp-runner-watch/actions
 
 Sources: [Calidi Q3 2026 results (BioSpace)](https://biospace.com/press-releases/calidi-biotherapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights), [CLDI on Earnings Whispers](https://www.earningswhispers.com/article/CLDI/2611137645), [CLDI quote (Yahoo Finance)](https://finance.yahoo.com/quote/CLDI/?p=CLDI)
+
+## 2026-12-14 1:22 AM PT premarket
+
+Run: trigger 0eba175 (1:22 AM PT), bot commit c9a3938 (1:22 AM PT, 2026-12-14_0122_morning.csv). First morning check today; no earlier run to compare. List checked: Dec 11 (Friday) night list, 136 names, 66 with premarket rows. Monday, so the moves below are vs Friday's close. Data delayed 15 min; very early session.
+
+Moving premarket with meaningful volume ($500k+):
+- GNLN: PM +62.5% (about 1.87 vs the 1.15 close), PM high +89.6% (about 2.18), $3.51M PM $ volume, the heaviest on the list. Rank 2 of 136 on Friday's list: HOT (rel vol 48.6x, $117.3M traded vs a $1.56M average), Friday +137.1%, AH -2.6%, 2 spike days, down 95% from its 1-year high. Tagged DAY-2 RUNNER, so this is a third session of movement after Friday's run. About 14% below its PM high.
+- YSXT: PM +48.0% (about 4.38 vs 2.96), PM high +80.7% (about 5.35), $2.70M. Rank 3, HOT (rel vol 26.4x, $189.9M traded), Friday -11.4%, AH -3.4%, 2 spike days, biggest 20-day spike +768%, down 80% from its 1-year high. Not a DAY-2 RUNNER; it closed down Friday and is gapping up now. About 18% below its PM high, the largest fade of the three.
+
+Between thin and meaningful ($100k to $500k):
+- NXL: PM +57.3% (about 2.47 vs 1.57), PM high +77.7% (about 2.79), $333k. Rank 8, HOT (rel vol 6.8x), Friday -9.8%, AH +3.2% at list time, 2 spike days, down 94% from its 1-year high. Not a DAY-2 RUNNER. Friday's Rule A log had NXL as the strongest no-trade candidate (+23.5% vs close at 3:23 PM PT on $5.18M AH $ volume, failed only the time filter), so the after-hours move carried into Monday premarket and extended. About 11% below its PM high.
+- LAES: PM +2.7% (high +3.9%), $247k. Rank 43, serial runner. Not a real move.
+
+Thin (under $100k, unreliable): TWG +31.3% (high +37.3%, $27k; rank 133, serial runner, 6 spike days); YMAT +25.0% (high +36.8%, $34k; rank 65, serial runner, 8 spike days, about 9% off its PM high); UFG +13.4% (no measurable volume; rank 134); SMX +10.3% (at its high, $14k; rank 95, serial runner); QNC +9.5% ($0k). Down on small volume: ELPW -10.2% ($21k; rank 5 HOT, Friday +33.3%), FGL -10.8% (high +0.2%, $0k), XHG -6.4% ($6k; rank 9 HOT).
+
+Other HOT names from Friday: CABO (rank 1, the other DAY-2 RUNNER, Friday +168.7%) is PM -5.6% (high -5.3%) on $72k, so no follow-through so far. GIXI (AH +11.6% Friday) is PM +0.4% on $2k, so the after-hours gain is gone. INDP +1.5% ($1k). CD, XTND, QSI, PDSB, ELOG, MNTK have no premarket rows yet.
+
+Fades from the premarket high (now vs PM high, price terms): YSXT about 18%; GNLN about 14%; NXL about 11%; FGL about 11% (no volume); YMAT about 9% (thin); LVWR about 9% (thin). All three real movers spiked 75%+ early and are already 11% to 18% off their highs, the usual spike-and-fade shape, though all three are still up 48% to 63% vs Friday's close.
+
+DAY-2 RUNNER check: GNLN is following through hard on volume; CABO is not (slightly red, little volume).
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
