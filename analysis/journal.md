@@ -1690,3 +1690,43 @@ Fades from the premarket high (now vs PM high, price terms): RBNE about 22% (abo
 DAY-2 RUNNER check: no names on Monday's list carried the tag. GNLN, the one that ran Monday, is red on small volume.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-15 4:10 AM PT premarket
+
+Run: trigger edf222a (4:10 AM PT), bot commit 9a7cc15 (4:10 AM PT, 2026-12-15_0410_morning.csv), within about a minute. List checked: Dec 14 (Monday) night list, 140 names, now 116 with premarket rows (64 at 1:22 AM PT). Moves are vs Monday's close. Data delayed 15 min; regular open 6:30 AM PT.
+
+Premarket volume of $500k+ (6 names), but no large gain is holding:
+- POAS: PM +3.1% (about 1.67 vs 1.62), PM high +39.5% (about 2.26), $6.37M, the heaviest on the list. Rank 128 of 140, WATCH tier, serial runner, 5 spike days, biggest 20-day spike +106%, down 99% from its 1-year high; Monday +1.2% on only $130k, so premarket is already about 49x Monday's full-day volume. Not a DAY-2 RUNNER. New since 1:22 (then +0.6% on almost no volume): spiked and gave back nearly all of it. Precedents: on Dec 7 it was +74.7% at the 4:08 AM check, near its high, and closed +43.2%; on Dec 8 it had the same shape as today (high +28.2%, back to +1.4% by 4:07 AM) and closed +15.3%.
+- GMEX: PM -22.6% (about 0.82 vs 1.06), PM high +62.3% (about 1.72), $6.07M (was $332k). Rank 83, WATCH tier, 3 spike days, down 80%+ from its 1-year high; Monday -2.8% on $40k. Not a DAY-2 RUNNER. It was +54.7% and at its high at 1:22; it made a slightly higher high, then fully reversed to below Monday's close. The largest reversal on the list, on real volume (about 2x its 20-day average day).
+- CNEY: PM +6.2% (about 2.90 vs 2.73), PM high +19.0% (about 3.25), $1.92M (was -4.4% on $4k). Rank 20, MOVER, Monday +22.4%, 2 spike days, biggest 20-day spike +700%, only 18% off its 1-year high. No DAY-2 RUNNER tag, though it is a second day up so far. The best gain still holding among the $500k+ names, and it is modest.
+- YSXT: PM -15.1% (about 1.86 vs 2.19), PM high +4.1%, $2.23M (was +3.7% on $234k). Rank 5, HOT, Monday -26.0% after -11.4% Friday. The small early bounce failed; heading for a third down day so far.
+- LAES: PM +1.4% (high +2.5%), $2.41M. Rank 15, MOVER, Monday +17.8%. Volume but no move; normal for a $120M average-volume name.
+- MSTX: PM -3.7% (high -2.6%), $778k. Rank 31, WATCH, never green. No real move; off its lows vs -6.8% at 1:22.
+
+Between thin and meaningful ($100k to $500k):
+- RBNE: PM -1.9%, PM high +35.2% (unchanged since before 1:22), $207k (was $80k). Rank 66, WATCH, 2 spike days. Now below Monday's close; spike fully gone.
+- GNLN: PM -9.4% (high -5.8%), $256k. Rank 3, HOT. Little changed from -10.1% at 1:22; no follow-through after +137% Friday and +80% Monday. At this time Monday it had $30.4M premarket.
+- BTQ: PM +4.8% (high +5.1%), $137k. Rank 7, HOT, Monday -28.6%. Small bounce, holding at its high.
+- CRWG +1.2% ($477k), CABO +2.0% ($345k), TROO -1.6% ($182k), NBIL +2.8% ($156k), OMSW -4.5% ($118k): no real moves.
+
+Thin (under $100k, unreliable): up: EZGO +11.1% ($6k, rank 110), ELRY +9.8% ($1k), ABTS +7.2% ($9k), DKI +7.2% (high +12.4%, $3k), FCHL +6.2% ($6k). Down: SPRC -16.9% ($92k), UFG -16.5% (under $1k), CODX -14.6% ($27k), POM -12.7% (under $1k), JEM -12.3% ($74k), CRMN -11.6% ($1k), ZCMD -10.8% ($73k).
+
+Monday's HOT names (12): none is making a real move up.
+- Red: YSXT -15.1% and GNLN -9.4% (above); SPRC (rank 1) -16.9% (about 0.44, under $0.50, never green); NXL (rank 9) -4.2% ($41k); XLAB (rank 4) -2.8% ($64k); YMAT (rank 2) -0.9% (high +12.8%, unchanged, $84k).
+- Green: BTQ +4.8% ($137k); INDP (rank 8) +4.2% (high +7.5%, $13k); QNC (rank 10) +2.3% ($5k); XTND (rank 11) +1.7% ($3k).
+- ELOG and AUC still have no premarket rows.
+- The two biggest premarket spikes (POAS, GMEX) both came from the WATCH tier, ranks 128 and 83, with almost no volume Monday. The list's ranking did not point to either.
+
+Changes since 1:22 AM PT:
+- New movers: POAS (flat to a +39.5% high on $6.4M) and CNEY (-4.4% to a +19.0% high on $1.9M). Both are already off their highs.
+- Faded: GMEX (+54.7% to -22.6%), YSXT (+3.7% to -15.1%), RBNE (+5.7% to -1.9%). On thin volume: GMM (+7.9% to +0.3%), DDC (+8.6% to -1.7%), LGHL (-0.1% to -5.0%).
+- Weaker on more volume: SPRC, CODX and JEM slipped 2 to 5 points further.
+- Kept running: none on meaningful volume. BTQ edged from +3.7% to +4.8%.
+
+Fades from the premarket high (now vs PM high, price terms): GMEX about 52%; RBNE about 27%; POAS about 26%; YSXT about 18%; CNEY about 11%. On thin volume: LGHL about 13%; YMAT about 12%; VESI about 11%; EHGO about 11%; SPRC about 10%. All five names whose PM high was +15% or more (GMEX, POAS, RBNE, CNEY, VESI) are now at least 10% below that high, and two of them (GMEX, RBNE) are below Monday's close. Spike-and-fade again, and faster than Monday, when GNLN was still holding +62.6% at this time.
+
+DAY-2 RUNNER check: no names on Monday's list carried the tag.
+
+Causes of the POAS, GMEX and CNEY moves were not checked.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
