@@ -1664,3 +1664,29 @@ Watch only (not traded or counted):
 Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14). The Dec 10 evening is still missing: no 2026-12-10 rows in signals.csv and 2026-12-10 still absent from evening_done. https://github.com/Dan-Brenda/ttp-runner-watch/actions
 
 Sources: [CNET on StockAnalysis](https://stockanalysis.com/stocks/CNET), [CNET on Benzinga](https://www.benzinga.com/stock/CNET), [ZW Data reverse split, Sept 2024 (Nasdaq)](https://www.nasdaq.com/press-release/zw-data-action-technologies-inc-announces-reverse-stock-split-2024-09-25)
+
+## 2026-12-15 1:22 AM PT premarket
+
+Run: trigger bc49a82 (1:22 AM PT), bot commit 5904da4 (1:22 AM PT, 2026-12-15_0122_morning.csv). First morning check today; no earlier run to compare. List checked: Dec 14 (Monday) night list, 140 names, 64 with premarket rows. Moves are vs Monday's close. Data delayed 15 min; very early session.
+
+Moving premarket with meaningful volume ($500k+): none. A much quieter start than Monday at 1:22, when GNLN ($3.51M) and YSXT ($2.70M) were already up 48%+.
+
+Between thin and meaningful ($100k to $500k):
+- GMEX: PM +54.7% (about 1.64 vs the 1.06 close), at its PM high, $332k. The only real candidate so far, but still under the $500k mark. Rank 83 of 140, WATCH tier: Monday -2.8% on 0.1x rel vol, flat AH, 3 spike days in 60, biggest 20-day spike +76%, down 80%+ from its 1-year high, not flagged shortable. Not a DAY-2 RUNNER. Nothing on Monday's list hinted at it: it traded only $40k all day Monday, so premarket is already about 8x that (about 11% of its $2.96M 20-day average). Precedent: on Dec 9 it spiked to +30.9% premarket on $1.77M, was back to +2.1% by 4:07 AM PT, and closed -7.5%. Cause of today's move not checked.
+- LAES: PM +0.3% (high +1.8%), $350k. Rank 15, MOVER, serial runner. Volume but no move.
+- YSXT: PM +3.7% (at its high), $234k. Rank 5, HOT, Monday -26.0%. Small bounce after two down days, not a real move.
+
+Thin (under $100k, unreliable): RBNE +5.7% (high +35.2%, $80k; rank 66, WATCH, 2 spike days, Monday -0.9%); EZGO +10.5% ($1k; rank 110); DDC +8.6% ($1k); GMM +7.9% (high +10.6%, $11k); ELPW +7.0% (high +9.9%, $1k). Down on small volume: SPRC -14.4% ($9k), ZCMD -10.8% ($3k), GNLN -10.1% ($52k), CODX -9.9% ($3k), JEM -8.8% ($7k).
+
+Monday's HOT names (12):
+- GNLN (rank 3): PM -10.1% (about 1.86 vs 2.07; PM high only -9.2%), $52k. In line with its -8.2% after hours, so no follow-through so far after +137% Friday and +80% Monday. At 1:22 on Monday it was +62.5% on $3.51M.
+- SPRC (rank 1): PM -14.4% (about 0.45 vs 0.529, now under $0.50; PM high -7.4%), $9k. Monday's 33.8x volume is not carrying over.
+- YMAT (rank 2): PM +0.9% (high +12.8%), $30k. Early push already gone.
+- BTQ (rank 7) +3.7% ($14k), XLAB (rank 4) 0.0% ($1k), NXL (rank 9) -5.3% ($3k): no real moves. YSXT is above.
+- ELOG, INDP, QNC, XTND and AUC have no premarket rows yet.
+
+Fades from the premarket high (now vs PM high, price terms): RBNE about 22% (about 1.11 vs 1.42, the clearest spike-and-fade so far, on thin volume); YMAT about 11% (thin); LGHL about 9% (thin, $10k); SPRC about 8% (thin, never green). GMEX is the exception, sitting at its high with no fade yet.
+
+DAY-2 RUNNER check: no names on Monday's list carried the tag. GNLN, the one that ran Monday, is red on small volume.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
