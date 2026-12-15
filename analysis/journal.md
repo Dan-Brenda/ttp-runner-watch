@@ -1730,3 +1730,24 @@ DAY-2 RUNNER check: no names on Monday's list carried the tag.
 Causes of the POAS, GMEX and CNEY moves were not checked.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-15 7:25 AM PT Rule A morning results
+
+Run: triggered 7:25 AM PT (ffa19f9); rule-a-logger-bot committed 3121bfc at 7:26 AM PT, within about a minute. rule_a_state.json now lists 2026-12-15 in morning_done. Tuesday, so no weekly stats this run.
+
+Results filled in this morning (R is after 1% slippage per side):
+- Live (counted): none. Monday Dec 14 had no live signal.
+- Shadow (not counted): CNET, covered at 7:00 AM PT. Entry 1.10, exit 0.7631, stop 1.375 not hit. +1.169R, +$44.65 at $40 risk (145 sh), about +$22.33 at $20. The exit is about 31% below the entry and about 24% below Monday's 0.9999 close. It was shadow only because the entry came 1 minute past the 1:15 PM PT cutoff; ATM flag unknown.
+- Late-surge (watch only, not counted): BIYA, covered at 7:01 AM PT. Entry 1.7459, exit 1.63, stop 2.1824 not hit. +0.19R, which is about +$7.60 at $40 and +$3.80 at $20 before commission (the logged pnl_usd of -$1.50 is the commission placeholder, since no shares are recorded).
+- Sympathy: sympathy.csv still does not exist.
+- No open rows remain in signals.csv or late_surge.csv.
+
+Live-only running stats (forward test from Nov 23), unchanged:
+- Signals: 2 of 30. Win rate 100% (2 of 2). Mean R +1.69. Worst trade: YMAT +0.88R. Total +3.38R, +$118.50 at $40 risk (about +$59.25 at $20).
+- Trades: YMAT (Dec 3) +0.875R, +$33.11; NTH (Dec 4) +2.508R, +$85.39 (weekend case; borrow caveat stands).
+- Plan set in advance: realistic +0.10 to +0.20R per trade (backtest +0.33R); after 30 live signals, mean below 0 = stop Rule A, 0 to +0.1R = stay at $20 risk, above +0.1R = confirmed. At 2 of 30 the sample is far too small to judge. Nothing alarming: no live stop-outs.
+- Pace: 2 live signals in 13 logged live evenings (Nov 23 to Dec 14; Nov 27 was watch-only and Dec 10 is missing). No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14).
+
+For reference only (not counted), cumulative: shadow 8 closed, 5 wins and 3 stop-outs, total +2.92R, mean +0.36R, +$103.08 at $40 (the last 4 in a row were wins: ABTS, NTH, CLDI, CNET); late-surge 3 closed, total -0.07R, mean -0.02R; pre-log 3 trades, total +7.22R. The shadow sample is also too small to support changing the 1:15 PM PT cutoff.
+
+Ops: the Thu Dec 10 evening is still missing (no 2026-12-10 rows in signals.csv, and 2026-12-10 absent from evening_done), so the manual backfill (Rule A Signal Log workflow, mode evening, date 2026-12-10) has not run. https://github.com/Dan-Brenda/ttp-runner-watch/actions
