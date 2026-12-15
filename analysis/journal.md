@@ -1639,3 +1639,28 @@ Repeats: 128 of tonight's 140 names were also on the Dec 11 list, and 111 on bot
 DAY-2 RUNNER: no names carry the DAY-2 RUNNER tag tonight. By the numbers, GNLN is the one name that ran from the prior list (Friday DAY-2 RUNNER, then +80% today on 11.4x rel vol); CABO, Friday's other DAY-2 RUNNER, did not follow through.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-14 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (e8c6a4b); rule-a-logger-bot committed 39dd42b at 5:26 PM PT, within about a minute. rule_a_state.json now lists 2026-12-14 in evening_done. Monday, so normal hold rules: any signal covers 7:00 AM PT Tue Dec 15.
+
+Live Rule A signal: none. All 12 live candidates were no trade, so nothing to trade tonight.
+
+Shadow (not counted): CNET, 1:16 PM PT (16 min after the close, 1 min past the cutoff). Entry 1.10, stop 1.375, 145 sh at $40 risk (about 72 sh at $20), +10.0% vs the 0.9999 close (right at the +10% floor), $343k AH $ volume, ATM flag unknown. Cover 7:00 AM PT Tue Dec 15; still open. Pre-cover check (web search): found no earnings, SPAC merger, ticker or name change, reverse split taking effect, or trading halt for CNET before the cover. Its Q3 2026 results came out Nov 16 and no next earnings date is listed; past reverse splits are from 2023 and 2024 only, with none upcoming; latest company news is the Aug 18 regain of Nasdaq bid price compliance. StockAnalysis showed an after-hours print of $0.93 late in the session, below the 1.10 entry.
+
+No-trade candidates (12 live rows):
+- Reasons (a row can have several): late (after 1:15 PM PT) 11; faded too far (under +10% vs the close) 8; price under $0.50 6 (DRMA, ENRD, EVRL, RUBI, DWTX, XXII); AH $ volume under $250k 3 (ENRD $228k, YTRA $213k, DWTX $202k).
+- Near misses: none among live rows on a single filter by a small margin. Closest:
+  - DRMA was the only live candidate inside the time window (1:15 PM PT, +23.4%, $1.15M AH $ volume) but failed only on price, by a wide margin ($0.12 vs the $0.50 floor).
+  - EVRL (the former MACI ticker): +26.4% vs close, $1.86M AH $ volume, price $0.475 (5% under $0.50), but also 51 min late, so two failures.
+  - CODX: 28 min late and faded to +8.8% (need +10%), two failures.
+  - AGXI failed only the time filter, by a wide margin (3:32 PM PT, 152 min after the close; +16.1% vs close, $1.17M AH $ volume, $16.83).
+- The shadow CNET is the real near miss of the evening: it failed only the time cutoff, by 1 minute, and its premium sat exactly at the +10% floor.
+
+Watch only (not traded or counted):
+- Late-surge: BIYA, entry 1:09 PM PT at 1.7459, stop 2.1824, +32.3% vs the 12:30 PM PT price of 1.32 (close 1.89, surge +43.2%, combined high 2.20), $1.80M AH $ volume; open.
+- Sympathy: sympathy.csv does not exist; nothing logged.
+
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14). The Dec 10 evening is still missing: no 2026-12-10 rows in signals.csv and 2026-12-10 still absent from evening_done. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+Sources: [CNET on StockAnalysis](https://stockanalysis.com/stocks/CNET), [CNET on Benzinga](https://www.benzinga.com/stock/CNET), [ZW Data reverse split, Sept 2024 (Nasdaq)](https://www.nasdaq.com/press-release/zw-data-action-technologies-inc-announces-reverse-stock-split-2024-09-25)
