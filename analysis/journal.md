@@ -1751,3 +1751,37 @@ Live-only running stats (forward test from Nov 23), unchanged:
 For reference only (not counted), cumulative: shadow 8 closed, 5 wins and 3 stop-outs, total +2.92R, mean +0.36R, +$103.08 at $40 (the last 4 in a row were wins: ABTS, NTH, CLDI, CNET); late-surge 3 closed, total -0.07R, mean -0.02R; pre-log 3 trades, total +7.22R. The shadow sample is also too small to support changing the 1:15 PM PT cutoff.
 
 Ops: the Thu Dec 10 evening is still missing (no 2026-12-10 rows in signals.csv, and 2026-12-10 absent from evening_done), so the manual backfill (Rule A Signal Log workflow, mode evening, date 2026-12-10) has not run. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+## 2026-12-15 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (da3f382); runner-watch-bot committed fee6cf7 at 1:24 PM PT, under two minutes later. 137 names: 5 HOT, 17 MOVER, 115 WATCH (data 2026-12-15). HOT is down from 12 on Monday and 14 on Friday.
+
+Scorecard (Dec 14 night list, scored on today's Dec 15 session; "ran" = high +50% or more from the list price):
+- HOT 0 of 12. Best: XTND (high +23.1%, close +20.1%), NXL (opened -13.9%, high +10.4%, close +9.0%), INDP (high +8.3%, close +7.5%). Weakest: YSXT (close -36.1%), AUC (-29.0%), SPRC (-28.2%), YMAT (-16.9%), GNLN (-11.6%). 4 of 12 closed green; 5 of 12 (YMAT, AUC, GNLN, YSXT, SPRC) never traded above Monday's close in the regular session.
+- MOVER 0 of 12. Best: CNEY (opened at its +26.4% high, closed flat), LAES (high +17.1%, close +0.9%), MOBX (high +13.4%, close +2.4%). Weakest: CODX (close -20.4%), XHG (-17.5%). 4 of 12 closed green.
+- WATCH 2 of 116: TRUG (high +103.7%, close +64.4%) and SVRE (high +84.0%, close +61.0%). FCHL came close (high +46.1%, close +6.1%). Both hits opened about flat (+0.5% and -1.1%) and showed rel vol of 0.0x on Monday, so Monday's volume gave no warning.
+- All-time: HOT 5 of 123 (4.1%, about 1 in 25), slightly behind the backtest's 1 in 21. MOVER 12 of 262 (4.6%, about 1 in 22), still ahead of the backtest's 1 in 30. WATCH 30 of 1292 (2.3%, about 1 in 43). HOT is past 50 scored names, but with only 5 hits, one more or less still moves its rate by about 0.8 points. So far HOT is not beating MOVER live.
+- Scoring note: the scorecard uses the regular-session daily bar. GMEX's +62.3% premarket high this morning is not counted; its regular-session high was -10.2%.
+
+HOT names tonight, what stands out:
+- TRUG $0.88, +64.4% today, rel vol 18.3x (highest tonight), $56.1M traded vs $5.9M average, 3 spike days, biggest 20-day spike +204%, down nearly 100% from 1-year high, AH -3.3%. Closed about 19% below its high (+103.7%). It had closed lower on each of its previous five scored lists.
+- YAAS $3.90, +64.6%, rel vol 12.6x, $113.8M traded vs $5.4M average (largest dollar volume among HOT names), 2 spike days, biggest 20-day spike +292%, down 95% from 1-year high, AH -3.3%. New: not on the Dec 14 or Dec 11 list.
+- GMEX $0.67, -36.7%, rel vol 8.5x, $4.4M traded, 3 spike days, down nearly 100% from 1-year high, AH -4.5%. The premarket spike fully reversed: PM high about 1.72, close 0.67, about 61% lower. HOT on volume from a down day.
+- SVRE $1.05, +61.0%, rel vol 7.8x, $29.6M traded, 6 spike days, serial runner, biggest 20-day spike +181%, down 96% from 1-year high, AH +27.6% (about 1.34). Closed about 12.5% below its regular-session high (about 1.20); the after-hours price is above that high. The only HOT name with a real after-hours move up.
+- NANO $4.91, +5.4%, rel vol 2.4x, $3.5M traded, 2 spike days, biggest 20-day spike +40%, down 59% from 1-year high, AH +0.2%. Moves up from MOVER; the mildest HOT name and close to the list's $5 cap.
+- 4 of 5 HOT names were up today, 3 of them by 60% or more. 4 of 5 are down 80%+ from the 1-year high; only SVRE is tagged a serial runner. None are flagged shortable or easy to borrow by the scanner; the only names flagged both on tonight's list are QSI and NAUT (both WATCH).
+
+AH SPIKE: one name, SVRE (AH +27.6% at scan time; data is delayed about 16 minutes, so this is roughly the 1:08 PM PT price). The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether it qualified. Borrow and ATM status were not checked here. SVRE's last row in signals.csv (Nov 24) was a no trade because the signal came 158 minutes after the close. Tuesday, so not a weekend case.
+Other after-hours moves of 5% or more: BYSI +7.8% and XHG +5.2% up; POAS -8.8%, YSXT -7.1%, DDC -5.5%, ESYN -5.2%, AUC -5.1% down.
+
+Repeats: 126 of tonight's 137 names were also on the Dec 14 list, and 116 on both Dec 14 and Dec 11, so WATCH is still mostly a standing list.
+- HOT: TRUG, GMEX and SVRE were on both prior lists (all WATCH both nights); NANO on Dec 14 only (MOVER); YAAS on neither.
+- None of Monday's 12 HOT names stayed HOT. To MOVER: GNLN, YSXT, XTND, AUC. To WATCH: YMAT, XLAB, ELOG, BTQ, NXL, QNC. Off the list: SPRC (now about 0.38, under the $0.50 floor) and INDP (now about 5.16, over the $5 cap).
+- YSXT: third straight heavy down day (-11.4%, -26.0%, -36.1%). GNLN: -11.6% on 0.1x rel vol after +137% and +80%.
+- 11 names were on neither prior list: YAAS (HOT); ZSQR, BGIN, ESYN, IVVD (MOVER); BYSI, ICU, CRIS, CURR, EPSM, BGL (WATCH).
+
+DAY-2 RUNNER: no names carry the tag tonight (it needs +100% on the day at the close). TRUG traded above +100% intraday but closed +64.4%.
+
+Causes of the TRUG, YAAS and SVRE moves were not checked.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
