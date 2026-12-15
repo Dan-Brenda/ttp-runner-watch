@@ -175,7 +175,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-11,live,UK,no trade,late (149 min after the close); price under $0.50,2026-12-11 15:29,0.3896,,,,0.2982,30.7,2038749,149,,,,,
 2026-12-11,live,ELPW,no trade,"late (173 min after the close); faded too far (+3.8%, need +10%)",2026-12-11 15:53,1.08,,,,1.04,3.8,1191455,173,,,,,
 2026-12-14,live,DRMA,no trade,price under $0.50,2026-12-14 13:15,0.1196,,,,0.0969,23.4,1147158,15,,,,,
-2026-12-14,shadow,CNET,open,late (16 min after the close),2026-12-14 13:16,1.1,1.375,145,40.0,0.9999,10.0,342506,16,,,,,unknown
+2026-12-14,shadow,CNET,covered,late (16 min after the close),2026-12-14 13:16,1.1,1.375,145,40.0,0.9999,10.0,342506,16,2026-12-15 07:00,0.7631,1.169,44.65,unknown
 2026-12-14,live,CODX,no trade,"late (28 min after the close); faded too far (+8.8%, need +10%)",2026-12-14 13:28,0.9241,,,,0.849,8.8,2154312,28,,,,,
 2026-12-14,live,ENRD,no trade,"late (41 min after the close); faded too far (+5.9%, need +10%); AH $ volume $228k < $250k; price under $0.50",2026-12-14 13:41,0.305,,,,0.288,5.9,227883,41,,,,,
 2026-12-14,live,YTRA,no trade,"late (42 min after the close); faded too far (-3.1%, need +10%); AH $ volume $213k < $250k",2026-12-14 13:42,0.8912,,,,0.9198,-3.1,212794,42,,,,,
