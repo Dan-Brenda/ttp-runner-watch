@@ -1818,3 +1818,44 @@ Watch only (not traded or counted):
 Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14, 15). The Dec 10 evening is still missing from signals.csv and evening_done. https://github.com/Dan-Brenda/ttp-runner-watch/actions
 
 Sources: [SVRE news on MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/SVRE/news/), [SVRE splits on TradingKey](https://www.tradingkey.com/markets/stocks/svre/dividend-splits), [Reverse split notice, Nov 20 (Defense World)](https://www.defenseworld.net/2026/11/20/saverone-2014-stock-set-to-reverse-split-on-wednesday-december-2nd-nasdaqsvre.html), [SaverOne POS AM, Sep 28 (SEC)](https://www.sec.gov/Archives/edgar/data/0001894693/000121390026104160/ea0306838-posam2_saverone.htm)
+
+## 2026-12-16 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (cb5992b); runner-watch-bot committed 6d4c2c6 at 1:25 PM PT, under three minutes later. 126 names: 8 HOT, 13 MOVER, 105 WATCH (data 2026-12-16). HOT is up from 5 on Tuesday, against 12 on Monday.
+
+Scorecard (Dec 15 night list, scored on today's Dec 16 session; "ran" = high +50% or more from the list price):
+- HOT 0 of 5. Best: NANO (high +11.5%, close +8.4%) and YAAS (high +9.5%, close +5.6%). Weakest: GMEX (close -26.0%), SVRE (opened -24.1%, close -17.8%), TRUG (opened at its -9.1% high, close -13.9%). 2 of 5 closed green; GMEX, SVRE and TRUG never traded above Tuesday's close in the regular session.
+- MOVER 0 of 17. Best: CD (high +24.5%, close +21.4%), GNLN (high +17.5%, close +4.4%), FISN (high +12.5%, close +10.7%). Weakest: ESYN (close -47.6%), OMSW (-42.6%), YSXT (-24.3%), CABO (-24.0%). 5 of 17 closed green; 5 of 17 never traded above Tuesday's close.
+- WATCH 2 of 115: SEGG (high +91.6%, close +58.4%) and HCAI (high +75.3%, close +47.4%). FGL just missed (high +47.9%, close +24.4%); NXL reached +40.1% and closed -34.4%. SEGG opened -2.6%, while HCAI opened already up 58.3%, so most of its move came before the regular session.
+- Both hits showed rel vol of 0.0x on Tuesday, the same as Tuesday's two WATCH hits (TRUG, SVRE). That is four WATCH hits in two sessions with no volume warning the day before.
+- All-time: HOT 5 of 128 (3.9%, about 1 in 26), behind the backtest's 1 in 21. MOVER 12 of 279 (4.3%, about 1 in 23), ahead of the backtest's 1 in 30. WATCH 32 of 1407 (2.3%, about 1 in 44). HOT is past 50 scored names, but 5 hits against about 6 expected is well within chance. HOT is still not beating MOVER live.
+
+HOT names tonight, what stands out:
+- HCAI $3.64, +47.4% today, rel vol 29.0x (highest tonight), $110.0M traded vs $3.8M average (largest dollar volume among HOT names), 5 spike days, serial runner, biggest 20-day spike +90%, down 99% from 1-year high, AH +6.0%. Closed about 16% below its high (about 4.33).
+- SEGG $0.79, +58.4%, rel vol 24.5x, $37.4M traded vs $1.5M average, 3 spike days, down 98% from 1-year high, AH -5.1%. Closed about 17% below its high (about 0.96).
+- NXL $1.03, -34.4%, rel vol 8.6x, $20.9M traded, 3 spike days, biggest 20-day spike +66%, down 96% from 1-year high, AH -5.6%. Full reversal: the high was about 2.20, and the close is about 53% below it.
+- GDHG $1.29, +8.4%, rel vol 8.4x, $12.6M traded, 4 spike days, serial runner, down nearly 100% from 1-year high, AH +1.6%. First green close after five straight lower ones on the scorecard; about 15% below its high.
+- NWGL $3.26, -37.1%, rel vol 6.5x, $59.0M traded, 4 spike days, serial runner, biggest 20-day spike +353% (largest among HOT names), down 98% from 1-year high, AH -3.7%. Its implied Tuesday close of about 5.18 was over the list's $5 cap.
+- YMAT $2.00, +9.9%, rel vol 5.1x, $9.1M traded, 9 spike days (most among HOT names), serial runner, down 98% from 1-year high, AH -2.5%. Opened at its +22.0% high and faded.
+- ELOG $2.72, +3.0%, rel vol 3.9x, $22.9M traded, 8 spike days, serial runner, only 4% below its 1-year high, AH 0.0%. The outlier: heavy volume with little price movement. Its highs on the last six scored sessions were all under +5%.
+- AUUD $1.17, -39.1%, rel vol 2.0x (right at the HOT cutoff), $8.1M traded, 3 spike days, biggest 20-day spike +173%, down 99% from 1-year high, AH -5.1%.
+- 5 of 8 were up today, 3 of 8 fell 34% or more (NXL, NWGL, AUUD), so part of the HOT tier is volume on a down day. 7 of 8 are down 80%+ from the 1-year high. None are flagged shortable or easy to borrow by the scanner; the only names flagged both tonight are KYNB, NAUT, QSI and GLAS (all WATCH).
+
+MOVER note: 5 of the 13 look like leveraged single-stock funds that rose together (CRWG +28.8%, SMCL +18.7%, NBIG +18.3%, SMCX +18.1%, NBIL +17.5%), not low-float runners.
+
+AH SPIKE: no names carry the tag tonight (it needs +20% after hours at scan time). YSXT was closest at +17.9% (about 1.25), a MOVER that closed -24.3% today. Data is delayed about 16 minutes, so this is roughly the 1:09 PM PT price, and a later push would not show here. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified.
+Other after-hours moves of 5% or more: HCAI +6.0% up; BRNX -7.4%, FCHL -6.5%, RBNE -6.1%, YFOR -6.0%, MEDS -5.8%, NXL -5.6%, ABTS -5.3%, FGL -5.2%, SEGG -5.1%, AUUD -5.1%, TRUG -5.1% down.
+
+Repeats: 119 of tonight's 126 names were also on the Dec 15 list, and 111 on both Dec 15 and Dec 14, so WATCH is still mostly a standing list.
+- HOT: NXL, YMAT and ELOG were HOT on Dec 14, WATCH on Dec 15, and are HOT again. HCAI, SEGG and GDHG were WATCH both nights. NWGL and AUUD were on neither list (both were WATCH earlier this month).
+- None of Tuesday's 5 HOT names stayed HOT. To WATCH: TRUG, YAAS, SVRE. Off the list: GMEX (now about 0.50, at the $0.50 floor) and NANO (now about 5.32, over the $5 cap).
+- MOVER repeats from Tuesday: XTND, FISN, OMSW, YSXT, CABO. FISN is on its third straight MOVER night. YSXT: fourth straight heavy down day (-11.4%, -26.0%, -36.1%, -24.3%).
+- 6 names were on neither prior list: NWGL, AUUD (HOT); KYNB, SPWR, ATPC, YFOR (WATCH).
+
+DAY-2 RUNNER: no names carry the tag tonight (it needs +100% on the day at the close). The largest gain at the close was SEGG at +58.4%.
+
+Ops: no morning commits appear for today (no 1:22 AM or 4:07 AM PT premarket lists, and no 7:25 AM PT Rule A morning log). rule_a_state.json does not list 2026-12-16 in morning_done, so the SVRE shadow row from Dec 15 (entry 1.11, stop 1.3875, not counted) is still open with no 7:00 AM PT cover recorded. SVRE closed today at about 0.86. The Dec 10 evening is also still missing. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+Causes of the HCAI, SEGG, NXL, NWGL and AUUD moves were not checked.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
