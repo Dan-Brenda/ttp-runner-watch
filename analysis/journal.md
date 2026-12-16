@@ -1785,3 +1785,36 @@ DAY-2 RUNNER: no names carry the tag tonight (it needs +100% on the day at the c
 Causes of the TRUG, YAAS and SVRE moves were not checked.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-15 5:25 PM PT Rule A evening log
+
+Run: triggered 5:25 PM PT (bd9319b); rule-a-logger-bot committed 5c2fd5b at 5:26 PM PT, within about a minute. rule_a_state.json now lists 2026-12-15 in evening_done. Tuesday, so normal hold rules: any signal covers 7:00 AM PT Wed Dec 16.
+
+Live Rule A signal: none. All 11 live candidates were no trade, so nothing to trade tonight.
+
+Shadow (not counted): SVRE, 1:19 PM PT (19 min after the close, 4 min past the cutoff). Entry 1.11, stop 1.3875, 144 sh at $40 risk (72 sh at $20), +5.7% vs the 1.05 close (need +10%), $5.96M AH $ volume, ATM flag unknown. It failed two filters: late, and faded too far. Cover 7:00 AM PT Wed Dec 16; still open. This settles the AH SPIKE tag from the 1:22 PM PT night list: SVRE did not qualify.
+
+Pre-cover check for SVRE (web search):
+- Earnings: no date found before the cover.
+- Merger: a non-binding letter of intent for a reverse merger with Drew Therapeutics was reported Nov 25. No signing or closing date found, and no ticker or name change found.
+- Reverse split: a 1-for-3 is listed with a Dec 2, 2026 date by two data sites, so before this signal. Not confirmed in a company filing. Nothing found taking effect Dec 16.
+- Halt: no current halt found. MarketBeat mentions a 5-minute LULD pause (7:23 to 7:28 AM PT) without giving its date.
+- Share supply: a Sep 28 filing describes a standby equity deal with Yorkville (up to $50M, through Oct 2028) and a resale registration. This is not a classic ATM; the logger's ATM flag stays "unknown".
+- Gap: a 6-K dated about Dec 12 exists but could not be opened, so its contents are unchecked.
+- Price after the entry: quote pages showed late after-hours prints of about $0.81 to $0.83, below the 1.11 entry. Not a result; the morning run records the cover.
+
+No-trade candidates (11 live rows):
+- Reasons (a row can have several): late (after 1:15 PM PT) 9; faded too far (under +10% vs the close) 7; price under $0.50 5 (FBLG, BDMD, CWD, LVWR, ZBAO); AH $ volume under $250k 3 (FBLG $244k, LVWR $191k, EJH $207k).
+- Near misses: none on a single filter by a small margin. Closest:
+  - EDBL was inside the window (1:11 PM PT, $691k AH $ volume, $1.75) and failed only the fade filter, but by a wide margin (-1.2% vs the close, need +10%).
+  - CGTL failed only the time filter, also by a wide margin (1:46 PM PT, 31 min past the cutoff; +11.7% vs the close, $1.05M AH $ volume, $2.20).
+  - FBLG was inside the window (1:13 PM PT) but failed three filters. Its AH $ volume was close ($244k vs $250k); its price ($0.06) and fade (-4.0%) were not.
+- The shadow SVRE missed the time cutoff by 4 minutes, but would still have failed the +10% filter.
+
+Watch only (not traded or counted):
+- Late-surge: no rows today.
+- Sympathy: sympathy.csv does not exist; nothing logged.
+
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14, 15). The Dec 10 evening is still missing from signals.csv and evening_done. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+Sources: [SVRE news on MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/SVRE/news/), [SVRE splits on TradingKey](https://www.tradingkey.com/markets/stocks/svre/dividend-splits), [Reverse split notice, Nov 20 (Defense World)](https://www.defenseworld.net/2026/11/20/saverone-2014-stock-set-to-reverse-split-on-wednesday-december-2nd-nasdaqsvre.html), [SaverOne POS AM, Sep 28 (SEC)](https://www.sec.gov/Archives/edgar/data/0001894693/000121390026104160/ea0306838-posam2_saverone.htm)
