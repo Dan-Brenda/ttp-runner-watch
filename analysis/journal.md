@@ -1859,3 +1859,27 @@ Ops: no morning commits appear for today (no 1:22 AM or 4:07 AM PT premarket lis
 Causes of the HCAI, SEGG, NXL, NWGL and AUUD moves were not checked.
 
 Where to look, not a buy signal; Rule A rules and earnings check still apply.
+
+## 2026-12-16 5:25 PM PT Rule A evening log
+
+Run: triggered 5:26 PM PT (e7f95b8); rule-a-logger-bot committed 4be4bd8 at 5:26 PM PT, under a minute later.
+
+Live Rule A signal: none. All 9 live candidates were no trade, so there is no entry, stop, share count, cover or ATM flag to report. No shadow rows today either, so no pre-cover check (earnings, merger, split, halt) was needed.
+
+No-trade candidates (9 live rows):
+- Reasons (a row can have several): faded too far (under +10% vs the close) 7; late (after 1:15 PM PT) 5; AH $ volume under $250k 2 (SMJF $127k, CLNE $18k); price under $0.50 2 (SMJF, ZNB).
+- Near misses: none on a single filter by a small margin. Closest:
+  - RZLT (1:08 PM PT, 3.83, $3.81M AH $ volume) and OMSW (1:09 PM PT, 0.57, $546k) failed only the fade filter, but by a wide margin: -5.2% and -4.8% vs the close, need +10%.
+  - SMJF (1:08 PM PT) was in the window and passed the fade filter (+10.5%), but failed on price (0.31) and AH $ volume ($127k).
+  - YSXT missed the time cutoff by 2 minutes (1:17 PM PT), but would still have failed the fade filter (-2.8%).
+  - YMAT was close on the fade filter (+8.5%), but it came at 4:40 PM PT, 220 min after the close.
+- YSXT was the closest name to an AH SPIKE tag on the 1:22 PM PT night list (+17.9%). It did not qualify.
+- Largest AH $ volume: CSAI $14.8M and YMAT $9.0M, both more than 3 hours after the close.
+
+Watch only (not traded or counted):
+- Late-surge: no rows today.
+- Sympathy: sympathy.csv does not exist; nothing logged.
+
+Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14, 15, 16).
+
+Ops: 2026-12-16 is still not in morning_done, so the Dec 15 SVRE shadow row (entry 1.11, not counted) still has no 7:00 AM PT cover recorded. The Dec 10 evening is also still missing. https://github.com/Dan-Brenda/ttp-runner-watch/actions
