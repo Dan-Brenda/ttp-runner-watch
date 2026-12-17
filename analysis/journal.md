@@ -1897,7 +1897,7 @@ Scorecard (Dec 16 night list, scored on today's Dec 17 session; "ran" = high +50
 
 HOT names tonight, what stands out:
 - IMCC $0.549, +50.1% today, rel vol 25.6x (highest tonight), $82.5M traded vs $2.7M average (largest dollar volume on the HOT tier), 2 spike days before today, biggest 20-day spike +63%, down nearly 100% from 1-year high, AH -3.6%. First time on any night list. Price is just above the $0.50 floor.
-- TROO $3.495, +19.3%, rel vol 2.9x, $12.0M traded, 4 spike days, serial runner, 34% below its 1-year high, AH -0.7%. Closed about 7% below its high (about 3.74). Green on all seven scored sessions since Dec 8, from 1.25 on the Dec 7 list, without a single +50% day.
+- TROO $3.495, +19.3%, rel vol 2.9x, $12.0M traded, 4 spike days, serial runner, 34% below its 1-year high, AH -0.7%. Closed about 7% below its high (about 3.74). Up from 1.25 on the Dec 7 list without a single scored +50% day; of the listed sessions since, only Dec 11 was red (-1.0%).
 - ELOG $2.80, +2.9%, rel vol 2.8x, $20.4M traded, 8 spike days (most on the HOT tier), serial runner, 2% below its 1-year high, AH 0.0%. Same pattern as Wednesday: heavy volume, little price movement. Its highs on the last seven scored sessions were all about +5% or less.
 - MRAL $4.585, +16.7%, rel vol 2.6x, $3.2M traded, 2 spike days, down 95% from 1-year high, AH 0.0%. Opened +12.0%, closed about 8% below its high (about 5.01).
 - All 4 were up today, unlike Wednesday, when 3 of 8 were volume on a down day. IMCC is the only one with extreme volume; the other three sit between 2.6x and 2.9x, near the 2x cutoff. None are flagged shortable or easy to borrow by the scanner; the only names flagged both tonight are TGEN, NAUT, QSI and KYNB (all WATCH).
