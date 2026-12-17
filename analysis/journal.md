@@ -1883,3 +1883,44 @@ Watch only (not traded or counted):
 Running count: 2 of 30 live signals (YMAT Dec 3 +0.875R, NTH Dec 4 +2.508R), unchanged. No live signal on any logged evening since Dec 4 (Dec 7, 8, 9, 11, 14, 15, 16).
 
 Ops: 2026-12-16 is still not in morning_done, so the Dec 15 SVRE shadow row (entry 1.11, not counted) still has no 7:00 AM PT cover recorded. The Dec 10 evening is also still missing. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+## 2026-12-17 1:22 PM PT night list
+
+Run: triggered 1:22 PM PT (c1218be); runner-watch-bot committed 3f58bc6 at 1:24 PM PT, about two minutes later. 124 names: 4 HOT, 18 MOVER, 102 WATCH (data 2026-12-17). HOT is down from 8 on Wednesday.
+
+Scorecard (Dec 16 night list, scored on today's Dec 17 session; "ran" = high +50% or more from the list price):
+- HOT 0 of 8. Best high: SEGG (+13.4%, close -3.9%), NXL (+11.7%, close -1.9%), ELOG (+5.1%, close +2.9%). Weakest close: GDHG (-22.5%), NWGL (-20.2%), HCAI (-16.2%), YMAT (-16.0%). Only ELOG closed green. 5 of 8 opened down 10% or more (GDHG, HCAI, YMAT, SEGG, AUUD), and 4 of 8 never traded above Wednesday's close in the regular session (HCAI, GDHG, YMAT, AUUD).
+- MOVER 0 of 13. Best: the leveraged single-stock funds NBIL (high +26.0%, close +19.5%), NBIG (+25.4%, +18.8%), CRWG (+22.6%, +18.7%), SMCX (+21.5%, +21.2%), SMCL (+21.1%, +20.9%). OMSW reached +22.0% and closed -12.3%. Weakest: YSXT (close -13.5%). 7 of 13 closed green.
+- WATCH 0 of 105. EPSM just missed (high +48.6%, close +20.6%). Next: AUC (high +40.2%, close +34.1%), SPWR (high +34.0%, close +26.7%). Largest drops: XHG (close -75.9%), MYND (-42.7%). 60 of 105 closed green.
+- Not one of the 126 names ran +50%.
+- All-time: HOT 5 of 136 (3.7%, about 1 in 27), behind the backtest's 1 in 21. MOVER 12 of 292 (4.1%, about 1 in 24), ahead of the backtest's 1 in 30. WATCH 32 of 1512 (2.1%, about 1 in 47). HOT is past 50 scored names, but 5 hits against about 6.5 expected is well within chance. HOT is still not beating MOVER live.
+
+HOT names tonight, what stands out:
+- IMCC $0.549, +50.1% today, rel vol 25.6x (highest tonight), $82.5M traded vs $2.7M average (largest dollar volume on the HOT tier), 2 spike days before today, biggest 20-day spike +63%, down nearly 100% from 1-year high, AH -3.6%. First time on any night list. Price is just above the $0.50 floor.
+- TROO $3.495, +19.3%, rel vol 2.9x, $12.0M traded, 4 spike days, serial runner, 34% below its 1-year high, AH -0.7%. Closed about 7% below its high (about 3.74). Green on all seven scored sessions since Dec 8, from 1.25 on the Dec 7 list, without a single +50% day.
+- ELOG $2.80, +2.9%, rel vol 2.8x, $20.4M traded, 8 spike days (most on the HOT tier), serial runner, 2% below its 1-year high, AH 0.0%. Same pattern as Wednesday: heavy volume, little price movement. Its highs on the last seven scored sessions were all about +5% or less.
+- MRAL $4.585, +16.7%, rel vol 2.6x, $3.2M traded, 2 spike days, down 95% from 1-year high, AH 0.0%. Opened +12.0%, closed about 8% below its high (about 5.01).
+- All 4 were up today, unlike Wednesday, when 3 of 8 were volume on a down day. IMCC is the only one with extreme volume; the other three sit between 2.6x and 2.9x, near the 2x cutoff. None are flagged shortable or easy to borrow by the scanner; the only names flagged both tonight are TGEN, NAUT, QSI and KYNB (all WATCH).
+
+MOVER note: 6 of the 18 look like leveraged single-stock funds (SMCX +21.2%, NBIL +19.5%, NBIG +18.8%, CRWG +18.7%, OKLL +17.2%, RGTX +16.2%), not low-float runners. 12 of 18 were up today, 6 down.
+
+AH SPIKE: no names carry the tag tonight (it needs +20% after hours at scan time). PASW was closest at +10.7% (about 0.89), a WATCH name that closed -17.9% today. Data is delayed about 16 minutes, so this is roughly the 1:08 PM PT price, and a later push would not show here. The Rule A entry window closed at 1:15 PM PT, so the 5:25 PM PT logger run decides whether anything qualified.
+Other after-hours moves of 5% or more: VEEA +5.6%, LGHL +5.3% up; SEGG -8.2%, UFG -7.8%, TOPP -7.4%, NXL -5.2% down.
+
+Repeats: 116 of tonight's 124 names were also on the Dec 16 list, and 111 on both Dec 16 and Dec 15, so WATCH is still mostly a standing list.
+- HOT: ELOG is the only one of Wednesday's 8 HOT names to stay HOT (also HOT on Dec 11 and 14). TROO and MRAL were WATCH both prior nights and MOVER on Dec 14. IMCC is new.
+- Wednesday's other HOT names: HCAI, NWGL, YMAT are MOVER on down days; SEGG, NXL, GDHG, AUUD are WATCH.
+- MOVER repeats from Wednesday: CRWG, NBIL, NBIG, SMCX, OMSW, YSXT. OMSW and YSXT are on their third straight MOVER night. YSXT: fifth straight heavy down day (-11.4%, -26.0%, -36.1%, -24.3%, -13.5%).
+- 5 names were on neither prior list: IMCC (HOT); CSAI, SES (MOVER); TGEN, CANG (WATCH). IMCC, CSAI and CANG have never been on a night list before. CSAI was also a late no-trade row in Wednesday's Rule A log ($14.8M AH $ volume); it closed +19.7% today.
+
+DAY-2 RUNNER: no names carry the tag tonight (it needs +100% on the day at the close). The largest gain at the close was IMCC at +50.1%.
+
+Ops:
+- The Dec 15 SVRE shadow row is now closed, which settles Wednesday's open item. This morning's Rule A log (9963c15) recorded the Dec 16 7:00 AM PT cover at 0.7779 against the 1.11 entry: +1.14R, $43.60. It is a shadow row, so it does not count toward the 30 live signals.
+- That morning log ran at 11:09 AM PT, not the scheduled 7:25 AM PT.
+- The 1:22 AM PT premarket list ran today (no premarket movers with $100k+ volume); no commit appears for the 4:07 AM PT one.
+- The Dec 10 evening Rule A log is still missing. https://github.com/Dan-Brenda/ttp-runner-watch/actions
+
+Causes of the IMCC, TROO, MRAL, XHG and MYND moves were not checked.
+
+Where to look, not a buy signal; Rule A rules and earnings check still apply.
