@@ -189,7 +189,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-14,live,AGXI,no trade,late (152 min after the close),2026-12-14 15:32,16.83,,,,14.5,16.1,1170001,152,,,,,
 2026-12-15,live,EDBL,no trade,"faded too far (-1.2%, need +10%)",2026-12-15 13:11,1.7492,,,,1.77,-1.2,690810,11,,,,,
 2026-12-15,live,FBLG,no trade,"faded too far (-4.0%, need +10%); AH $ volume $244k < $250k; price under $0.50",2026-12-15 13:13,0.0623,,,,0.0649,-4.0,243646,13,,,,,
-2026-12-15,shadow,SVRE,open,"late (19 min after the close); faded too far (+5.7%, need +10%)",2026-12-15 13:19,1.11,1.3875,144,40.0,1.05,5.7,5958098,19,,,,,unknown
+2026-12-15,shadow,SVRE,covered,"late (19 min after the close); faded too far (+5.7%, need +10%)",2026-12-15 13:19,1.11,1.3875,144,40.0,1.05,5.7,5958098,19,2026-12-16 07:00,0.7779,1.14,43.6,unknown
 2026-12-15,live,BDMD,no trade,late (32 min after the close); price under $0.50,2026-12-15 13:32,0.1248,,,,0.1114,12.0,2488851,32,,,,,
 2026-12-15,live,CGTL,no trade,late (46 min after the close),2026-12-15 13:46,2.2,,,,1.97,11.7,1047507,46,,,,,
 2026-12-15,live,CWD,no trade,late (57 min after the close); price under $0.50,2026-12-15 13:57,0.2648,,,,0.2309,14.7,1247420,57,,,,,
