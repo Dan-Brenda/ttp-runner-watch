@@ -209,7 +209,7 @@ signal_date,phase,symbol,status,reason,entry_time_pt,entry,stop,shares,risk_usd,
 2026-12-16,live,CSAI,no trade,"late (210 min after the close); faded too far (+0.9%, need +10%)",2026-12-16 16:30,0.8319,,,,0.8245,0.9,14798852,210,,,,,
 2026-12-16,live,YMAT,no trade,"late (220 min after the close); faded too far (+8.5%, need +10%)",2026-12-16 16:40,2.1698,,,,2,8.5,9023276,220,,,,,
 2026-12-17,live,CDT,no trade,price under $0.50,2026-12-17 13:08,0.0244,,,,0.0211,15.6,299173,8,,,,,
-2026-12-17,live,CNEY,open,,2026-12-17 13:15,3.95,4.9375,40,40.0,2.78,42.1,7035483,15,,,,,unknown
+2026-12-17,live,CNEY,stopped,,2026-12-17 13:15,3.95,4.9375,40,40.0,2.78,42.1,7035483,15,2026-12-17 13:18,4.9375,-1.101,-44.56,unknown
 2026-12-17,live,RIME,no trade,price under $0.50,2026-12-17 13:15,0.1985,,,,0.1615,22.9,2651661,15,,,,,
 2026-12-17,live,FOFO,no trade,"late (18 min after the close); faded too far (-2.6%, need +10%); AH $ volume $177k < $250k; price under $0.50",2026-12-17 13:18,0.2342,,,,0.2405,-2.6,177089,18,,,,,
 2026-12-17,live,PMAX,no trade,"late (29 min after the close); faded too far (+0.0%, need +10%)",2026-12-17 13:29,1.49,,,,1.4896,0.0,396305,29,,,,,
